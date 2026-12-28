@@ -106,3 +106,9 @@ venv.bak/
 
 # Harmonix Set audio files
 /dataset/audio
+# YouTube audio, only for local use
+/dataset/youtube_audio
+/dataset/youtube_rendered
+
+# Distributed with the releases, see src/youtube/loudness.py
+/dataset/loudness
