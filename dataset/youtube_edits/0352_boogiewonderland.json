@@ -1,0 +1,33 @@
+{
+ "file": "0352_boogiewonderland",
+ "video_id": "god7hAPv8f0",
+ "orig_duration": 286.7461,
+ "yt_duration": 292.8733,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9757,
+ "similarity": 0.9455,
+ "timing_error_ms": 0.16,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 275.271,
+   "yt_start": 0.5117,
+   "rate": 1.0003408,
+   "similarity": 0.9526
+  },
+  {
+   "orig_start": 275.271,
+   "orig_end": 279.706,
+   "yt_start": 283.221,
+   "rate": 1.0003408,
+   "similarity": 0.5033
+  }
+ ],
+ "missing": [
+  [
+   279.706,
+   286.7461
+  ]
+ ]
+}

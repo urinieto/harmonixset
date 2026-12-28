@@ -1,0 +1,37 @@
+{
+ "file": "0482_redsolocup",
+ "video_id": "BKZqGJONH68",
+ "orig_duration": 224.0261,
+ "yt_duration": 224.0493,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9903,
+ "similarity": 0.9293,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 16.2307,
+   "yt_start": 0.2902,
+   "rate": 1.0000001,
+   "similarity": 0.9349
+  },
+  {
+   "orig_start": 18.5063,
+   "orig_end": 223.7591,
+   "yt_start": 18.7965,
+   "rate": 1.0000001,
+   "similarity": 0.9289
+  }
+ ],
+ "missing": [
+  [
+   16.2307,
+   18.5063
+  ],
+  [
+   223.7591,
+   224.0261
+  ]
+ ]
+}

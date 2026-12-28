@@ -1,0 +1,26 @@
+{
+ "file": "0968_walltowall",
+ "video_id": "-MXOspWx7ic",
+ "orig_duration": 220.6041,
+ "yt_duration": 321.7125,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9598,
+ "similarity": 0.9607,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 210.7791,
+   "yt_start": 87.5363,
+   "rate": 1.0000552,
+   "similarity": 0.9607
+  }
+ ],
+ "missing": [
+  [
+   210.7791,
+   220.6041
+  ]
+ ]
+}

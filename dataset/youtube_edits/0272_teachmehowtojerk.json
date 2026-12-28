@@ -1,0 +1,54 @@
+{
+ "file": "0272_teachmehowtojerk",
+ "video_id": "0FOjmV66zf8",
+ "orig_duration": 160.9404,
+ "yt_duration": 271.0001,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9903,
+ "similarity": 0.9503,
+ "timing_error_ms": 0.04,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 2.5078,
+   "yt_start": 22.7289,
+   "rate": 0.9999984,
+   "similarity": 0.8019
+  },
+  {
+   "orig_start": 4.0867,
+   "orig_end": 64.4571,
+   "yt_start": 34.2435,
+   "rate": 0.9999984,
+   "similarity": 0.9666
+  },
+  {
+   "orig_start": 64.4571,
+   "orig_end": 72.9091,
+   "yt_start": 161.4164,
+   "rate": 0.9999984,
+   "similarity": 0.96
+  },
+  {
+   "orig_start": 72.9091,
+   "orig_end": 134.709,
+   "yt_start": 172.3401,
+   "rate": 0.9999984,
+   "similarity": 0.9615
+  },
+  {
+   "orig_start": 134.709,
+   "orig_end": 160.9404,
+   "yt_start": 236.6174,
+   "rate": 0.9992652,
+   "similarity": 0.8976
+  }
+ ],
+ "missing": [
+  [
+   2.5078,
+   4.0867
+  ]
+ ]
+}

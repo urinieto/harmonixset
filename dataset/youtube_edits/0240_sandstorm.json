@@ -1,0 +1,61 @@
+{
+ "file": "0240_sandstorm",
+ "video_id": "y6120QOlsfU",
+ "orig_duration": 138.031,
+ "yt_duration": 232.3389,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9689,
+ "similarity": 0.8648,
+ "timing_error_ms": 0.79,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 8.0326,
+   "yt_start": 0.8613,
+   "rate": 0.9997424,
+   "similarity": 0.6799
+  },
+  {
+   "orig_start": 8.0326,
+   "orig_end": 74.1514,
+   "yt_start": 22.9948,
+   "rate": 0.9997424,
+   "similarity": 0.8848
+  },
+  {
+   "orig_start": 78.4355,
+   "orig_end": 82.6847,
+   "yt_start": 139.2101,
+   "rate": 0.9997424,
+   "similarity": 0.8551
+  },
+  {
+   "orig_start": 82.6847,
+   "orig_end": 99.6353,
+   "yt_start": 146.9898,
+   "rate": 0.9997424,
+   "similarity": 0.8766
+  },
+  {
+   "orig_start": 99.6353,
+   "orig_end": 118.0951,
+   "yt_start": 178.0479,
+   "rate": 0.9997424,
+   "similarity": 0.8659
+  },
+  {
+   "orig_start": 118.0951,
+   "orig_end": 138.031,
+   "yt_start": 210.6162,
+   "rate": 0.9997424,
+   "similarity": 0.8641
+  }
+ ],
+ "missing": [
+  [
+   74.1514,
+   78.4355
+  ]
+ ]
+}

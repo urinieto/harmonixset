@@ -1,0 +1,30 @@
+{
+ "file": "0171_marchofthepigs",
+ "video_id": "ABvjpZp1N2Y",
+ "orig_duration": 183.6408,
+ "yt_duration": 177.5166,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9843,
+ "similarity": 0.5237,
+ "timing_error_ms": 0.52,
+ "blocks": [
+  {
+   "orig_start": 3.0654,
+   "orig_end": 180.5494,
+   "yt_start": 0.0,
+   "rate": 1.0001835,
+   "similarity": 0.5237
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.0654
+  ],
+  [
+   180.5494,
+   183.6408
+  ]
+ ]
+}

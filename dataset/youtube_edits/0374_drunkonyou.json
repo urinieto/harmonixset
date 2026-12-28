@@ -1,0 +1,40 @@
+{
+ "file": "0374_drunkonyou",
+ "video_id": "HpFaI0dKAHc",
+ "orig_duration": 223.6865,
+ "yt_duration": 285.1178,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9814,
+ "similarity": 0.9704,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 9.1703,
+   "yt_start": 0.9563,
+   "rate": 1.0000018,
+   "similarity": 0.7944
+  },
+  {
+   "orig_start": 9.1703,
+   "orig_end": 189.7519,
+   "yt_start": 48.4525,
+   "rate": 1.0000018,
+   "similarity": 0.9812
+  },
+  {
+   "orig_start": 189.7519,
+   "orig_end": 205.7954,
+   "yt_start": 269.0743,
+   "rate": 1.0000018,
+   "similarity": 0.9497
+  }
+ ],
+ "missing": [
+  [
+   205.7954,
+   223.6865
+  ]
+ ]
+}

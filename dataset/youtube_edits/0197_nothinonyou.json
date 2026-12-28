@@ -1,0 +1,40 @@
+{
+ "file": "0197_nothinonyou",
+ "video_id": "8PTDv_szmL0",
+ "orig_duration": 176.5878,
+ "yt_duration": 215.8991,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9957,
+ "similarity": 0.9268,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 166.2533,
+   "yt_start": 0.0189,
+   "rate": 1.000006,
+   "similarity": 0.9285
+  },
+  {
+   "orig_start": 166.2533,
+   "orig_end": 168.5637,
+   "yt_start": 90.1191,
+   "rate": 1.000006,
+   "similarity": 0.894
+  },
+  {
+   "orig_start": 168.5637,
+   "orig_end": 173.9159,
+   "yt_start": 163.9683,
+   "rate": 1.000006,
+   "similarity": 0.8865
+  }
+ ],
+ "missing": [
+  [
+   173.9159,
+   176.5878
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0072_discoinferno",
+ "video_id": "V7EfnYwpmOE",
+ "orig_duration": 141.4792,
+ "yt_duration": 649.6015,
+ "pitch": 0.1723,
+ "grade": "edited",
+ "coverage": 0.9839,
+ "similarity": 0.8555,
+ "timing_error_ms": 1.14,
+ "blocks": [
+  {
+   "orig_start": 0.8032,
+   "orig_end": 16.7168,
+   "yt_start": 0.0,
+   "rate": 1.0033013,
+   "similarity": 0.8858
+  },
+  {
+   "orig_start": 16.7168,
+   "orig_end": 107.7507,
+   "yt_start": 32.6107,
+   "rate": 1.0033013,
+   "similarity": 0.8591
+  },
+  {
+   "orig_start": 107.7507,
+   "orig_end": 137.3329,
+   "yt_start": 185.3586,
+   "rate": 1.0033013,
+   "similarity": 0.8283
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.8032
+  ],
+  [
+   137.3329,
+   141.4792
+  ]
+ ]
+}

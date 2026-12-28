@@ -1,0 +1,65 @@
+{
+ "file": "0645_dontstopthemusic",
+ "video_id": "yd8jh9QYfEs",
+ "orig_duration": 265.1951,
+ "yt_duration": 233.198,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9824,
+ "similarity": 0.893,
+ "timing_error_ms": 0.41,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 17.74,
+   "yt_start": 9.9637,
+   "rate": 0.9999769,
+   "similarity": 0.8609
+  },
+  {
+   "orig_start": 18.3902,
+   "orig_end": 157.3717,
+   "yt_start": 12.7063,
+   "rate": 0.9999769,
+   "similarity": 0.9191
+  },
+  {
+   "orig_start": 157.3717,
+   "orig_end": 174.3571,
+   "yt_start": 89.0927,
+   "rate": 0.9999769,
+   "similarity": 0.7009
+  },
+  {
+   "orig_start": 174.3571,
+   "orig_end": 237.7824,
+   "yt_start": 153.0238,
+   "rate": 0.9999769,
+   "similarity": 0.8983
+  },
+  {
+   "orig_start": 237.7824,
+   "orig_end": 253.363,
+   "yt_start": 153.8577,
+   "rate": 0.9999769,
+   "similarity": 0.8992
+  },
+  {
+   "orig_start": 253.363,
+   "orig_end": 261.0372,
+   "yt_start": 216.3784,
+   "rate": 0.9999769,
+   "similarity": 0.8641
+  }
+ ],
+ "missing": [
+  [
+   17.74,
+   18.3902
+  ],
+  [
+   261.0372,
+   265.1951
+  ]
+ ]
+}

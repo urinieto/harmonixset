@@ -1,0 +1,30 @@
+{
+ "file": "0883_rocksatmywindow",
+ "video_id": "JAtSVGgTPuQ",
+ "orig_duration": 192.8098,
+ "yt_duration": 192.6661,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9881,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0784,
+   "orig_end": 192.7445,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9881
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.0784
+  ],
+  [
+   192.7445,
+   192.8098
+  ]
+ ]
+}

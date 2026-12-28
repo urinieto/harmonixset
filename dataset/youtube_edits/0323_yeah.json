@@ -1,0 +1,47 @@
+{
+ "file": "0323_yeah",
+ "video_id": "GxBSyx85Kp8",
+ "orig_duration": 134.9224,
+ "yt_duration": 252.9814,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9787,
+ "similarity": 0.969,
+ "timing_error_ms": 0.02,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 6.8716,
+   "yt_start": 0.7164,
+   "rate": 0.9999984,
+   "similarity": 0.9738
+  },
+  {
+   "orig_start": 6.8716,
+   "orig_end": 74.8596,
+   "yt_start": 16.7297,
+   "rate": 0.9999984,
+   "similarity": 0.9696
+  },
+  {
+   "orig_start": 74.8596,
+   "orig_end": 93.7142,
+   "yt_start": 212.7099,
+   "rate": 0.9999984,
+   "similarity": 0.977
+  },
+  {
+   "orig_start": 93.7142,
+   "orig_end": 128.7647,
+   "yt_start": 185.8426,
+   "rate": 0.9999984,
+   "similarity": 0.9628
+  }
+ ],
+ "missing": [
+  [
+   128.7647,
+   134.9224
+  ]
+ ]
+}

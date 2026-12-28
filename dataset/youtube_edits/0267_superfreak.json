@@ -1,0 +1,37 @@
+{
+ "file": "0267_superfreak",
+ "video_id": "QYHxGBH6o4M",
+ "orig_duration": 139.4416,
+ "yt_duration": 202.9888,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9883,
+ "similarity": 0.9827,
+ "timing_error_ms": 0.29,
+ "blocks": [
+  {
+   "orig_start": 5.4451,
+   "orig_end": 82.8937,
+   "yt_start": 8.8136,
+   "rate": 1.0033467,
+   "similarity": 0.9835
+  },
+  {
+   "orig_start": 82.8937,
+   "orig_end": 130.4946,
+   "yt_start": 146.5248,
+   "rate": 1.0033467,
+   "similarity": 0.9815
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.4451
+  ],
+  [
+   130.4946,
+   139.4416
+  ]
+ ]
+}

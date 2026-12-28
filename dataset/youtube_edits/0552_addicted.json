@@ -1,0 +1,26 @@
+{
+ "file": "0552_addicted",
+ "video_id": "Z-ChyVXzbjA",
+ "orig_duration": 222.1714,
+ "yt_duration": 221.8434,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9537,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 221.3788,
+   "yt_start": 0.4646,
+   "rate": 1.0000001,
+   "similarity": 0.9537
+  }
+ ],
+ "missing": [
+  [
+   221.3788,
+   222.1714
+  ]
+ ]
+}

@@ -44,7 +44,7 @@ The annotations can be found in the [dataset directory](https://github.com/urini
 
 ## Using YouTube Audio
 
-The annotated recordings were edited for a game: many have cuts, repeats, or a different speed than the released versions, so the annotations don't match the audio that you may find. For each track, an _edit map_ in `dataset/youtube_edits` describes these edits with respect to a specific YouTube video. **So far, this is a pilot with 30 tracks.**
+The annotated recordings were edited for a game: many have cuts, repeats, or a different speed than the released versions, so the annotations don't match the audio that you may find. For each track, an _edit map_ in `dataset/youtube_edits` describes these edits with respect to a specific YouTube video. 906 of the 912 tracks have one, and all of them were validated with the loudness curves described below.
 
 ```
 pip install -r src/youtube/requirements.txt     # ffmpeg is also needed
@@ -52,13 +52,15 @@ cd src/youtube
 python build.py            # add --render to also rebuild the original timeline
 ```
 
-This writes to `dataset/youtube_annotations` the annotations moved to the timeline of each video, whose audio stays untouched. Parts of the video that were not in the game version are labeled as `unannotated`: please ignore them when training or evaluating (`regions` has the start and end of the annotated ones). With `--render`, `dataset/youtube_rendered` gets audio with the original timeline instead, to be used with the annotations as published. Make sure that you are allowed to download the videos.
+This downloads the audio, validates it, and writes to `dataset/youtube_annotations` the annotations moved to the timeline of each video, whose audio stays untouched. These annotations are already included in this repository, in case you have the audio. Parts of the video that were not in the game version are labeled as `unannotated`: please ignore them when training or evaluating (`regions` has the start and end of the annotated ones). With `--render`, `dataset/youtube_rendered` gets audio with the original timeline instead, to be used with the annotations as published. Make sure that you are allowed to download the videos.
 
 Each edit map has a `grade`:
 
-* `exact`: the same recording, at most with a different start or end.
-* `edited`: at least 95% of the original is there, after cuts or changes of speed.
-* `partial`: some parts are not on YouTube, and are listed in `missing`. Not used by default.
+* `exact` (475 tracks): the same recording, at most with a different start or end.
+* `edited` (390 tracks): at least 95% of the original is there, after cuts or changes of speed.
+* `partial` (41 tracks): some parts are not on YouTube, and are listed in `missing`. Not used by `build.py` by default.
+
+The six tracks without a map are `0044_cameraeye`, `0123_heavyduty`, `0277_thashiznit`, `0858_peoplearepeople`, `0919_stereolove`, and `0930_takeyourtime`. A summary of all the tracks is in [youtube_matches.csv](https://github.com/urinieto/harmonixset/blob/main/dataset/youtube_matches.csv).
 
 ### Validating an Alignment
 

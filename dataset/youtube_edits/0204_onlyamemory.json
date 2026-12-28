@@ -1,0 +1,48 @@
+{
+ "file": "0204_onlyamemory",
+ "video_id": "R2iYdbA_4RY",
+ "orig_duration": 237.4792,
+ "yt_duration": 223.6314,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.9278,
+ "similarity": 0.6788,
+ "timing_error_ms": 0.82,
+ "blocks": [
+  {
+   "orig_start": 0.4111,
+   "orig_end": 208.3976,
+   "yt_start": 0.0,
+   "rate": 0.9997181,
+   "similarity": 0.6944
+  },
+  {
+   "orig_start": 208.3976,
+   "orig_end": 212.6816,
+   "yt_start": 186.5196,
+   "rate": 0.9997181,
+   "similarity": 0.3911
+  },
+  {
+   "orig_start": 221.6678,
+   "orig_end": 229.1345,
+   "yt_start": 185.6147,
+   "rate": 0.9997181,
+   "similarity": 0.4074
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.4111
+  ],
+  [
+   212.6816,
+   221.6678
+  ],
+  [
+   229.1345,
+   237.4792
+  ]
+ ]
+}

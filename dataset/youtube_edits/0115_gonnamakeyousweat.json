@@ -1,0 +1,65 @@
+{
+ "file": "0115_gonnamakeyousweat",
+ "video_id": "LaTGrV58wec",
+ "orig_duration": 161.8547,
+ "yt_duration": 246.8978,
+ "pitch": 0.2578,
+ "grade": "edited",
+ "coverage": 0.9866,
+ "similarity": 0.9741,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 2.113,
+   "orig_end": 4.178,
+   "yt_start": 2.4295,
+   "rate": 1.0125553,
+   "similarity": 0.4439
+  },
+  {
+   "orig_start": 4.178,
+   "orig_end": 20.9893,
+   "yt_start": 0.2878,
+   "rate": 1.0125553,
+   "similarity": 0.9829
+  },
+  {
+   "orig_start": 20.9893,
+   "orig_end": 29.3369,
+   "yt_start": 34.2643,
+   "rate": 1.0125553,
+   "similarity": 0.9747
+  },
+  {
+   "orig_start": 29.3369,
+   "orig_end": 102.6307,
+   "yt_start": 51.1949,
+   "rate": 1.0125553,
+   "similarity": 0.9793
+  },
+  {
+   "orig_start": 102.6307,
+   "orig_end": 117.027,
+   "yt_start": 133.8897,
+   "rate": 1.0125553,
+   "similarity": 0.979
+  },
+  {
+   "orig_start": 117.027,
+   "orig_end": 159.3818,
+   "yt_start": 203.5971,
+   "rate": 1.0125553,
+   "similarity": 0.9858
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.113
+  ],
+  [
+   159.3818,
+   161.8547
+  ]
+ ]
+}

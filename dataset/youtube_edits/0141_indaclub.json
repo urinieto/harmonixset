@@ -1,0 +1,40 @@
+{
+ "file": "0141_indaclub",
+ "video_id": "5qm8PH4xAss",
+ "orig_duration": 162.0637,
+ "yt_duration": 247.9427,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9859,
+ "similarity": 0.9725,
+ "timing_error_ms": 0.07,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 27.1426,
+   "yt_start": 40.1402,
+   "rate": 0.9990508,
+   "similarity": 0.945
+  },
+  {
+   "orig_start": 27.1426,
+   "orig_end": 93.6329,
+   "yt_start": 77.9126,
+   "rate": 0.9990508,
+   "similarity": 0.9784
+  },
+  {
+   "orig_start": 93.6329,
+   "orig_end": 157.9406,
+   "yt_start": 154.9921,
+   "rate": 0.9990508,
+   "similarity": 0.9781
+  }
+ ],
+ "missing": [
+  [
+   157.9406,
+   162.0637
+  ]
+ ]
+}

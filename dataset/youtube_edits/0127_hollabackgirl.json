@@ -1,0 +1,40 @@
+{
+ "file": "0127_hollabackgirl",
+ "video_id": "Kgjkth6BRRY",
+ "orig_duration": 150.5959,
+ "yt_duration": 210.1638,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9774,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 68.7063,
+   "yt_start": 2.5463,
+   "rate": 1.0000014,
+   "similarity": 0.9821
+  },
+  {
+   "orig_start": 68.7063,
+   "orig_end": 137.4606,
+   "yt_start": 123.616,
+   "rate": 1.0000014,
+   "similarity": 0.9749
+  },
+  {
+   "orig_start": 137.4606,
+   "orig_end": 143.9637,
+   "yt_start": 201.0992,
+   "rate": 1.0000014,
+   "similarity": 0.9541
+  }
+ ],
+ "missing": [
+  [
+   143.9637,
+   150.5959
+  ]
+ ]
+}

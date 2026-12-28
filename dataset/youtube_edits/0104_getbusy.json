@@ -1,0 +1,44 @@
+{
+ "file": "0104_getbusy",
+ "video_id": "48WYrO_kxQQ",
+ "orig_duration": 172.8522,
+ "yt_duration": 211.7892,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.934,
+ "similarity": 0.9741,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 1.3003,
+   "orig_end": 16.7168,
+   "yt_start": 0.0266,
+   "rate": 1.0,
+   "similarity": 0.9759
+  },
+  {
+   "orig_start": 16.7168,
+   "orig_end": 107.4024,
+   "yt_start": 25.0236,
+   "rate": 1.0,
+   "similarity": 0.9745
+  },
+  {
+   "orig_start": 107.4024,
+   "orig_end": 150.6511,
+   "yt_start": 139.6723,
+   "rate": 1.0,
+   "similarity": 0.9727
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.3003
+  ],
+  [
+   150.6511,
+   172.8522
+  ]
+ ]
+}

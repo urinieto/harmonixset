@@ -1,0 +1,30 @@
+{
+ "file": "0028_blackmagic",
+ "video_id": "lQYYRg99OUY",
+ "orig_duration": 244.7673,
+ "yt_duration": 243.229,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.948,
+ "similarity": 0.6839,
+ "timing_error_ms": 1.47,
+ "blocks": [
+  {
+   "orig_start": 15.3368,
+   "orig_end": 240.7445,
+   "yt_start": 17.8825,
+   "rate": 0.9923821,
+   "similarity": 0.6839
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   15.3368
+  ],
+  [
+   240.7445,
+   244.7673
+  ]
+ ]
+}

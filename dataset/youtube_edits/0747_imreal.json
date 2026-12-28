@@ -1,0 +1,30 @@
+{
+ "file": "0747_imreal",
+ "video_id": "JP9tfY8SvpI",
+ "orig_duration": 255.8694,
+ "yt_duration": 252.9451,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9952,
+ "similarity": 0.9264,
+ "timing_error_ms": 0.45,
+ "blocks": [
+  {
+   "orig_start": 0.1022,
+   "orig_end": 253.0446,
+   "yt_start": 0.0,
+   "rate": 1.0000109,
+   "similarity": 0.9264
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.1022
+  ],
+  [
+   253.0446,
+   255.8694
+  ]
+ ]
+}

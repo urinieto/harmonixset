@@ -1,0 +1,37 @@
+{
+ "file": "0248_screamingfor",
+ "video_id": "TN7Lv0PR4Q8",
+ "orig_duration": 288.4963,
+ "yt_duration": 284.7231,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9919,
+ "similarity": 0.6898,
+ "timing_error_ms": 2.75,
+ "blocks": [
+  {
+   "orig_start": 3.4013,
+   "orig_end": 279.0582,
+   "yt_start": 0.0,
+   "rate": 0.9995659,
+   "similarity": 0.6839
+  },
+  {
+   "orig_start": 279.0582,
+   "orig_end": 288.2305,
+   "yt_start": 275.5373,
+   "rate": 1.0014818,
+   "similarity": 0.8653
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.4013
+  ],
+  [
+   288.2305,
+   288.4963
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0117_goodmorningblackfriday",
+ "video_id": "wPwArbK_i1U",
+ "orig_duration": 405.0547,
+ "yt_duration": 401.7284,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9851,
+ "similarity": 0.714,
+ "timing_error_ms": 4.16,
+ "blocks": [
+  {
+   "orig_start": 3.523,
+   "orig_end": 59.5938,
+   "yt_start": 0.0,
+   "rate": 1.0003571,
+   "similarity": 0.8149
+  },
+  {
+   "orig_start": 59.5938,
+   "orig_end": 68.5938,
+   "yt_start": 56.097,
+   "rate": 0.9985571,
+   "similarity": 0.8883
+  },
+  {
+   "orig_start": 68.5938,
+   "orig_end": 402.4039,
+   "yt_start": 65.0841,
+   "rate": 1.0007862,
+   "similarity": 0.6924
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.523
+  ],
+  [
+   402.4039,
+   405.0547
+  ]
+ ]
+}

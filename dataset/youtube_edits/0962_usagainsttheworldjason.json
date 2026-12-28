@@ -1,0 +1,51 @@
+{
+ "file": "0962_usagainsttheworldjason",
+ "video_id": "0KhJK_lgLe0",
+ "orig_duration": 315.5069,
+ "yt_duration": 275.6673,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9656,
+ "similarity": 0.9114,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 274.9227,
+   "yt_start": 0.0048,
+   "rate": 1.0,
+   "similarity": 0.9476
+  },
+  {
+   "orig_start": 274.9227,
+   "orig_end": 294.7077,
+   "yt_start": 0.6683,
+   "rate": 1.0,
+   "similarity": 0.5704
+  },
+  {
+   "orig_start": 295.8222,
+   "orig_end": 302.984,
+   "yt_start": 7.8547,
+   "rate": 1.0,
+   "similarity": 0.6402
+  },
+  {
+   "orig_start": 302.984,
+   "orig_end": 305.5266,
+   "yt_start": 4.7315,
+   "rate": 1.0,
+   "similarity": 0.4192
+  }
+ ],
+ "missing": [
+  [
+   294.7077,
+   295.8222
+  ],
+  [
+   305.5266,
+   315.5069
+  ]
+ ]
+}

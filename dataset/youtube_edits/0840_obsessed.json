@@ -1,0 +1,33 @@
+{
+ "file": "0840_obsessed",
+ "video_id": "H1Yt0xJKDY8",
+ "orig_duration": 236.382,
+ "yt_duration": 245.4814,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9783,
+ "similarity": 0.9353,
+ "timing_error_ms": 3.11,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 220.6,
+   "yt_start": 0.8037,
+   "rate": 1.0000579,
+   "similarity": 0.9347
+  },
+  {
+   "orig_start": 220.6,
+   "orig_end": 231.2112,
+   "yt_start": 221.4165,
+   "rate": 1.0016504,
+   "similarity": 0.9476
+  }
+ ],
+ "missing": [
+  [
+   231.2112,
+   236.382
+  ]
+ ]
+}

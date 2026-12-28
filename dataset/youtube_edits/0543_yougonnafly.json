@@ -1,0 +1,30 @@
+{
+ "file": "0543_yougonnafly",
+ "video_id": "vHi59pMU3H4",
+ "orig_duration": 215.4841,
+ "yt_duration": 212.0678,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9978,
+ "similarity": 0.9732,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.1354,
+   "orig_end": 210.8114,
+   "yt_start": 0.0,
+   "rate": 1.0066067,
+   "similarity": 0.9732
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.1354
+  ],
+  [
+   210.8114,
+   215.4841
+  ]
+ ]
+}

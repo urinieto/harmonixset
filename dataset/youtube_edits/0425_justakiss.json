@@ -1,0 +1,41 @@
+{
+ "file": "0425_justakiss",
+ "video_id": "v_yTphvyiPU",
+ "orig_duration": 218.3576,
+ "yt_duration": 268.6317,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9759,
+ "similarity": 0.9481,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 3.2856,
+   "orig_end": 199.5987,
+   "yt_start": 33.9326,
+   "rate": 1.0000317,
+   "similarity": 0.9492
+  },
+  {
+   "orig_start": 201.9207,
+   "orig_end": 217.8745,
+   "yt_start": 252.6774,
+   "rate": 1.0000317,
+   "similarity": 0.9342
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.2856
+  ],
+  [
+   199.5987,
+   201.9207
+  ],
+  [
+   217.8745,
+   218.3576
+  ]
+ ]
+}

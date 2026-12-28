@@ -1,0 +1,51 @@
+{
+ "file": "0168_maneater",
+ "video_id": "hUxSboj-FzI",
+ "orig_duration": 130.2204,
+ "yt_duration": 266.983,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9978,
+ "similarity": 0.9577,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.4657,
+   "orig_end": 9.1239,
+   "yt_start": 0.0,
+   "rate": 1.0000002,
+   "similarity": 0.9617
+  },
+  {
+   "orig_start": 9.1239,
+   "orig_end": 66.6862,
+   "yt_start": 15.8867,
+   "rate": 1.0000002,
+   "similarity": 0.9618
+  },
+  {
+   "orig_start": 66.6862,
+   "orig_end": 110.3397,
+   "yt_start": 131.2974,
+   "rate": 1.0000002,
+   "similarity": 0.9596
+  },
+  {
+   "orig_start": 110.3397,
+   "orig_end": 125.2121,
+   "yt_start": 218.2967,
+   "rate": 1.0000002,
+   "similarity": 0.9339
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.4657
+  ],
+  [
+   125.2121,
+   130.2204
+  ]
+ ]
+}

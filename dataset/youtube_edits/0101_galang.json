@@ -1,0 +1,47 @@
+{
+ "file": "0101_galang",
+ "video_id": "2dbB5u6niY0",
+ "orig_duration": 159.9216,
+ "yt_duration": 233.6261,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9487,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 21.4537,
+   "yt_start": 162.358,
+   "rate": 0.9962998,
+   "similarity": 0.8203
+  },
+  {
+   "orig_start": 21.4537,
+   "orig_end": 92.7506,
+   "yt_start": 24.5707,
+   "rate": 1.0000133,
+   "similarity": 0.9733
+  },
+  {
+   "orig_start": 92.7506,
+   "orig_end": 128.3584,
+   "yt_start": 148.1436,
+   "rate": 1.0000133,
+   "similarity": 0.9675
+  },
+  {
+   "orig_start": 128.3584,
+   "orig_end": 144.7068,
+   "yt_start": 212.2678,
+   "rate": 1.0000133,
+   "similarity": 0.9695
+  }
+ ],
+ "missing": [
+  [
+   144.7068,
+   159.9216
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0184_myprerogative",
+ "video_id": "5cDLZqe735k",
+ "orig_duration": 166.9486,
+ "yt_duration": 295.1488,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.991,
+ "similarity": 0.8715,
+ "timing_error_ms": 0.58,
+ "blocks": [
+  {
+   "orig_start": 2.3064,
+   "orig_end": 6.3956,
+   "yt_start": 0.0,
+   "rate": 1.0015316,
+   "similarity": 0.8989
+  },
+  {
+   "orig_start": 6.3956,
+   "orig_end": 102.4101,
+   "yt_start": 12.8068,
+   "rate": 1.0015316,
+   "similarity": 0.8815
+  },
+  {
+   "orig_start": 102.4101,
+   "orig_end": 155.0265,
+   "yt_start": 178.8292,
+   "rate": 1.0015316,
+   "similarity": 0.8511
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.3064
+  ],
+  [
+   155.0265,
+   166.9486
+  ]
+ ]
+}

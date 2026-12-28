@@ -1,0 +1,30 @@
+{
+ "file": "0312_whitefalconfuzz",
+ "video_id": "smmDsfPKKPM",
+ "orig_duration": 255.9478,
+ "yt_duration": 277.0837,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9705,
+ "similarity": 0.848,
+ "timing_error_ms": 0.19,
+ "blocks": [
+  {
+   "orig_start": 4.8298,
+   "orig_end": 249.8119,
+   "yt_start": 14.6399,
+   "rate": 1.0000021,
+   "similarity": 0.848
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.8298
+  ],
+  [
+   249.8119,
+   255.9478
+  ]
+ ]
+}

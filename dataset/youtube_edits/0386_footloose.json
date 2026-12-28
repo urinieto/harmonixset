@@ -1,0 +1,44 @@
+{
+ "file": "0386_footloose",
+ "video_id": "4iaXh3k8QAE",
+ "orig_duration": 222.2759,
+ "yt_duration": 380.8537,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9864,
+ "similarity": 0.8594,
+ "timing_error_ms": 0.27,
+ "blocks": [
+  {
+   "orig_start": 3.6688,
+   "orig_end": 10.5751,
+   "yt_start": 21.1195,
+   "rate": 1.0006286,
+   "similarity": 0.5312
+  },
+  {
+   "orig_start": 10.5751,
+   "orig_end": 159.357,
+   "yt_start": 50.155,
+   "rate": 1.0006286,
+   "similarity": 0.874
+  },
+  {
+   "orig_start": 159.357,
+   "orig_end": 221.0873,
+   "yt_start": 316.2251,
+   "rate": 1.0006286,
+   "similarity": 0.8611
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.6688
+  ],
+  [
+   221.0873,
+   222.2759
+  ]
+ ]
+}

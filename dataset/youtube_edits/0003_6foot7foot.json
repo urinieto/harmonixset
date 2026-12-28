@@ -1,0 +1,44 @@
+{
+ "file": "0003_6foot7foot",
+ "video_id": "c7tOAGY59uQ",
+ "orig_duration": 157.2049,
+ "yt_duration": 264.1038,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9927,
+ "similarity": 0.9304,
+ "timing_error_ms": 1.42,
+ "blocks": [
+  {
+   "orig_start": 1.1726,
+   "orig_end": 122.7507,
+   "yt_start": 11.0738,
+   "rate": 1.0010056,
+   "similarity": 0.9435
+  },
+  {
+   "orig_start": 122.7507,
+   "orig_end": 151.857,
+   "yt_start": 218.5748,
+   "rate": 1.0010056,
+   "similarity": 0.9474
+  },
+  {
+   "orig_start": 153.0296,
+   "orig_end": 157.2049,
+   "yt_start": 258.8197,
+   "rate": 1.0,
+   "similarity": 0.4301
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.1726
+  ],
+  [
+   151.857,
+   153.0296
+  ]
+ ]
+}

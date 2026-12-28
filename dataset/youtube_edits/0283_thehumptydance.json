@@ -1,0 +1,40 @@
+{
+ "file": "0283_thehumptydance",
+ "video_id": "PBsjggc5jHM",
+ "orig_duration": 163.5265,
+ "yt_duration": 303.2526,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9787,
+ "similarity": 0.9606,
+ "timing_error_ms": 0.95,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 151.7641,
+   "yt_start": 9.8959,
+   "rate": 1.0075763,
+   "similarity": 0.9773
+  },
+  {
+   "orig_start": 151.7641,
+   "orig_end": 155.9088,
+   "yt_start": 18.0141,
+   "rate": 1.0075763,
+   "similarity": 0.611
+  },
+  {
+   "orig_start": 155.9088,
+   "orig_end": 158.6024,
+   "yt_start": 17.518,
+   "rate": 1.0075763,
+   "similarity": 0.5592
+  }
+ ],
+ "missing": [
+  [
+   158.6024,
+   163.5265
+  ]
+ ]
+}

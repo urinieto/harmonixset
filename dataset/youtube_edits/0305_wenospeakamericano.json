@@ -1,0 +1,62 @@
+{
+ "file": "0305_wenospeakamericano",
+ "video_id": "7E9Ed9DUQoQ",
+ "orig_duration": 138.1878,
+ "yt_duration": 189.0569,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9812,
+ "similarity": 0.9021,
+ "timing_error_ms": 0.09,
+ "blocks": [
+  {
+   "orig_start": 3.901,
+   "orig_end": 37.5916,
+   "yt_start": 0.1621,
+   "rate": 1.0000195,
+   "similarity": 0.9682
+  },
+  {
+   "orig_start": 37.5916,
+   "orig_end": 61.022,
+   "yt_start": 56.8923,
+   "rate": 1.0000195,
+   "similarity": 0.9178
+  },
+  {
+   "orig_start": 61.6722,
+   "orig_end": 74.8596,
+   "yt_start": 27.2122,
+   "rate": 1.0000195,
+   "similarity": 0.9102
+  },
+  {
+   "orig_start": 74.8596,
+   "orig_end": 92.9247,
+   "yt_start": 0.1005,
+   "rate": 1.0000195,
+   "similarity": 0.9729
+  },
+  {
+   "orig_start": 92.9247,
+   "orig_end": 135.6233,
+   "yt_start": 146.2856,
+   "rate": 1.001704,
+   "similarity": 0.8089
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.901
+  ],
+  [
+   61.022,
+   61.6722
+  ],
+  [
+   135.6233,
+   138.1878
+  ]
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "file": "0255_sleepwalker",
+ "video_id": "TQ4dnJ8st2s",
+ "orig_duration": 362.2922,
+ "yt_duration": 353.8024,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9732,
+ "similarity": 0.8896,
+ "timing_error_ms": 0.08,
+ "blocks": [
+  {
+   "orig_start": 5.849,
+   "orig_end": 335.3875,
+   "yt_start": 0.0,
+   "rate": 1.0000009,
+   "similarity": 0.9154
+  },
+  {
+   "orig_start": 335.3875,
+   "orig_end": 339.4045,
+   "yt_start": 307.5957,
+   "rate": 1.0000009,
+   "similarity": 0.4474
+  },
+  {
+   "orig_start": 342.6902,
+   "orig_end": 359.3389,
+   "yt_start": 314.8984,
+   "rate": 1.0000009,
+   "similarity": 0.4855
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.849
+  ],
+  [
+   339.4045,
+   342.6902
+  ],
+  [
+   359.3389,
+   362.2922
+  ]
+ ]
+}

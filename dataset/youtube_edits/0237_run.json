@@ -1,0 +1,30 @@
+{
+ "file": "0237_run",
+ "video_id": "5quAcFIDAMQ",
+ "orig_duration": 158.4588,
+ "yt_duration": 211.9053,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9533,
+ "similarity": 0.9824,
+ "timing_error_ms": 0.12,
+ "blocks": [
+  {
+   "orig_start": 3.0302,
+   "orig_end": 152.7176,
+   "yt_start": 41.2297,
+   "rate": 0.9999968,
+   "similarity": 0.9824
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.0302
+  ],
+  [
+   152.7176,
+   158.4588
+  ]
+ ]
+}

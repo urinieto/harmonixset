@@ -1,0 +1,44 @@
+{
+ "file": "0122_heardemall",
+ "video_id": "eRllx-0zxxU",
+ "orig_duration": 127.3992,
+ "yt_duration": 205.1019,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9898,
+ "similarity": 0.9588,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 2.5078,
+   "orig_end": 90.3821,
+   "yt_start": 0.3093,
+   "rate": 1.0000001,
+   "similarity": 0.9614
+  },
+  {
+   "orig_start": 90.3821,
+   "orig_end": 105.1849,
+   "yt_start": 107.7563,
+   "rate": 1.0000001,
+   "similarity": 0.9511
+  },
+  {
+   "orig_start": 105.1849,
+   "orig_end": 120.0108,
+   "yt_start": 181.3332,
+   "rate": 1.0000001,
+   "similarity": 0.951
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.5078
+  ],
+  [
+   120.0108,
+   127.3992
+  ]
+ ]
+}

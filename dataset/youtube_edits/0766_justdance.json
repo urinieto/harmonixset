@@ -1,0 +1,26 @@
+{
+ "file": "0766_justdance",
+ "video_id": "2Abk1jAONjw",
+ "orig_duration": 240.0653,
+ "yt_duration": 246.8281,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9973,
+ "similarity": 0.9761,
+ "timing_error_ms": 0.44,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 238.7259,
+   "yt_start": 8.1023,
+   "rate": 0.9999999,
+   "similarity": 0.9761
+  }
+ ],
+ "missing": [
+  [
+   238.7259,
+   240.0653
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "file": "0617_citylights",
+ "video_id": "hnrCCxOsHD8",
+ "orig_duration": 240.5355,
+ "yt_duration": 240.4063,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9852,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0784,
+   "orig_end": 240.4848,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9852
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.0784
+  ],
+  [
+   240.4848,
+   240.5355
+  ]
+ ]
+}

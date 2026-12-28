@@ -1,0 +1,33 @@
+{
+ "file": "0118_grenade",
+ "video_id": "SR6iYWJxHqs",
+ "orig_duration": 141.871,
+ "yt_duration": 220.7057,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9702,
+ "similarity": 0.9428,
+ "timing_error_ms": 1.42,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 67.3363,
+   "yt_start": 2.7104,
+   "rate": 0.9998527,
+   "similarity": 0.9512
+  },
+  {
+   "orig_start": 67.3363,
+   "orig_end": 130.1579,
+   "yt_start": 143.8765,
+   "rate": 0.9998527,
+   "similarity": 0.9338
+  }
+ ],
+ "missing": [
+  [
+   130.1579,
+   141.871
+  ]
+ ]
+}

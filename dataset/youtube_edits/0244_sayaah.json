@@ -1,0 +1,51 @@
+{
+ "file": "0244_sayaah",
+ "video_id": "Z__FHAG1Jk8",
+ "orig_duration": 149.7339,
+ "yt_duration": 210.2335,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9857,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 1.5095,
+   "orig_end": 84.7977,
+   "yt_start": 0.0,
+   "rate": 1.0000002,
+   "similarity": 0.9858
+  },
+  {
+   "orig_start": 84.7977,
+   "orig_end": 105.5796,
+   "yt_start": 134.9011,
+   "rate": 1.0000002,
+   "similarity": 0.9874
+  },
+  {
+   "orig_start": 105.5796,
+   "orig_end": 134.1169,
+   "yt_start": 165.9964,
+   "rate": 1.0000002,
+   "similarity": 0.9843
+  },
+  {
+   "orig_start": 134.1169,
+   "orig_end": 137.7408,
+   "yt_start": 204.8562,
+   "rate": 1.0000002,
+   "similarity": 0.9845
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.5095
+  ],
+  [
+   137.7408,
+   149.7339
+  ]
+ ]
+}

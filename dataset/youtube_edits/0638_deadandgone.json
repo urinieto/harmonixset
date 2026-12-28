@@ -1,0 +1,30 @@
+{
+ "file": "0638_deadandgone",
+ "video_id": "OACV8UVHF5o",
+ "orig_duration": 232.7249,
+ "yt_duration": 258.5078,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9852,
+ "similarity": 0.888,
+ "timing_error_ms": 0.4,
+ "blocks": [
+  {
+   "orig_start": 3.1811,
+   "orig_end": 231.1314,
+   "yt_start": 28.4904,
+   "rate": 0.9999614,
+   "similarity": 0.888
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.1811
+  ],
+  [
+   231.1314,
+   232.7249
+  ]
+ ]
+}

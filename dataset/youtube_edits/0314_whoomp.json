@@ -1,0 +1,44 @@
+{
+ "file": "0314_whoomp",
+ "video_id": "JSOR85cP9jM",
+ "orig_duration": 135.5755,
+ "yt_duration": 224.0261,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9971,
+ "similarity": 0.966,
+ "timing_error_ms": 1.27,
+ "blocks": [
+  {
+   "orig_start": 0.6798,
+   "orig_end": 6.9644,
+   "yt_start": 0.0,
+   "rate": 0.9998123,
+   "similarity": 0.9562
+  },
+  {
+   "orig_start": 6.9644,
+   "orig_end": 70.471,
+   "yt_start": 13.7006,
+   "rate": 0.9998123,
+   "similarity": 0.9677
+  },
+  {
+   "orig_start": 70.471,
+   "orig_end": 129.8561,
+   "yt_start": 136.5257,
+   "rate": 0.9998123,
+   "similarity": 0.9653
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.6798
+  ],
+  [
+   129.8561,
+   135.5755
+  ]
+ ]
+}

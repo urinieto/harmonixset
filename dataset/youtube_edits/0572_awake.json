@@ -1,0 +1,30 @@
+{
+ "file": "0572_awake",
+ "video_id": "WAZ0kA-KvWg",
+ "orig_duration": 226.1682,
+ "yt_duration": 224.8853,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9628,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.1448,
+   "orig_end": 222.7258,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9628
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.1448
+  ],
+  [
+   222.7258,
+   226.1682
+  ]
+ ]
+}

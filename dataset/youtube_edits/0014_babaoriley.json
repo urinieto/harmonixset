@@ -1,0 +1,30 @@
+{
+ "file": "0014_babaoriley",
+ "video_id": "x2KRpRMSu4g",
+ "orig_duration": 313.6522,
+ "yt_duration": 307.0142,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.857,
+ "timing_error_ms": 3.72,
+ "blocks": [
+  {
+   "orig_start": 2.8793,
+   "orig_end": 308.6517,
+   "yt_start": 0.0199,
+   "rate": 1.003996,
+   "similarity": 0.857
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.8793
+  ],
+  [
+   308.6517,
+   313.6522
+  ]
+ ]
+}

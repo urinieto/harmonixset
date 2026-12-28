@@ -1,0 +1,48 @@
+{
+ "file": "0400_heatofthemoment",
+ "video_id": "xDpPoytXVvo",
+ "orig_duration": 229.982,
+ "yt_duration": 212.1143,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9776,
+ "similarity": 0.9216,
+ "timing_error_ms": 2.03,
+ "blocks": [
+  {
+   "orig_start": 0.1044,
+   "orig_end": 161.4251,
+   "yt_start": 0.0,
+   "rate": 1.0003559,
+   "similarity": 0.9388
+  },
+  {
+   "orig_start": 163.097,
+   "orig_end": 169.4229,
+   "yt_start": 85.8277,
+   "rate": 1.0003559,
+   "similarity": 0.4082
+  },
+  {
+   "orig_start": 169.4229,
+   "orig_end": 224.3497,
+   "yt_start": 155.9129,
+   "rate": 1.0003559,
+   "similarity": 0.9302
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.1044
+  ],
+  [
+   161.4251,
+   163.097
+  ],
+  [
+   224.3497,
+   229.982
+  ]
+ ]
+}

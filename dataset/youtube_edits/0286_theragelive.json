@@ -1,0 +1,37 @@
+{
+ "file": "0286_theragelive",
+ "video_id": "sB_V2myq6As",
+ "orig_duration": 297.9527,
+ "yt_duration": 314.909,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9878,
+ "similarity": 0.8513,
+ "timing_error_ms": 1.19,
+ "blocks": [
+  {
+   "orig_start": 2.0434,
+   "orig_end": 126.658,
+   "yt_start": 3.1612,
+   "rate": 1.0000433,
+   "similarity": 0.8764
+  },
+  {
+   "orig_start": 126.658,
+   "orig_end": 296.2218,
+   "yt_start": 127.7006,
+   "rate": 0.9999724,
+   "similarity": 0.8328
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.0434
+  ],
+  [
+   296.2218,
+   297.9527
+  ]
+ ]
+}

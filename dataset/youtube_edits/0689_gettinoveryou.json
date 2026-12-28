@@ -1,0 +1,61 @@
+{
+ "file": "0689_gettinoveryou",
+ "video_id": "HP1AgBaStOI",
+ "orig_duration": 317.6229,
+ "yt_duration": 359.8861,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9936,
+ "similarity": 0.9613,
+ "timing_error_ms": 1.64,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 13.6,
+   "yt_start": 0.1425,
+   "rate": 0.9887314,
+   "similarity": 0.8907
+  },
+  {
+   "orig_start": 13.6,
+   "orig_end": 49.6,
+   "yt_start": 13.5893,
+   "rate": 0.9929361,
+   "similarity": 0.9694
+  },
+  {
+   "orig_start": 49.6,
+   "orig_end": 64.6,
+   "yt_start": 49.335,
+   "rate": 0.9887467,
+   "similarity": 0.8188
+  },
+  {
+   "orig_start": 64.6,
+   "orig_end": 155.8044,
+   "yt_start": 64.1662,
+   "rate": 0.9933218,
+   "similarity": 0.9798
+  },
+  {
+   "orig_start": 155.8044,
+   "orig_end": 228.5757,
+   "yt_start": 198.725,
+   "rate": 0.9933288,
+   "similarity": 0.9735
+  },
+  {
+   "orig_start": 230.7325,
+   "orig_end": 317.6229,
+   "yt_start": 273.1016,
+   "rate": 0.9930864,
+   "similarity": 0.9639
+  }
+ ],
+ "missing": [
+  [
+   228.5757,
+   230.7325
+  ]
+ ]
+}

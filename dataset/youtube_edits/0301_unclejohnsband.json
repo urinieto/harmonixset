@@ -1,0 +1,30 @@
+{
+ "file": "0301_unclejohnsband",
+ "video_id": "TSIajKGHZRk",
+ "orig_duration": 291.7616,
+ "yt_duration": 286.4181,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.998,
+ "similarity": 0.9128,
+ "timing_error_ms": 1.06,
+ "blocks": [
+  {
+   "orig_start": 2.2824,
+   "orig_end": 285.5126,
+   "yt_start": 0.0,
+   "rate": 1.0017084,
+   "similarity": 0.9128
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.2824
+  ],
+  [
+   285.5126,
+   291.7616
+  ]
+ ]
+}

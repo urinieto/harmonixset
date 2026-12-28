@@ -1,0 +1,33 @@
+{
+ "file": "0347_bitch",
+ "video_id": "_ivt_N2Zcts",
+ "orig_duration": 253.3878,
+ "yt_duration": 238.3296,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9914,
+ "similarity": 0.9361,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 229.8528,
+   "yt_start": 0.6779,
+   "rate": 1.001031,
+   "similarity": 0.9701
+  },
+  {
+   "orig_start": 229.8528,
+   "orig_end": 247.3583,
+   "yt_start": 220.8061,
+   "rate": 1.001031,
+   "similarity": 0.4902
+  }
+ ],
+ "missing": [
+  [
+   247.3583,
+   253.3878
+  ]
+ ]
+}

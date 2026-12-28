@@ -1,0 +1,61 @@
+{
+ "file": "0241_satellite",
+ "video_id": "8QSgNM9yNjo",
+ "orig_duration": 164.258,
+ "yt_duration": 181.9283,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9739,
+ "similarity": 0.9487,
+ "timing_error_ms": 0.3,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 54.9717,
+   "yt_start": 1.8684,
+   "rate": 0.9999479,
+   "similarity": 0.959
+  },
+  {
+   "orig_start": 54.9717,
+   "orig_end": 96.6863,
+   "yt_start": 55.576,
+   "rate": 0.9999479,
+   "similarity": 0.9605
+  },
+  {
+   "orig_start": 96.6863,
+   "orig_end": 118.7917,
+   "yt_start": 106.1319,
+   "rate": 0.9999479,
+   "similarity": 0.9583
+  },
+  {
+   "orig_start": 118.7917,
+   "orig_end": 138.3894,
+   "yt_start": 139.6057,
+   "rate": 0.9999479,
+   "similarity": 0.9564
+  },
+  {
+   "orig_start": 138.3894,
+   "orig_end": 149.0706,
+   "yt_start": 34.1506,
+   "rate": 0.9999479,
+   "similarity": 0.8193
+  },
+  {
+   "orig_start": 149.0706,
+   "orig_end": 158.2889,
+   "yt_start": 167.358,
+   "rate": 0.9999479,
+   "similarity": 0.9441
+  }
+ ],
+ "missing": [
+  [
+   158.2889,
+   164.258
+  ]
+ ]
+}

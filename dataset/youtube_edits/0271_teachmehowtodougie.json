@@ -1,0 +1,33 @@
+{
+ "file": "0271_teachmehowtodougie",
+ "video_id": "aFGQ2z5igVk",
+ "orig_duration": 151.1706,
+ "yt_duration": 238.0278,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9882,
+ "similarity": 0.9607,
+ "timing_error_ms": 0.02,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 113.5324,
+   "yt_start": 0.8681,
+   "rate": 1.0000022,
+   "similarity": 0.9662
+  },
+  {
+   "orig_start": 113.5324,
+   "orig_end": 147.8747,
+   "yt_start": 182.1654,
+   "rate": 1.0000022,
+   "similarity": 0.9424
+  }
+ ],
+ "missing": [
+  [
+   147.8747,
+   151.1706
+  ]
+ ]
+}

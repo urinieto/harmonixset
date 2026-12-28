@@ -1,0 +1,65 @@
+{
+ "file": "0112_giveitup",
+ "video_id": "qU6FtwFa-eU",
+ "orig_duration": 172.8522,
+ "yt_duration": 169.854,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9859,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 5.1113,
+   "orig_end": 12.1193,
+   "yt_start": 0.0,
+   "rate": 0.9999995,
+   "similarity": 0.9887
+  },
+  {
+   "orig_start": 12.1193,
+   "orig_end": 49.782,
+   "yt_start": 20.72,
+   "rate": 0.9999995,
+   "similarity": 0.9851
+  },
+  {
+   "orig_start": 49.782,
+   "orig_end": 94.3644,
+   "yt_start": 65.2283,
+   "rate": 0.9999995,
+   "similarity": 0.9861
+  },
+  {
+   "orig_start": 94.3644,
+   "orig_end": 121.7639,
+   "yt_start": 123.5075,
+   "rate": 0.9999995,
+   "similarity": 0.9854
+  },
+  {
+   "orig_start": 121.7639,
+   "orig_end": 135.5101,
+   "yt_start": 68.6358,
+   "rate": 0.9999995,
+   "similarity": 0.9853
+  },
+  {
+   "orig_start": 135.5101,
+   "orig_end": 139.4126,
+   "yt_start": 161.2269,
+   "rate": 0.9999995,
+   "similarity": 0.9922
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.1113
+  ],
+  [
+   139.4126,
+   172.8522
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0231_rightthurr",
+ "video_id": "OmYe_VXPbDw",
+ "orig_duration": 159.1902,
+ "yt_duration": 250.822,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9853,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 2.0434,
+   "orig_end": 75.6026,
+   "yt_start": 0.0119,
+   "rate": 1.0000002,
+   "similarity": 0.9896
+  },
+  {
+   "orig_start": 75.6026,
+   "orig_end": 142.9521,
+   "yt_start": 125.6883,
+   "rate": 1.0000002,
+   "similarity": 0.9888
+  },
+  {
+   "orig_start": 142.9521,
+   "orig_end": 149.1983,
+   "yt_start": 224.3083,
+   "rate": 1.0000002,
+   "similarity": 0.8967
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.0434
+  ],
+  [
+   149.1983,
+   159.1902
+  ]
+ ]
+}

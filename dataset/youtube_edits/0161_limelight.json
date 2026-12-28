@@ -1,0 +1,30 @@
+{
+ "file": "0161_limelight",
+ "video_id": "UuEr6fheqDI",
+ "orig_duration": 266.3967,
+ "yt_duration": 259.8545,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9922,
+ "similarity": 0.6713,
+ "timing_error_ms": 0.74,
+ "blocks": [
+  {
+   "orig_start": 3.9516,
+   "orig_end": 263.3143,
+   "yt_start": 0.0,
+   "rate": 0.9971708,
+   "similarity": 0.6713
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.9516
+  ],
+  [
+   263.3143,
+   266.3967
+  ]
+ ]
+}

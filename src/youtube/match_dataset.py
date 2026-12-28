@@ -20,6 +20,7 @@ import pandas as pd
 import align as al
 from editmap import EditMap
 from find_candidates import DATASET, Blocked, download, search, video_id
+from loudness import LOUDNESS, compare, read, rendered_loudness, summary
 
 EDITS = os.path.join(DATASET, "youtube_edits")
 MATCHES = os.path.join(DATASET, "youtube_matches.csv")
@@ -35,6 +36,14 @@ def good_enough(m):
     return m is not None and (m.grade == "exact" or (
         m.grade == "edited" and m.coverage > 0.97 and m.similarity > 0.85 and
         m.timing_error_ms is not None and m.timing_error_ms < 5))
+
+
+def is_valid(m):
+    """Checks the best map in the same way as its users will do."""
+    if not os.path.exists(os.path.join(LOUDNESS, m.file + ".npz")):
+        return True
+    level = rendered_loudness(download(m.video_id), m)
+    return summary(compare(read(m.file), level), m)[0]
 
 
 def match(file_id, title, artist, url, n_candidates, query=None):
@@ -68,7 +77,7 @@ def match(file_id, title, artist, url, n_candidates, query=None):
             if c["video_id"] != known:
                 attempt(c["video_id"], "search")
                 tried += 1
-    if best is not None and best.grade != "none":
+    if best is not None and best.grade != "none" and is_valid(best):
         os.makedirs(EDITS, exist_ok=True)
         best.save(os.path.join(EDITS, file_id + ".json"))
     return log

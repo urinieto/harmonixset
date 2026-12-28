@@ -1,0 +1,47 @@
+{
+ "file": "0093_fireburning",
+ "video_id": "YkyhvCdJ_vM",
+ "orig_duration": 148.3494,
+ "yt_duration": 245.6207,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9167,
+ "timing_error_ms": 0.05,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 8.822,
+   "yt_start": 4.2178,
+   "rate": 1.0000042,
+   "similarity": 0.987
+  },
+  {
+   "orig_start": 8.822,
+   "orig_end": 34.2015,
+   "yt_start": 20.8651,
+   "rate": 1.0000042,
+   "similarity": 0.9822
+  },
+  {
+   "orig_start": 34.2015,
+   "orig_end": 94.643,
+   "yt_start": 116.4885,
+   "rate": 1.0000042,
+   "similarity": 0.8262
+  },
+  {
+   "orig_start": 94.643,
+   "orig_end": 147.7223,
+   "yt_start": 192.5412,
+   "rate": 1.0000042,
+   "similarity": 0.9768
+  }
+ ],
+ "missing": [
+  [
+   147.7223,
+   148.3494
+  ]
+ ]
+}

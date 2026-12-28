@@ -1,0 +1,65 @@
+{
+ "file": "0214_planetrock",
+ "video_id": "_rlUQsC8ECk",
+ "orig_duration": 149.342,
+ "yt_duration": 382.9435,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9865,
+ "similarity": 0.9652,
+ "timing_error_ms": 0.97,
+ "blocks": [
+  {
+   "orig_start": 3.7965,
+   "orig_end": 48.5746,
+   "yt_start": 15.9173,
+   "rate": 1.0028549,
+   "similarity": 0.9627
+  },
+  {
+   "orig_start": 48.5746,
+   "orig_end": 64.1784,
+   "yt_start": 117.5881,
+   "rate": 1.0028549,
+   "similarity": 0.9623
+  },
+  {
+   "orig_start": 64.1784,
+   "orig_end": 79.2249,
+   "yt_start": 140.7779,
+   "rate": 1.0028549,
+   "similarity": 0.9633
+  },
+  {
+   "orig_start": 79.2249,
+   "orig_end": 94.0973,
+   "yt_start": 223.8267,
+   "rate": 1.0028549,
+   "similarity": 0.9503
+  },
+  {
+   "orig_start": 94.0973,
+   "orig_end": 124.4574,
+   "yt_start": 314.2374,
+   "rate": 1.0028549,
+   "similarity": 0.976
+  },
+  {
+   "orig_start": 124.4574,
+   "orig_end": 139.2268,
+   "yt_start": 367.3176,
+   "rate": 1.0028549,
+   "similarity": 0.9706
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.7965
+  ],
+  [
+   139.2268,
+   149.342
+  ]
+ ]
+}

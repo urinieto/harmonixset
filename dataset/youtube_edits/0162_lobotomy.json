@@ -1,0 +1,30 @@
+{
+ "file": "0162_lobotomy",
+ "video_id": "wzJf2PPbJeQ",
+ "orig_duration": 283.1673,
+ "yt_duration": 277.0242,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9894,
+ "similarity": 0.9763,
+ "timing_error_ms": 0.1,
+ "blocks": [
+  {
+   "orig_start": 3.7785,
+   "orig_end": 280.7757,
+   "yt_start": 0.0,
+   "rate": 1.0000004,
+   "similarity": 0.9763
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.7785
+  ],
+  [
+   280.7757,
+   283.1673
+  ]
+ ]
+}

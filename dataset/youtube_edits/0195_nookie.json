@@ -1,0 +1,37 @@
+{
+ "file": "0195_nookie",
+ "video_id": "I9e69s9Fspc",
+ "orig_duration": 246.4392,
+ "yt_duration": 266.6812,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9821,
+ "similarity": 0.7687,
+ "timing_error_ms": 2.58,
+ "blocks": [
+  {
+   "orig_start": 4.488,
+   "orig_end": 123.5226,
+   "yt_start": 0.0,
+   "rate": 0.9980047,
+   "similarity": 0.8641
+  },
+  {
+   "orig_start": 123.5226,
+   "orig_end": 243.86,
+   "yt_start": 118.7971,
+   "rate": 0.997893,
+   "similarity": 0.6744
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.488
+  ],
+  [
+   243.86,
+   246.4392
+  ]
+ ]
+}

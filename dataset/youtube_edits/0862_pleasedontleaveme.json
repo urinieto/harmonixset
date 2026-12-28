@@ -1,0 +1,30 @@
+{
+ "file": "0862_pleasedontleaveme",
+ "video_id": "Eu5F1LXMHNw",
+ "orig_duration": 362.2139,
+ "yt_duration": 393.6247,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9682,
+ "similarity": 0.9065,
+ "timing_error_ms": 3.6,
+ "blocks": [
+  {
+   "orig_start": 7.0589,
+   "orig_end": 357.657,
+   "yt_start": 21.8914,
+   "rate": 0.9999238,
+   "similarity": 0.9065
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   7.0589
+  ],
+  [
+   357.657,
+   362.2139
+  ]
+ ]
+}

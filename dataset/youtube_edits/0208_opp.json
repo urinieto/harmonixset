@@ -1,0 +1,33 @@
+{
+ "file": "0208_opp",
+ "video_id": "idx3GSL2KWs",
+ "orig_duration": 172.0947,
+ "yt_duration": 266.4258,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9939,
+ "similarity": 0.9747,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 149.8136,
+   "yt_start": 4.0788,
+   "rate": 1.0000331,
+   "similarity": 0.9756
+  },
+  {
+   "orig_start": 149.8136,
+   "orig_end": 169.6086,
+   "yt_start": 222.6558,
+   "rate": 1.0000331,
+   "similarity": 0.9685
+  }
+ ],
+ "missing": [
+  [
+   169.6086,
+   172.0947
+  ]
+ ]
+}

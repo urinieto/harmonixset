@@ -1,0 +1,30 @@
+{
+ "file": "0958_turnmeup",
+ "video_id": "LIuFee4_mRc",
+ "orig_duration": 224.2612,
+ "yt_duration": 224.1292,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9763,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0784,
+   "orig_end": 224.2076,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9763
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.0784
+  ],
+  [
+   224.2076,
+   224.2612
+  ]
+ ]
+}

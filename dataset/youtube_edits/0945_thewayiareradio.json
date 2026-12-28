@@ -1,0 +1,58 @@
+{
+ "file": "0945_thewayiareradio",
+ "video_id": "U5rLz5AZBIA",
+ "orig_duration": 196.1796,
+ "yt_duration": 211.6963,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9796,
+ "similarity": 0.8994,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 125.1076,
+   "yt_start": 0.7552,
+   "rate": 0.9999767,
+   "similarity": 0.971
+  },
+  {
+   "orig_start": 125.1076,
+   "orig_end": 145.0303,
+   "yt_start": 176.0725,
+   "rate": 0.9999767,
+   "similarity": 0.6944
+  },
+  {
+   "orig_start": 145.0303,
+   "orig_end": 174.4283,
+   "yt_start": 179.2571,
+   "rate": 0.9999767,
+   "similarity": 0.8205
+  },
+  {
+   "orig_start": 175.45,
+   "orig_end": 183.529,
+   "yt_start": 8.8264,
+   "rate": 0.9999767,
+   "similarity": 0.8039
+  },
+  {
+   "orig_start": 183.529,
+   "orig_end": 193.0492,
+   "yt_start": 8.5363,
+   "rate": 0.9999767,
+   "similarity": 0.7129
+  }
+ ],
+ "missing": [
+  [
+   174.4283,
+   175.45
+  ],
+  [
+   193.0492,
+   196.1796
+  ]
+ ]
+}

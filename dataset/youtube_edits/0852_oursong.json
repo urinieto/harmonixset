@@ -1,0 +1,52 @@
+{
+ "file": "0852_oursong",
+ "video_id": "pYEDhbdMAyU",
+ "orig_duration": 201.4041,
+ "yt_duration": 200.5507,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.8727,
+ "similarity": 0.7532,
+ "timing_error_ms": 0.45,
+ "blocks": [
+  {
+   "orig_start": 12.5388,
+   "orig_end": 64.7837,
+   "yt_start": 12.3824,
+   "rate": 0.9999743,
+   "similarity": 0.7996
+  },
+  {
+   "orig_start": 67.036,
+   "orig_end": 116.9473,
+   "yt_start": 66.8783,
+   "rate": 0.9999743,
+   "similarity": 0.7451
+  },
+  {
+   "orig_start": 128.0813,
+   "orig_end": 200.7119,
+   "yt_start": 127.9219,
+   "rate": 0.9999743,
+   "similarity": 0.7255
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   12.5388
+  ],
+  [
+   64.7837,
+   67.036
+  ],
+  [
+   116.9473,
+   128.0813
+  ],
+  [
+   200.7119,
+   201.4041
+  ]
+ ]
+}

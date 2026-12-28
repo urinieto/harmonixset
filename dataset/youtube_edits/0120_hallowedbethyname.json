@@ -1,0 +1,30 @@
+{
+ "file": "0120_hallowedbethyname",
+ "video_id": "wWmv1CYzeg8",
+ "orig_duration": 480.6269,
+ "yt_duration": 484.4844,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9755,
+ "similarity": 0.7273,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 8.2895,
+   "orig_end": 467.4742,
+   "yt_start": 18.3686,
+   "rate": 0.9999998,
+   "similarity": 0.7273
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   8.2895
+  ],
+  [
+   467.4742,
+   480.6269
+  ]
+ ]
+}

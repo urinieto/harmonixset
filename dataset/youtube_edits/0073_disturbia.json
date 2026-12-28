@@ -1,0 +1,40 @@
+{
+ "file": "0073_disturbia",
+ "video_id": "E1mU6h4Xdxc",
+ "orig_duration": 134.9224,
+ "yt_duration": 261.4102,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9927,
+ "similarity": 0.9486,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 96.9418,
+   "yt_start": 19.0269,
+   "rate": 0.9999766,
+   "similarity": 0.9542
+  },
+  {
+   "orig_start": 96.9418,
+   "orig_end": 109.4573,
+   "yt_start": 146.6856,
+   "rate": 0.9999766,
+   "similarity": 0.9379
+  },
+  {
+   "orig_start": 109.4573,
+   "orig_end": 129.589,
+   "yt_start": 220.6383,
+   "rate": 0.9999766,
+   "similarity": 0.9285
+  }
+ ],
+ "missing": [
+  [
+   129.589,
+   134.9224
+  ]
+ ]
+}

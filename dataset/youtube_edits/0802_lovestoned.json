@@ -1,0 +1,54 @@
+{
+ "file": "0802_lovestoned",
+ "video_id": "QUuKvHHt8Sk",
+ "orig_duration": 258.9257,
+ "yt_duration": 328.2605,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9773,
+ "similarity": 0.9116,
+ "timing_error_ms": 0.09,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 192.2597,
+   "yt_start": 0.1869,
+   "rate": 0.9999814,
+   "similarity": 0.9505
+  },
+  {
+   "orig_start": 192.2597,
+   "orig_end": 223.9317,
+   "yt_start": 176.6069,
+   "rate": 0.9999814,
+   "similarity": 0.9446
+  },
+  {
+   "orig_start": 223.9317,
+   "orig_end": 239.8141,
+   "yt_start": 2.413,
+   "rate": 0.9999814,
+   "similarity": 0.6076
+  },
+  {
+   "orig_start": 239.8141,
+   "orig_end": 246.873,
+   "yt_start": 144.9837,
+   "rate": 0.9999814,
+   "similarity": 0.7552
+  },
+  {
+   "orig_start": 246.873,
+   "orig_end": 252.4458,
+   "yt_start": 159.9577,
+   "rate": 0.9999814,
+   "similarity": 0.4484
+  }
+ ],
+ "missing": [
+  [
+   252.4458,
+   258.9257
+  ]
+ ]
+}

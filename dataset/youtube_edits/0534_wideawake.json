@@ -1,0 +1,26 @@
+{
+ "file": "0534_wideawake",
+ "video_id": "k0BWlvnBmIE",
+ "orig_duration": 219.298,
+ "yt_duration": 276.8051,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9966,
+ "similarity": 0.9809,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 217.6639,
+   "yt_start": 44.3124,
+   "rate": 1.0000001,
+   "similarity": 0.9809
+  }
+ ],
+ "missing": [
+  [
+   217.6639,
+   219.298
+  ]
+ ]
+}

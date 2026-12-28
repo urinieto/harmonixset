@@ -1,0 +1,30 @@
+{
+ "file": "0325_ymca",
+ "video_id": "CeADaAg0f_w",
+ "orig_duration": 151.7976,
+ "yt_duration": 288.3788,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.9425,
+ "similarity": 0.9698,
+ "timing_error_ms": 0.31,
+ "blocks": [
+  {
+   "orig_start": 6.757,
+   "orig_end": 148.2927,
+   "yt_start": 14.9079,
+   "rate": 1.0000103,
+   "similarity": 0.9698
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   6.757
+  ],
+  [
+   148.2927,
+   151.7976
+  ]
+ ]
+}

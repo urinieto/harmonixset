@@ -1,0 +1,40 @@
+{
+ "file": "0062_dance",
+ "video_id": "tCnBrrnOefs",
+ "orig_duration": 138.1094,
+ "yt_duration": 242.272,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9755,
+ "similarity": 0.9783,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 40.3083,
+   "yt_start": 17.2913,
+   "rate": 1.0,
+   "similarity": 0.9802
+  },
+  {
+   "orig_start": 40.3083,
+   "orig_end": 76.5314,
+   "yt_start": 74.59,
+   "rate": 1.0,
+   "similarity": 0.978
+  },
+  {
+   "orig_start": 76.5314,
+   "orig_end": 125.8506,
+   "yt_start": 144.7837,
+   "rate": 1.0,
+   "similarity": 0.9769
+  }
+ ],
+ "missing": [
+  [
+   125.8506,
+   138.1094
+  ]
+ ]
+}

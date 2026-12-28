@@ -1,0 +1,30 @@
+{
+ "file": "0067_deep",
+ "video_id": "udIHm_b7-yw",
+ "orig_duration": 264.8294,
+ "yt_duration": 259.8545,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9908,
+ "similarity": 0.7495,
+ "timing_error_ms": 0.6,
+ "blocks": [
+  {
+   "orig_start": 4.0793,
+   "orig_end": 264.2889,
+   "yt_start": 0.0,
+   "rate": 0.9986355,
+   "similarity": 0.7495
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.0793
+  ],
+  [
+   264.2889,
+   264.8294
+  ]
+ ]
+}
