@@ -37,8 +37,39 @@ The annotations can be found in the [dataset directory](https://github.com/urini
     - **MusicBrainz Id**: The [MusicBrainz](https://musicbrainz.org/) identifier of the track.
     - **Acoustid Id**: The [AcoustID](https://acoustid.org/) identifier of the current track (when available).
 * [jams](https://github.com/urinieto/harmonixset/tree/master/dataset/jams): Directory containing [JAMS](https://github.com/marl/jams/) files, one per track, with beats, downbeats, segmentation, and metadata (using JAMS version 0.3.3).
-* [YouTube URLs](https://github.com/urinieto/harmonixset/blob/master/dataset/youtube_urls.csv): URLs with the associated YouTube video.
-* [YouTube Alignment Scores](https://github.com/urinieto/harmonixset/blob/master/dataset/youtube_alignment_scores.csv): Alignment scores based on Dynamic Time Warping when aligning audio from YouTube videos to the original audio used to annotate the dataset.
+* [YouTube URLs](https://github.com/urinieto/harmonixset/blob/master/dataset/youtube_urls.csv): URLs with the associated YouTube video, and by how much it had to be sped up (`speed_pct`) when known.
+* [youtube_edits](https://github.com/urinieto/harmonixset/tree/master/dataset/youtube_edits): Edit maps to go from YouTube to the original audio. See [Using YouTube Audio](#using-youtube-audio).
+* [Loudness curves](https://github.com/urinieto/harmonixset/releases/download/v1.3/Harmonix_loudness.tgz) (separate download): RMS level of the original audio, to validate alignments.
+* [YouTube Alignment Scores](https://github.com/urinieto/harmonixset/blob/master/dataset/youtube_alignment_scores.csv): Alignment scores based on Dynamic Time Warping when aligning audio from YouTube videos to the original audio used to annotate the dataset. **Deprecated**: these scores don't tell similar audio apart from unrelated audio.
+
+## Using YouTube Audio
+
+The annotated recordings were edited for a game: many have cuts, repeats, or a different speed than the released versions, so the annotations don't match the audio that you may find. For each track, an _edit map_ in `dataset/youtube_edits` describes these edits with respect to a specific YouTube video. **So far, this is a pilot with 30 tracks.**
+
+```
+pip install -r src/youtube/requirements.txt     # ffmpeg is also needed
+cd src/youtube
+python build.py            # add --render to also rebuild the original timeline
+```
+
+This writes to `dataset/youtube_annotations` the annotations moved to the timeline of each video, whose audio stays untouched. Parts of the video that were not in the game version are labeled as `unannotated`: please ignore them when training or evaluating (`regions` has the start and end of the annotated ones). With `--render`, `dataset/youtube_rendered` gets audio with the original timeline instead, to be used with the annotations as published. Make sure that you are allowed to download the videos.
+
+Each edit map has a `grade`:
+
+* `exact`: the same recording, at most with a different start or end.
+* `edited`: at least 95% of the original is there, after cuts or changes of speed.
+* `partial`: some parts are not on YouTube, and are listed in `missing`. Not used by default.
+
+### Validating an Alignment
+
+The [loudness curves](https://github.com/urinieto/harmonixset/releases/download/v1.3/Harmonix_loudness.tgz) contain the RMS level of the original recordings every 20 ms, overall and in four frequency bands, so that anybody can validate their audio. They are downloaded to `dataset/loudness` when needed:
+
+```
+python loudness.py check 0001_12step my_audio.wav                  # in the original timeline
+python loudness.py check 0001_12step youtube.m4a --map ../../dataset/youtube_edits/0001_12step.json
+```
+
+The format is described in [loudness.py](https://github.com/urinieto/harmonixset/blob/master/src/youtube/loudness.py).
 
 ## Experiment Results
 
