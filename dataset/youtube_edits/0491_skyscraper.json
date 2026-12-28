@@ -1,0 +1,26 @@
+{
+ "file": "0491_skyscraper",
+ "video_id": "r_8ydghbGSg",
+ "orig_duration": 231.3665,
+ "yt_duration": 245.8761,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9775,
+ "timing_error_ms": 0.11,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 217.9889,
+   "yt_start": 13.7418,
+   "rate": 0.9999983,
+   "similarity": 0.9775
+  }
+ ],
+ "missing": [
+  [
+   217.9889,
+   231.3665
+  ]
+ ]
+}

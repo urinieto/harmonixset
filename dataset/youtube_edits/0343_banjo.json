@@ -1,0 +1,26 @@
+{
+ "file": "0343_banjo",
+ "video_id": "i9RRBGFO1nI",
+ "orig_duration": 224.5486,
+ "yt_duration": 296.4259,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9569,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 222.7606,
+   "yt_start": 24.4064,
+   "rate": 1.0000141,
+   "similarity": 0.9569
+  }
+ ],
+ "missing": [
+  [
+   222.7606,
+   224.5486
+  ]
+ ]
+}

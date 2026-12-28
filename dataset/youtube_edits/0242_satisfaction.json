@@ -1,0 +1,109 @@
+{
+ "file": "0242_satisfaction",
+ "video_id": "a0fkNdPiIL4",
+ "orig_duration": 142.7069,
+ "yt_duration": 146.7501,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.8454,
+ "similarity": 0.7348,
+ "timing_error_ms": 0.83,
+ "blocks": [
+  {
+   "orig_start": 5.3403,
+   "orig_end": 20.7919,
+   "yt_start": 2.0904,
+   "rate": 1.0002905,
+   "similarity": 0.8678
+  },
+  {
+   "orig_start": 20.7919,
+   "orig_end": 26.0977,
+   "yt_start": 13.852,
+   "rate": 1.0002905,
+   "similarity": 0.8824
+  },
+  {
+   "orig_start": 26.0977,
+   "orig_end": 56.8409,
+   "yt_start": 41.3059,
+   "rate": 1.0002905,
+   "similarity": 0.8428
+  },
+  {
+   "orig_start": 63.3773,
+   "orig_end": 68.4524,
+   "yt_start": 93.3646,
+   "rate": 1.0002905,
+   "similarity": 0.4862
+  },
+  {
+   "orig_start": 70.2171,
+   "orig_end": 75.9974,
+   "yt_start": 55.9117,
+   "rate": 1.0002905,
+   "similarity": 0.7749
+  },
+  {
+   "orig_start": 75.9974,
+   "orig_end": 85.0779,
+   "yt_start": 46.9214,
+   "rate": 1.0002905,
+   "similarity": 0.574
+  },
+  {
+   "orig_start": 93.2746,
+   "orig_end": 96.0826,
+   "yt_start": 121.9868,
+   "rate": 1.0002905,
+   "similarity": 0.4845
+  },
+  {
+   "orig_start": 96.0826,
+   "orig_end": 105.0455,
+   "yt_start": 110.0219,
+   "rate": 1.0002905,
+   "similarity": 0.4658
+  },
+  {
+   "orig_start": 108.0409,
+   "orig_end": 113.9852,
+   "yt_start": 121.9837,
+   "rate": 1.0002905,
+   "similarity": 0.3358
+  },
+  {
+   "orig_start": 113.9852,
+   "orig_end": 136.4949,
+   "yt_start": 124.2339,
+   "rate": 1.0002905,
+   "similarity": 0.8157
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.3403
+  ],
+  [
+   56.8409,
+   63.3773
+  ],
+  [
+   68.4524,
+   70.2171
+  ],
+  [
+   85.0779,
+   93.2746
+  ],
+  [
+   105.0455,
+   108.0409
+  ],
+  [
+   136.4949,
+   142.7069
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "file": "0273_technologic",
+ "video_id": "fnWypQz6X2U",
+ "orig_duration": 145.0057,
+ "yt_duration": 284.3283,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9851,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 7.5217,
+   "yt_start": 0.1754,
+   "rate": 1.0,
+   "similarity": 0.9892
+  },
+  {
+   "orig_start": 7.5217,
+   "orig_end": 135.6494,
+   "yt_start": 30.2854,
+   "rate": 1.0,
+   "similarity": 0.9847
+  },
+  {
+   "orig_start": 135.6494,
+   "orig_end": 144.796,
+   "yt_start": 275.1818,
+   "rate": 1.0,
+   "similarity": 0.9881
+  }
+ ],
+ "missing": [
+  [
+   144.796,
+   145.0057
+  ]
+ ]
+}

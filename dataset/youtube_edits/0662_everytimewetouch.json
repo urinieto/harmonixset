@@ -1,0 +1,70 @@
+{
+ "file": "0662_everytimewetouch",
+ "video_id": "CSoTnwyS1uQ",
+ "orig_duration": 289.9853,
+ "yt_duration": 220.9379,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.8149,
+ "similarity": 0.7733,
+ "timing_error_ms": 0.32,
+ "blocks": [
+  {
+   "orig_start": 15.5109,
+   "orig_end": 26.1805,
+   "yt_start": 0.9087,
+   "rate": 1.0323193,
+   "similarity": 0.3857
+  },
+  {
+   "orig_start": 29.8028,
+   "orig_end": 225.965,
+   "yt_start": 15.6625,
+   "rate": 1.0323193,
+   "similarity": 0.8305
+  },
+  {
+   "orig_start": 237.4008,
+   "orig_end": 259.1649,
+   "yt_start": 91.7244,
+   "rate": 1.0333401,
+   "similarity": 0.5526
+  },
+  {
+   "orig_start": 259.1649,
+   "orig_end": 263.2168,
+   "yt_start": 114.2141,
+   "rate": 1.0379175,
+   "similarity": 0.3839
+  },
+  {
+   "orig_start": 264.3662,
+   "orig_end": 267.6796,
+   "yt_start": 119.6126,
+   "rate": 1.0379175,
+   "similarity": 0.5593
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   15.5109
+  ],
+  [
+   26.1805,
+   29.8028
+  ],
+  [
+   225.965,
+   237.4008
+  ],
+  [
+   263.2168,
+   264.3662
+  ],
+  [
+   267.6796,
+   289.9853
+  ]
+ ]
+}

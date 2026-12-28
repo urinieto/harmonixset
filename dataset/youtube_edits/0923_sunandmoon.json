@@ -1,0 +1,33 @@
+{
+ "file": "0923_sunandmoon",
+ "video_id": "BsrNZU8NdRw",
+ "orig_duration": 378.88,
+ "yt_duration": 467.5439,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.988,
+ "similarity": 0.7625,
+ "timing_error_ms": 0.19,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 31.1132,
+   "yt_start": 394.0236,
+   "rate": 0.9552244,
+   "similarity": 0.4278
+  },
+  {
+   "orig_start": 31.1132,
+   "orig_end": 374.2461,
+   "yt_start": 90.6098,
+   "rate": 0.9552244,
+   "similarity": 0.7929
+  }
+ ],
+ "missing": [
+  [
+   374.2461,
+   378.88
+  ]
+ ]
+}

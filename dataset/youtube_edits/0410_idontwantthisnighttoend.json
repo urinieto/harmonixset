@@ -1,0 +1,33 @@
+{
+ "file": "0410_idontwantthisnighttoend",
+ "video_id": "-jEDdFm3Nx0",
+ "orig_duration": 219.5069,
+ "yt_duration": 304.2046,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9689,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 188.8928,
+   "yt_start": 0.2094,
+   "rate": 1.000001,
+   "similarity": 0.971
+  },
+  {
+   "orig_start": 188.8928,
+   "orig_end": 216.8961,
+   "yt_start": 240.6539,
+   "rate": 1.000001,
+   "similarity": 0.9547
+  }
+ ],
+ "missing": [
+  [
+   216.8961,
+   219.5069
+  ]
+ ]
+}

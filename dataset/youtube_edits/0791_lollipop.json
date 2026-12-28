@@ -1,0 +1,44 @@
+{
+ "file": "0791_lollipop",
+ "video_id": "2IH8tNQAzSs",
+ "orig_duration": 247.1445,
+ "yt_duration": 301.9755,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.994,
+ "similarity": 0.9326,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 230.4348,
+   "yt_start": 7.8999,
+   "rate": 1.0000225,
+   "similarity": 0.957
+  },
+  {
+   "orig_start": 231.085,
+   "orig_end": 243.0665,
+   "yt_start": 44.3914,
+   "rate": 1.0000225,
+   "similarity": 0.5289
+  },
+  {
+   "orig_start": 244.0882,
+   "orig_end": 247.1445,
+   "yt_start": 290.8996,
+   "rate": 1.0,
+   "similarity": 0.6764
+  }
+ ],
+ "missing": [
+  [
+   230.4348,
+   231.085
+  ],
+  [
+   243.0665,
+   244.0882
+  ]
+ ]
+}

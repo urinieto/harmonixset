@@ -1,0 +1,30 @@
+{
+ "file": "0514_thetimeofmylife",
+ "video_id": "4BQLE_RrTSU",
+ "orig_duration": 288.9927,
+ "yt_duration": 284.7231,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9984,
+ "similarity": 0.9753,
+ "timing_error_ms": 0.17,
+ "blocks": [
+  {
+   "orig_start": 1.5436,
+   "orig_end": 285.678,
+   "yt_start": 0.0,
+   "rate": 1.002072,
+   "similarity": 0.9753
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.5436
+  ],
+  [
+   285.678,
+   288.9927
+  ]
+ ]
+}

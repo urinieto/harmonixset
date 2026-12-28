@@ -1,0 +1,47 @@
+{
+ "file": "0281_theedgeofglory",
+ "video_id": "pQkklRt_CUY",
+ "orig_duration": 161.3061,
+ "yt_duration": 320.5747,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9146,
+ "timing_error_ms": 0.1,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 84.2056,
+   "yt_start": 11.5004,
+   "rate": 1.0000095,
+   "similarity": 0.9607
+  },
+  {
+   "orig_start": 84.2056,
+   "orig_end": 113.4047,
+   "yt_start": 196.9645,
+   "rate": 1.0000095,
+   "similarity": 0.9492
+  },
+  {
+   "orig_start": 113.4047,
+   "orig_end": 142.4761,
+   "yt_start": 147.4105,
+   "rate": 1.0000095,
+   "similarity": 0.7389
+  },
+  {
+   "orig_start": 142.4761,
+   "orig_end": 158.939,
+   "yt_start": 292.735,
+   "rate": 1.0000095,
+   "similarity": 0.9283
+  }
+ ],
+ "missing": [
+  [
+   158.939,
+   161.3061
+  ]
+ ]
+}

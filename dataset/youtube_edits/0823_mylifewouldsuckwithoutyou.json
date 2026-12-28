@@ -1,0 +1,30 @@
+{
+ "file": "0823_mylifewouldsuckwithoutyou",
+ "video_id": "cRM70Jw7F4M",
+ "orig_duration": 209.6065,
+ "yt_duration": 211.2551,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9677,
+ "similarity": 0.9765,
+ "timing_error_ms": 0.09,
+ "blocks": [
+  {
+   "orig_start": 5.7469,
+   "orig_end": 208.5036,
+   "yt_start": 5.8874,
+   "rate": 1.0000006,
+   "similarity": 0.9765
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.7469
+  ],
+  [
+   208.5036,
+   209.6065
+  ]
+ ]
+}

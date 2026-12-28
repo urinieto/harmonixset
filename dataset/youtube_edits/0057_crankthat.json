@@ -1,0 +1,47 @@
+{
+ "file": "0057_crankthat",
+ "video_id": "ltrKRG1JkoM",
+ "orig_duration": 137.2473,
+ "yt_duration": 229.2971,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9868,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.8221,
+   "orig_end": 29.1627,
+   "yt_start": 0.0,
+   "rate": 1.000001,
+   "similarity": 0.9877
+  },
+  {
+   "orig_start": 29.1627,
+   "orig_end": 84.0547,
+   "yt_start": 42.0384,
+   "rate": 1.000001,
+   "similarity": 0.9877
+  },
+  {
+   "orig_start": 84.0547,
+   "orig_end": 128.0797,
+   "yt_start": 165.5261,
+   "rate": 1.000001,
+   "similarity": 0.9867
+  },
+  {
+   "orig_start": 128.0797,
+   "orig_end": 137.2473,
+   "yt_start": 216.4083,
+   "rate": 1.000001,
+   "similarity": 0.979
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.8221
+  ]
+ ]
+}

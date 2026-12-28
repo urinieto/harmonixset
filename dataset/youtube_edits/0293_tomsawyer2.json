@@ -1,0 +1,41 @@
+{
+ "file": "0293_tomsawyer2",
+ "video_id": "auLBLk4ibAk",
+ "orig_duration": 292.8849,
+ "yt_duration": 273.4614,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.9451,
+ "similarity": 0.757,
+ "timing_error_ms": 1.51,
+ "blocks": [
+  {
+   "orig_start": 3.4142,
+   "orig_end": 268.5024,
+   "yt_start": 0.6718,
+   "rate": 0.9976384,
+   "similarity": 0.7576
+  },
+  {
+   "orig_start": 276.2346,
+   "orig_end": 282.7262,
+   "yt_start": 148.9446,
+   "rate": 0.9976384,
+   "similarity": 0.7306
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.4142
+  ],
+  [
+   268.5024,
+   276.2346
+  ],
+  [
+   282.7262,
+   292.8849
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "file": "0414_illbe",
+ "video_id": "5qrTmNDZ-nc",
+ "orig_duration": 267.938,
+ "yt_duration": 247.3854,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9467,
+ "timing_error_ms": 1.55,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 199.6,
+   "yt_start": 0.7468,
+   "rate": 1.000957,
+   "similarity": 0.9651
+  },
+  {
+   "orig_start": 199.6,
+   "orig_end": 210.0926,
+   "yt_start": 200.5379,
+   "rate": 0.9993285,
+   "similarity": 0.4886
+  },
+  {
+   "orig_start": 210.0926,
+   "orig_end": 267.0664,
+   "yt_start": 190.3546,
+   "rate": 1.0010003,
+   "similarity": 0.9668
+  }
+ ],
+ "missing": [
+  [
+   267.0664,
+   267.938
+  ]
+ ]
+}

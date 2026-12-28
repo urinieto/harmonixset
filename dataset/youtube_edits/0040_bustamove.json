@@ -1,0 +1,58 @@
+{
+ "file": "0040_bustamove",
+ "video_id": "tZQQGX24Teg",
+ "orig_duration": 153.809,
+ "yt_duration": 267.9583,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9405,
+ "timing_error_ms": 0.65,
+ "blocks": [
+  {
+   "orig_start": 5.387,
+   "orig_end": 10.2501,
+   "yt_start": 0.0078,
+   "rate": 0.9984655,
+   "similarity": 0.963
+  },
+  {
+   "orig_start": 10.2501,
+   "orig_end": 61.8216,
+   "yt_start": 13.0259,
+   "rate": 0.9984655,
+   "similarity": 0.933
+  },
+  {
+   "orig_start": 61.8216,
+   "orig_end": 79.1321,
+   "yt_start": 162.3818,
+   "rate": 0.9984655,
+   "similarity": 0.9206
+  },
+  {
+   "orig_start": 79.1321,
+   "orig_end": 112.3366,
+   "yt_start": 65.4972,
+   "rate": 0.9984655,
+   "similarity": 0.9737
+  },
+  {
+   "orig_start": 112.3366,
+   "orig_end": 145.3569,
+   "yt_start": 229.141,
+   "rate": 0.9984655,
+   "similarity": 0.926
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.387
+  ],
+  [
+   145.3569,
+   153.809
+  ]
+ ]
+}

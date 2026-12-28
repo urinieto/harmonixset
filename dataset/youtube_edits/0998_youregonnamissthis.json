@@ -1,0 +1,66 @@
+{
+ "file": "0998_youregonnamissthis",
+ "video_id": "lBDN8yWyNYU",
+ "orig_duration": 223.6865,
+ "yt_duration": 222.3311,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9588,
+ "similarity": 0.6424,
+ "timing_error_ms": 1.19,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 132.6208,
+   "yt_start": 0.7782,
+   "rate": 0.9981257,
+   "similarity": 0.6742
+  },
+  {
+   "orig_start": 135.1053,
+   "orig_end": 191.5298,
+   "yt_start": 135.6303,
+   "rate": 0.9981257,
+   "similarity": 0.6585
+  },
+  {
+   "orig_start": 190.7519,
+   "orig_end": 205.7056,
+   "yt_start": 191.1726,
+   "rate": 0.9981257,
+   "similarity": 0.4754
+  },
+  {
+   "orig_start": 210.8836,
+   "orig_end": 214.6,
+   "yt_start": 211.2665,
+   "rate": 0.9981257,
+   "similarity": 0.3614
+  },
+  {
+   "orig_start": 215.2734,
+   "orig_end": 221.9761,
+   "yt_start": 215.6474,
+   "rate": 0.9971576,
+   "similarity": 0.4036
+  }
+ ],
+ "missing": [
+  [
+   132.6208,
+   135.1053
+  ],
+  [
+   205.7056,
+   210.8836
+  ],
+  [
+   214.6,
+   215.2734
+  ],
+  [
+   221.9761,
+   223.6865
+  ]
+ ]
+}

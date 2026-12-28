@@ -1,0 +1,30 @@
+{
+ "file": "0676_figure8",
+ "video_id": "rNpBahr49mA",
+ "orig_duration": 247.5624,
+ "yt_duration": 243.5309,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9931,
+ "similarity": 0.9643,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 3.3288,
+   "orig_end": 244.7815,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9643
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.3288
+  ],
+  [
+   244.7815,
+   247.5624
+  ]
+ ]
+}

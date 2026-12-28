@@ -1,0 +1,26 @@
+{
+ "file": "0401_hello",
+ "video_id": "9aoHLKP8zK4",
+ "orig_duration": 269.2441,
+ "yt_duration": 266.0775,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9487,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 265.6363,
+   "yt_start": 0.0179,
+   "rate": 1.000013,
+   "similarity": 0.9487
+  }
+ ],
+ "missing": [
+  [
+   265.6363,
+   269.2441
+  ]
+ ]
+}

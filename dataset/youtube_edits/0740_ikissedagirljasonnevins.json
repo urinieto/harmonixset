@@ -1,0 +1,58 @@
+{
+ "file": "0740_ikissedagirljasonnevins",
+ "video_id": "RXV2jwemGEo",
+ "orig_duration": 210.8865,
+ "yt_duration": 213.5307,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9753,
+ "similarity": 0.8776,
+ "timing_error_ms": 5.46,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 10.6,
+   "yt_start": 7.3202,
+   "rate": 0.9728448,
+   "similarity": 0.817
+  },
+  {
+   "orig_start": 10.6,
+   "orig_end": 187.6,
+   "yt_start": 17.6324,
+   "rate": 0.9851323,
+   "similarity": 0.9048
+  },
+  {
+   "orig_start": 187.6,
+   "orig_end": 197.3681,
+   "yt_start": 192.0008,
+   "rate": 0.9969709,
+   "similarity": 0.7427
+  },
+  {
+   "orig_start": 197.3681,
+   "orig_end": 201.9076,
+   "yt_start": 1.13,
+   "rate": 0.9851623,
+   "similarity": 0.559
+  },
+  {
+   "orig_start": 203.6839,
+   "orig_end": 207.2714,
+   "yt_start": 0.2513,
+   "rate": 0.9851623,
+   "similarity": 0.4822
+  }
+ ],
+ "missing": [
+  [
+   201.9076,
+   203.6839
+  ],
+  [
+   207.2714,
+   210.8865
+  ]
+ ]
+}

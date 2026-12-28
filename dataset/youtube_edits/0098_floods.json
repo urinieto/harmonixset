@@ -1,0 +1,44 @@
+{
+ "file": "0098_floods",
+ "video_id": "R5pr9lDaEyw",
+ "orig_duration": 424.0718,
+ "yt_duration": 419.8966,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.8902,
+ "similarity": 0.7506,
+ "timing_error_ms": 2.7,
+ "blocks": [
+  {
+   "orig_start": 4.1232,
+   "orig_end": 50.7796,
+   "yt_start": 0.0,
+   "rate": 0.9990229,
+   "similarity": 0.8757
+  },
+  {
+   "orig_start": 50.7796,
+   "orig_end": 59.7796,
+   "yt_start": 46.6082,
+   "rate": 0.9968033,
+   "similarity": 0.801
+  },
+  {
+   "orig_start": 59.7796,
+   "orig_end": 380.6097,
+   "yt_start": 55.5795,
+   "rate": 0.9993714,
+   "similarity": 0.731
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.1232
+  ],
+  [
+   380.6097,
+   424.0718
+  ]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "file": "0279_thebreaks",
+ "video_id": "5ZDUEilS5M4",
+ "orig_duration": 168.5682,
+ "yt_duration": 471.5973,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9866,
+ "similarity": 0.9708,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 102.4449,
+   "yt_start": 0.5754,
+   "rate": 0.9999996,
+   "similarity": 0.9719
+  },
+  {
+   "orig_start": 102.4449,
+   "orig_end": 157.3384,
+   "yt_start": 337.3824,
+   "rate": 0.9999996,
+   "similarity": 0.969
+  }
+ ],
+ "missing": [
+  [
+   157.3384,
+   168.5682
+  ]
+ ]
+}

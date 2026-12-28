@@ -1,0 +1,44 @@
+{
+ "file": "0111_girlsonfilm",
+ "video_id": "qtAYUnaA9Mg",
+ "orig_duration": 212.2188,
+ "yt_duration": 207.8055,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9842,
+ "similarity": 0.795,
+ "timing_error_ms": 1.98,
+ "blocks": [
+  {
+   "orig_start": 3.6575,
+   "orig_end": 199.8178,
+   "yt_start": 2.5228,
+   "rate": 0.9967702,
+   "similarity": 0.8184
+  },
+  {
+   "orig_start": 199.8178,
+   "orig_end": 205.6344,
+   "yt_start": 183.4795,
+   "rate": 0.9967702,
+   "similarity": 0.3882
+  },
+  {
+   "orig_start": 206.2381,
+   "orig_end": 212.2188,
+   "yt_start": 189.8791,
+   "rate": 0.9967702,
+   "similarity": 0.4202
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.6575
+  ],
+  [
+   205.6344,
+   206.2381
+  ]
+ ]
+}

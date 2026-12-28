@@ -1,0 +1,44 @@
+{
+ "file": "0888_russianroulettejump",
+ "video_id": "MHysRajI7pY",
+ "orig_duration": 182.2824,
+ "yt_duration": 193.9098,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9577,
+ "similarity": 0.9104,
+ "timing_error_ms": 3.25,
+ "blocks": [
+  {
+   "orig_start": 5.2361,
+   "orig_end": 148.6,
+   "yt_start": 8.5955,
+   "rate": 0.9998864,
+   "similarity": 0.9108
+  },
+  {
+   "orig_start": 148.6,
+   "orig_end": 169.6,
+   "yt_start": 151.9387,
+   "rate": 0.9902401,
+   "similarity": 0.961
+  },
+  {
+   "orig_start": 169.6,
+   "orig_end": 179.7224,
+   "yt_start": 172.7377,
+   "rate": 0.9934225,
+   "similarity": 0.8
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.2361
+  ],
+  [
+   179.7224,
+   182.2824
+  ]
+ ]
+}

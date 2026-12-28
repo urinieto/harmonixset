@@ -1,0 +1,47 @@
+{
+ "file": "0235_rudeboy",
+ "video_id": "e82VE8UtW8A",
+ "orig_duration": 146.2596,
+ "yt_duration": 224.9085,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9993,
+ "similarity": 0.9806,
+ "timing_error_ms": 0.02,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 84.3101,
+   "yt_start": 1.5236,
+   "rate": 0.9999985,
+   "similarity": 0.9806
+  },
+  {
+   "orig_start": 84.3101,
+   "orig_end": 110.3397,
+   "yt_start": 141.0051,
+   "rate": 0.9999985,
+   "similarity": 0.9806
+  },
+  {
+   "orig_start": 110.3397,
+   "orig_end": 121.4737,
+   "yt_start": 178.0692,
+   "rate": 0.9999985,
+   "similarity": 0.9815
+  },
+  {
+   "orig_start": 121.4737,
+   "orig_end": 134.1185,
+   "yt_start": 211.2721,
+   "rate": 0.9999985,
+   "similarity": 0.9799
+  }
+ ],
+ "missing": [
+  [
+   134.1185,
+   146.2596
+  ]
+ ]
+}

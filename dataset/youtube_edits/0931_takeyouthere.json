@@ -1,0 +1,40 @@
+{
+ "file": "0931_takeyouthere",
+ "video_id": "axq1jQTk84w",
+ "orig_duration": 236.4343,
+ "yt_duration": 241.3714,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9648,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 161.7603,
+   "yt_start": 22.5969,
+   "rate": 0.9999998,
+   "similarity": 0.9745
+  },
+  {
+   "orig_start": 161.7603,
+   "orig_end": 182.4493,
+   "yt_start": 50.7926,
+   "rate": 0.9999998,
+   "similarity": 0.8669
+  },
+  {
+   "orig_start": 182.4493,
+   "orig_end": 235.4703,
+   "yt_start": 188.3504,
+   "rate": 0.9999998,
+   "similarity": 0.9736
+  }
+ ],
+ "missing": [
+  [
+   235.4703,
+   236.4343
+  ]
+ ]
+}

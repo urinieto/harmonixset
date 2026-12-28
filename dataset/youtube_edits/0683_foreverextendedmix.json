@@ -1,0 +1,61 @@
+{
+ "file": "0683_foreverextendedmix",
+ "video_id": "ymOyucbZZzM",
+ "orig_duration": 225.1233,
+ "yt_duration": 345.095,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9979,
+ "similarity": 0.8615,
+ "timing_error_ms": 0.16,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 89.6275,
+   "yt_start": 60.0258,
+   "rate": 1.0001546,
+   "similarity": 0.8898
+  },
+  {
+   "orig_start": 89.6275,
+   "orig_end": 129.9257,
+   "yt_start": 179.6717,
+   "rate": 1.0001546,
+   "similarity": 0.9373
+  },
+  {
+   "orig_start": 129.9257,
+   "orig_end": 179.7224,
+   "yt_start": 129.9623,
+   "rate": 1.0001546,
+   "similarity": 0.8256
+  },
+  {
+   "orig_start": 180.2797,
+   "orig_end": 202.639,
+   "yt_start": 120.3156,
+   "rate": 1.0001546,
+   "similarity": 0.8558
+  },
+  {
+   "orig_start": 202.639,
+   "orig_end": 211.033,
+   "yt_start": 255.1931,
+   "rate": 1.0001546,
+   "similarity": 0.9218
+  },
+  {
+   "orig_start": 211.033,
+   "orig_end": 225.1233,
+   "yt_start": 8.5519,
+   "rate": 1.0001546,
+   "similarity": 0.5644
+  }
+ ],
+ "missing": [
+  [
+   179.7224,
+   180.2797
+  ]
+ ]
+}

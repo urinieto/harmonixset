@@ -1,0 +1,40 @@
+{
+ "file": "0596_bonbon",
+ "video_id": "9O72RLP5fF4",
+ "orig_duration": 186.671,
+ "yt_duration": 216.9208,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9826,
+ "similarity": 0.8937,
+ "timing_error_ms": 4.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 32.518,
+   "yt_start": 127.6288,
+   "rate": 0.9950706,
+   "similarity": 0.9259
+  },
+  {
+   "orig_start": 32.518,
+   "orig_end": 156.9886,
+   "yt_start": 51.2135,
+   "rate": 0.9950706,
+   "similarity": 0.9325
+  },
+  {
+   "orig_start": 156.9886,
+   "orig_end": 183.3448,
+   "yt_start": 128.2096,
+   "rate": 0.9950706,
+   "similarity": 0.6706
+  }
+ ],
+ "missing": [
+  [
+   183.3448,
+   186.671
+  ]
+ ]
+}

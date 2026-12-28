@@ -1,0 +1,58 @@
+{
+ "file": "0105_getdownonit",
+ "video_id": "qchPLaiKocI",
+ "orig_duration": 169.4563,
+ "yt_duration": 276.2014,
+ "pitch": 0.1723,
+ "grade": "edited",
+ "coverage": 0.9876,
+ "similarity": 0.9748,
+ "timing_error_ms": 0.86,
+ "blocks": [
+  {
+   "orig_start": 1.0087,
+   "orig_end": 10.9583,
+   "yt_start": 0.0,
+   "rate": 1.0134049,
+   "similarity": 0.967
+  },
+  {
+   "orig_start": 10.9583,
+   "orig_end": 88.0601,
+   "yt_start": 18.8874,
+   "rate": 1.0134049,
+   "similarity": 0.9747
+  },
+  {
+   "orig_start": 88.0601,
+   "orig_end": 105.7886,
+   "yt_start": 184.2577,
+   "rate": 1.0134049,
+   "similarity": 0.9763
+  },
+  {
+   "orig_start": 105.7886,
+   "orig_end": 139.0395,
+   "yt_start": 132.6599,
+   "rate": 1.0134049,
+   "similarity": 0.9759
+  },
+  {
+   "orig_start": 139.0395,
+   "orig_end": 156.6867,
+   "yt_start": 235.7681,
+   "rate": 1.0134049,
+   "similarity": 0.9756
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.0087
+  ],
+  [
+   156.6867,
+   169.4563
+  ]
+ ]
+}

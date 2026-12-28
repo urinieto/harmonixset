@@ -1,0 +1,30 @@
+{
+ "file": "0326_yougotittherightstuff",
+ "video_id": "tbIEwIwYz-c",
+ "orig_duration": 174.4457,
+ "yt_duration": 251.3792,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9836,
+ "similarity": 0.9517,
+ "timing_error_ms": 0.72,
+ "blocks": [
+  {
+   "orig_start": 0.0828,
+   "orig_end": 169.9453,
+   "yt_start": 0.0,
+   "rate": 1.0002048,
+   "similarity": 0.9517
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.0828
+  ],
+  [
+   169.9453,
+   174.4457
+  ]
+ ]
+}

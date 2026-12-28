@@ -1,0 +1,30 @@
+{
+ "file": "0877_releasemenow",
+ "video_id": "keYXzDh5JEQ",
+ "orig_duration": 253.8057,
+ "yt_duration": 251.7043,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9985,
+ "similarity": 0.9626,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.159,
+   "orig_end": 251.8622,
+   "yt_start": 0.0,
+   "rate": 1.0000043,
+   "similarity": 0.9626
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.159
+  ],
+  [
+   251.8622,
+   253.8057
+  ]
+ ]
+}

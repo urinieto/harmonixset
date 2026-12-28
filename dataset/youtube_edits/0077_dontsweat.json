@@ -1,0 +1,51 @@
+{
+ "file": "0077_dontsweat",
+ "video_id": "6Y1Emb7Jyks",
+ "orig_duration": 161.5673,
+ "yt_duration": 199.8541,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9834,
+ "similarity": 0.9365,
+ "timing_error_ms": 0.35,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 15.9273,
+   "yt_start": 3.2097,
+   "rate": 1.0000401,
+   "similarity": 0.9676
+  },
+  {
+   "orig_start": 15.9273,
+   "orig_end": 74.9293,
+   "yt_start": 28.2104,
+   "rate": 1.0000401,
+   "similarity": 0.9574
+  },
+  {
+   "orig_start": 74.9293,
+   "orig_end": 82.3712,
+   "yt_start": 69.082,
+   "rate": 1.0000401,
+   "similarity": 0.5635
+  },
+  {
+   "orig_start": 84.9138,
+   "orig_end": 147.3291,
+   "yt_start": 79.067,
+   "rate": 1.0000401,
+   "similarity": 0.9533
+  }
+ ],
+ "missing": [
+  [
+   82.3712,
+   84.9138
+  ],
+  [
+   147.3291,
+   161.5673
+  ]
+ ]
+}

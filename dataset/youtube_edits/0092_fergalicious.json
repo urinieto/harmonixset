@@ -1,0 +1,51 @@
+{
+ "file": "0092_fergalicious",
+ "video_id": "5T0utQ-XWGY",
+ "orig_duration": 148.898,
+ "yt_duration": 228.6005,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9206,
+ "timing_error_ms": 0.09,
+ "blocks": [
+  {
+   "orig_start": 2.6378,
+   "orig_end": 50.0491,
+   "yt_start": 0.0,
+   "rate": 0.9999901,
+   "similarity": 0.9793
+  },
+  {
+   "orig_start": 50.0491,
+   "orig_end": 94.643,
+   "yt_start": 99.504,
+   "rate": 0.9999901,
+   "similarity": 0.9668
+  },
+  {
+   "orig_start": 94.643,
+   "orig_end": 124.7361,
+   "yt_start": 177.5838,
+   "rate": 0.9999901,
+   "similarity": 0.8977
+  },
+  {
+   "orig_start": 124.7361,
+   "orig_end": 139.5388,
+   "yt_start": 3.0307,
+   "rate": 0.9999901,
+   "similarity": 0.6394
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.6378
+  ],
+  [
+   139.5388,
+   148.898
+  ]
+ ]
+}

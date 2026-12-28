@@ -1,0 +1,47 @@
+{
+ "file": "0054_conceited",
+ "video_id": "C2WjyuC3vPs",
+ "orig_duration": 162.2727,
+ "yt_duration": 193.1204,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9676,
+ "timing_error_ms": 0.18,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 74.4881,
+   "yt_start": 2.4883,
+   "rate": 0.999981,
+   "similarity": 0.9749
+  },
+  {
+   "orig_start": 74.4881,
+   "orig_end": 122.6346,
+   "yt_start": 134.8652,
+   "rate": 0.999981,
+   "similarity": 0.9754
+  },
+  {
+   "orig_start": 122.6346,
+   "orig_end": 140.5488,
+   "yt_start": 115.4739,
+   "rate": 0.999981,
+   "similarity": 0.911
+  },
+  {
+   "orig_start": 140.5488,
+   "orig_end": 152.0403,
+   "yt_start": 181.6292,
+   "rate": 0.999981,
+   "similarity": 0.9756
+  }
+ ],
+ "missing": [
+  [
+   152.0403,
+   162.2727
+  ]
+ ]
+}

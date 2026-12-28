@@ -1,0 +1,33 @@
+{
+ "file": "0200_oceansize",
+ "video_id": "K50oa8-iw5E",
+ "orig_duration": 263.1053,
+ "yt_duration": 440.9005,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9904,
+ "similarity": 0.6628,
+ "timing_error_ms": 2.89,
+ "blocks": [
+  {
+   "orig_start": 3.6092,
+   "orig_end": 34.0551,
+   "yt_start": 180.8028,
+   "rate": 1.0006212,
+   "similarity": 0.794
+  },
+  {
+   "orig_start": 34.0551,
+   "orig_end": 263.1053,
+   "yt_start": 211.2075,
+   "rate": 0.99984,
+   "similarity": 0.6453
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.6092
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0125_hellogoodmorning",
+ "video_id": "DkoeNLuMbcI",
+ "orig_duration": 171.6506,
+ "yt_duration": 272.6951,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9884,
+ "similarity": 0.898,
+ "timing_error_ms": 0.2,
+ "blocks": [
+  {
+   "orig_start": 1.6015,
+   "orig_end": 11.6549,
+   "yt_start": 0.0,
+   "rate": 0.9989957,
+   "similarity": 0.8943
+  },
+  {
+   "orig_start": 11.6549,
+   "orig_end": 159.2873,
+   "yt_start": 37.708,
+   "rate": 0.9989957,
+   "similarity": 0.9121
+  },
+  {
+   "orig_start": 159.2873,
+   "orig_end": 168.0993,
+   "yt_start": 0.7623,
+   "rate": 0.9989957,
+   "similarity": 0.6651
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.6015
+  ],
+  [
+   168.0993,
+   171.6506
+  ]
+ ]
+}

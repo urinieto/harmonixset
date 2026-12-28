@@ -1,0 +1,62 @@
+{
+ "file": "0135_igottafeeling",
+ "video_id": "uSD4vsh1zDA",
+ "orig_duration": 195.422,
+ "yt_duration": 291.4801,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.997,
+ "similarity": 0.9779,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 2.7013,
+   "orig_end": 17.8329,
+   "yt_start": 0.0,
+   "rate": 0.9999999,
+   "similarity": 0.9709
+  },
+  {
+   "orig_start": 18.4831,
+   "orig_end": 48.1102,
+   "yt_start": 45.7822,
+   "rate": 0.9999999,
+   "similarity": 0.9788
+  },
+  {
+   "orig_start": 48.1102,
+   "orig_end": 123.8073,
+   "yt_start": 90.4091,
+   "rate": 0.9999999,
+   "similarity": 0.9766
+  },
+  {
+   "orig_start": 123.8073,
+   "orig_end": 168.7611,
+   "yt_start": 196.1065,
+   "rate": 0.9999999,
+   "similarity": 0.9817
+  },
+  {
+   "orig_start": 168.7611,
+   "orig_end": 187.6172,
+   "yt_start": 271.0618,
+   "rate": 0.9999999,
+   "similarity": 0.9777
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.7013
+  ],
+  [
+   17.8329,
+   18.4831
+  ],
+  [
+   187.6172,
+   195.422
+  ]
+ ]
+}

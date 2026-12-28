@@ -1,0 +1,30 @@
+{
+ "file": "0750_ineedyourlove",
+ "video_id": "AtKZKl7Bgu0",
+ "orig_duration": 234.9453,
+ "yt_duration": 226.9286,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9719,
+ "similarity": 0.9673,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 6.5929,
+   "orig_end": 232.5695,
+   "yt_start": 0.4665,
+   "rate": 1.0000001,
+   "similarity": 0.9673
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   6.5929
+  ],
+  [
+   232.5695,
+   234.9453
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "file": "0130_hotstuff",
+ "video_id": "KhcaPNuaJNU",
+ "orig_duration": 144.3527,
+ "yt_duration": 231.8745,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.7945,
+ "timing_error_ms": 2.52,
+ "blocks": [
+  {
+   "orig_start": 1.2364,
+   "orig_end": 94.0625,
+   "yt_start": 0.0,
+   "rate": 0.9643076,
+   "similarity": 0.8123
+  },
+  {
+   "orig_start": 94.0625,
+   "orig_end": 138.0759,
+   "yt_start": 150.9969,
+   "rate": 0.9643076,
+   "similarity": 0.8133
+  },
+  {
+   "orig_start": 138.0759,
+   "orig_end": 142.1046,
+   "yt_start": 181.915,
+   "rate": 0.9643076,
+   "similarity": 0.3912
+  },
+  {
+   "orig_start": 142.1046,
+   "orig_end": 144.3527,
+   "yt_start": 227.7459,
+   "rate": 0.965,
+   "similarity": 0.4164
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.2364
+  ]
+ ]
+}

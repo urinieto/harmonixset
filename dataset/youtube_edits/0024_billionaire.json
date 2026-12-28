@@ -1,0 +1,37 @@
+{
+ "file": "0024_billionaire",
+ "video_id": "8aRor905cCw",
+ "orig_duration": 216.1894,
+ "yt_duration": 213.5539,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9835,
+ "similarity": 0.8996,
+ "timing_error_ms": 0.83,
+ "blocks": [
+  {
+   "orig_start": 3.9689,
+   "orig_end": 211.1489,
+   "yt_start": 0.0,
+   "rate": 0.9999895,
+   "similarity": 0.9006
+  },
+  {
+   "orig_start": 211.8223,
+   "orig_end": 216.1894,
+   "yt_start": 207.8512,
+   "rate": 0.9999895,
+   "similarity": 0.8522
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.9689
+  ],
+  [
+   211.1489,
+   211.8223
+  ]
+ ]
+}

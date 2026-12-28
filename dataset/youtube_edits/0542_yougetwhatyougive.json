@@ -1,0 +1,30 @@
+{
+ "file": "0542_yougetwhatyougive",
+ "video_id": "DL7-CKirWZE",
+ "orig_duration": 280.8163,
+ "yt_duration": 277.4552,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9953,
+ "similarity": 0.9433,
+ "timing_error_ms": 0.45,
+ "blocks": [
+  {
+   "orig_start": 0.6287,
+   "orig_end": 278.0739,
+   "yt_start": 0.0,
+   "rate": 1.0000359,
+   "similarity": 0.9433
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.6287
+  ],
+  [
+   278.0739,
+   280.8163
+  ]
+ ]
+}

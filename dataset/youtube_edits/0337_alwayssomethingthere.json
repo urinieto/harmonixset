@@ -1,0 +1,33 @@
+{
+ "file": "0337_alwayssomethingthere",
+ "video_id": "uMevu94Spew",
+ "orig_duration": 221.649,
+ "yt_duration": 219.5215,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9881,
+ "similarity": 0.9527,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 216.1298,
+   "yt_start": 0.8433,
+   "rate": 1.0000213,
+   "similarity": 0.9582
+  },
+  {
+   "orig_start": 219.2529,
+   "orig_end": 221.649,
+   "yt_start": 216.8868,
+   "rate": 1.0000213,
+   "similarity": 0.4554
+  }
+ ],
+ "missing": [
+  [
+   216.1298,
+   219.2529
+  ]
+ ]
+}

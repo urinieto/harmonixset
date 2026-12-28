@@ -1,0 +1,51 @@
+{
+ "file": "0153_lalaland",
+ "video_id": "nmjO1p9Oxrk",
+ "orig_duration": 156.2906,
+ "yt_duration": 223.0741,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9717,
+ "similarity": 0.9721,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 5.6308,
+   "orig_end": 92.7854,
+   "yt_start": 20.6469,
+   "rate": 1.0000002,
+   "similarity": 0.9762
+  },
+  {
+   "orig_start": 92.7854,
+   "orig_end": 126.7794,
+   "yt_start": 116.2577,
+   "rate": 1.0000002,
+   "similarity": 0.9693
+  },
+  {
+   "orig_start": 126.7794,
+   "orig_end": 134.7671,
+   "yt_start": 165.816,
+   "rate": 1.0000002,
+   "similarity": 0.9516
+  },
+  {
+   "orig_start": 134.7671,
+   "orig_end": 145.8546,
+   "yt_start": 199.2166,
+   "rate": 1.0000002,
+   "similarity": 0.964
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.6308
+  ],
+  [
+   145.8546,
+   156.2906
+  ]
+ ]
+}

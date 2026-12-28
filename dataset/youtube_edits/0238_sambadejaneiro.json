@@ -1,0 +1,41 @@
+{
+ "file": "0238_sambadejaneiro",
+ "video_id": "482TLT9dEqE",
+ "orig_duration": 155.2457,
+ "yt_duration": 168.6465,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9945,
+ "similarity": 0.8803,
+ "timing_error_ms": 1.62,
+ "blocks": [
+  {
+   "orig_start": 1.8228,
+   "orig_end": 82.0113,
+   "yt_start": 15.2272,
+   "rate": 1.000086,
+   "similarity": 0.8586
+  },
+  {
+   "orig_start": 82.8124,
+   "orig_end": 154.323,
+   "yt_start": 97.1298,
+   "rate": 1.000086,
+   "similarity": 0.9048
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.8228
+  ],
+  [
+   82.0113,
+   82.8124
+  ],
+  [
+   154.323,
+   155.2457
+  ]
+ ]
+}

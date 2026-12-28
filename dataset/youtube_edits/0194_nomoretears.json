@@ -1,0 +1,30 @@
+{
+ "file": "0194_nomoretears",
+ "video_id": "mX_8p7NaibQ",
+ "orig_duration": 440.1371,
+ "yt_duration": 445.4748,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9924,
+ "similarity": 0.6128,
+ "timing_error_ms": 1.51,
+ "blocks": [
+  {
+   "orig_start": 4.3458,
+   "orig_end": 438.7331,
+   "yt_start": 0.0,
+   "rate": 1.0002663,
+   "similarity": 0.6128
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.3458
+  ],
+  [
+   438.7331,
+   440.1371
+  ]
+ ]
+}

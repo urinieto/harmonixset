@@ -1,0 +1,58 @@
+{
+ "file": "0144_ishotthesheriff",
+ "video_id": "oe2hdbft5-U",
+ "orig_duration": 237.5576,
+ "yt_duration": 281.0776,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9527,
+ "similarity": 0.8889,
+ "timing_error_ms": 3.0,
+ "blocks": [
+  {
+   "orig_start": 3.8419,
+   "orig_end": 54.7068,
+   "yt_start": 0.0,
+   "rate": 0.9983351,
+   "similarity": 0.9102
+  },
+  {
+   "orig_start": 54.7068,
+   "orig_end": 105.672,
+   "yt_start": 50.9285,
+   "rate": 0.9979809,
+   "similarity": 0.8657
+  },
+  {
+   "orig_start": 105.672,
+   "orig_end": 211.4389,
+   "yt_start": 102.0019,
+   "rate": 0.997648,
+   "similarity": 0.8933
+  },
+  {
+   "orig_start": 220.8028,
+   "orig_end": 232.3838,
+   "yt_start": 217.2772,
+   "rate": 0.9997387,
+   "similarity": 0.8566
+  },
+  {
+   "orig_start": 232.3838,
+   "orig_end": 237.5576,
+   "yt_start": 202.9986,
+   "rate": 1.0001929,
+   "similarity": 0.8905
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.8419
+  ],
+  [
+   211.4389,
+   220.8028
+  ]
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "file": "0245_sayhey",
+ "video_id": "gHWMlsyjOa4",
+ "orig_duration": 173.1918,
+ "yt_duration": 236.4952,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9775,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 1.2362,
+   "orig_end": 82.6499,
+   "yt_start": 0.0,
+   "rate": 0.9999995,
+   "similarity": 0.9781
+  },
+  {
+   "orig_start": 82.6499,
+   "orig_end": 108.2034,
+   "yt_start": 122.7027,
+   "rate": 0.9999995,
+   "similarity": 0.974
+  },
+  {
+   "orig_start": 108.2034,
+   "orig_end": 129.1014,
+   "yt_start": 101.8002,
+   "rate": 0.9999995,
+   "similarity": 0.9778
+  },
+  {
+   "orig_start": 129.1014,
+   "orig_end": 149.2679,
+   "yt_start": 171.7264,
+   "rate": 0.9999995,
+   "similarity": 0.9781
+  },
+  {
+   "orig_start": 149.2679,
+   "orig_end": 160.3106,
+   "yt_start": 222.8655,
+   "rate": 0.9999995,
+   "similarity": 0.9794
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.2362
+  ],
+  [
+   160.3106,
+   173.1918
+  ]
+ ]
+}

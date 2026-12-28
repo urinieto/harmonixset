@@ -1,0 +1,33 @@
+{
+ "file": "0735_ifuseeamy",
+ "video_id": "0aEnnH6t8Ts",
+ "orig_duration": 213.2637,
+ "yt_duration": 225.9069,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9895,
+ "similarity": 0.9193,
+ "timing_error_ms": 0.41,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 206.2729,
+   "yt_start": 5.7536,
+   "rate": 1.0000282,
+   "similarity": 0.9223
+  },
+  {
+   "orig_start": 206.2729,
+   "orig_end": 210.7312,
+   "yt_start": 197.2621,
+   "rate": 1.0000282,
+   "similarity": 0.7773
+  }
+ ],
+ "missing": [
+  [
+   210.7312,
+   213.2637
+  ]
+ ]
+}

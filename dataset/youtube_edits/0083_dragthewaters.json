@@ -1,0 +1,30 @@
+{
+ "file": "0083_dragthewaters",
+ "video_id": "9s29tspuFyo",
+ "orig_duration": 300.4865,
+ "yt_duration": 295.6466,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.99,
+ "similarity": 0.7435,
+ "timing_error_ms": 1.37,
+ "blocks": [
+  {
+   "orig_start": 3.8137,
+   "orig_end": 299.5238,
+   "yt_start": 0.0,
+   "rate": 0.9997853,
+   "similarity": 0.7435
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.8137
+  ],
+  [
+   299.5238,
+   300.4865
+  ]
+ ]
+}

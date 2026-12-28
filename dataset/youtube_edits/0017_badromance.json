@@ -1,0 +1,47 @@
+{
+ "file": "0017_badromance",
+ "video_id": "qrO4YZeyl0I",
+ "orig_duration": 165.4335,
+ "yt_duration": 308.4307,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9755,
+ "similarity": 0.9528,
+ "timing_error_ms": 0.1,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 90.7653,
+   "yt_start": 28.4482,
+   "rate": 0.9999927,
+   "similarity": 0.9512
+  },
+  {
+   "orig_start": 90.7653,
+   "orig_end": 98.8226,
+   "yt_start": 199.8863,
+   "rate": 0.9999927,
+   "similarity": 0.958
+  },
+  {
+   "orig_start": 98.8226,
+   "orig_end": 123.0642,
+   "yt_start": 199.869,
+   "rate": 0.9999927,
+   "similarity": 0.9622
+  },
+  {
+   "orig_start": 123.0642,
+   "orig_end": 153.4591,
+   "yt_start": 256.3798,
+   "rate": 0.9999927,
+   "similarity": 0.9486
+  }
+ ],
+ "missing": [
+  [
+   153.4591,
+   165.4335
+  ]
+ ]
+}

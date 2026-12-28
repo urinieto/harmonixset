@@ -1,0 +1,33 @@
+{
+ "file": "0672_feelitinmybones",
+ "video_id": "loHCekf-mdE",
+ "orig_duration": 414.8767,
+ "yt_duration": 511.8476,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.9445,
+ "similarity": 0.9307,
+ "timing_error_ms": 0.87,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 19.6,
+   "yt_start": 59.1805,
+   "rate": 0.9883301,
+   "similarity": 0.9382
+  },
+  {
+   "orig_start": 19.6,
+   "orig_end": 391.6766,
+   "yt_start": 78.5549,
+   "rate": 1.0000294,
+   "similarity": 0.9304
+  }
+ ],
+ "missing": [
+  [
+   391.6766,
+   414.8767
+  ]
+ ]
+}

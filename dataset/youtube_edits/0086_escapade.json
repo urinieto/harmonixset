@@ -1,0 +1,54 @@
+{
+ "file": "0086_escapade",
+ "video_id": "UFX3gQHIroU",
+ "orig_duration": 167.0008,
+ "yt_duration": 287.8346,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9584,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 20.8384,
+   "yt_start": 1.0543,
+   "rate": 1.0009588,
+   "similarity": 0.9719
+  },
+  {
+   "orig_start": 20.8384,
+   "orig_end": 107.4952,
+   "yt_start": 46.9283,
+   "rate": 1.0009588,
+   "similarity": 0.9592
+  },
+  {
+   "orig_start": 107.4952,
+   "orig_end": 124.9218,
+   "yt_start": 183.7225,
+   "rate": 1.0009588,
+   "similarity": 0.9511
+  },
+  {
+   "orig_start": 124.9218,
+   "orig_end": 141.6402,
+   "yt_start": 234.5109,
+   "rate": 1.0009588,
+   "similarity": 0.9553
+  },
+  {
+   "orig_start": 141.6402,
+   "orig_end": 159.0102,
+   "yt_start": 267.9296,
+   "rate": 1.0009588,
+   "similarity": 0.9482
+  }
+ ],
+ "missing": [
+  [
+   159.0102,
+   167.0008
+  ]
+ ]
+}

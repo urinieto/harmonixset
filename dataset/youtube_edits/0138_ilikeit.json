@@ -1,0 +1,40 @@
+{
+ "file": "0138_ilikeit",
+ "video_id": "X9_n8jakvWU",
+ "orig_duration": 158.1976,
+ "yt_duration": 233.198,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9841,
+ "similarity": 0.9725,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 64.7125,
+   "yt_start": 0.0906,
+   "rate": 1.0,
+   "similarity": 0.9723
+  },
+  {
+   "orig_start": 64.7125,
+   "orig_end": 132.5728,
+   "yt_start": 116.8928,
+   "rate": 1.0,
+   "similarity": 0.9756
+  },
+  {
+   "orig_start": 132.5728,
+   "orig_end": 149.4421,
+   "yt_start": 199.6475,
+   "rate": 1.0,
+   "similarity": 0.9608
+  }
+ ],
+ "missing": [
+  [
+   149.4421,
+   158.1976
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "file": "0223_reallove",
+ "video_id": "7ovf52H5ydg",
+ "orig_duration": 175.0727,
+ "yt_duration": 272.9273,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9989,
+ "similarity": 0.872,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 123.7144,
+   "yt_start": 0.5387,
+   "rate": 0.9999999,
+   "similarity": 0.8663
+  },
+  {
+   "orig_start": 123.7144,
+   "orig_end": 143.9622,
+   "yt_start": 164.6667,
+   "rate": 0.9999999,
+   "similarity": 0.8748
+  },
+  {
+   "orig_start": 143.9622,
+   "orig_end": 164.3044,
+   "yt_start": 245.5358,
+   "rate": 0.9999999,
+   "similarity": 0.9034
+  }
+ ],
+ "missing": [
+  [
+   164.3044,
+   175.0727
+  ]
+ ]
+}

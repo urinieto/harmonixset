@@ -1,0 +1,69 @@
+{
+ "file": "0137_iknowyouwantme",
+ "video_id": "0KNQB4MH0zw",
+ "orig_duration": 145.6065,
+ "yt_duration": 266.3198,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9946,
+ "similarity": 0.968,
+ "timing_error_ms": 0.08,
+ "blocks": [
+  {
+   "orig_start": 1.904,
+   "orig_end": 5.7338,
+   "yt_start": 7.5578,
+   "rate": 1.0000185,
+   "similarity": 0.8933
+  },
+  {
+   "orig_start": 5.7338,
+   "orig_end": 81.3612,
+   "yt_start": 30.2851,
+   "rate": 1.0000185,
+   "similarity": 0.9746
+  },
+  {
+   "orig_start": 81.3612,
+   "orig_end": 85.4479,
+   "yt_start": 238.1466,
+   "rate": 1.0000185,
+   "similarity": 0.9303
+  },
+  {
+   "orig_start": 85.4479,
+   "orig_end": 94.5517,
+   "yt_start": 230.8947,
+   "rate": 1.0000185,
+   "similarity": 0.9443
+  },
+  {
+   "orig_start": 95.2947,
+   "orig_end": 134.2098,
+   "yt_start": 85.8351,
+   "rate": 1.0000185,
+   "similarity": 0.9706
+  },
+  {
+   "orig_start": 134.2098,
+   "orig_end": 139.3197,
+   "yt_start": 260.7762,
+   "rate": 1.0000185,
+   "similarity": 0.9789
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.904
+  ],
+  [
+   94.5517,
+   95.2947
+  ],
+  [
+   139.3197,
+   145.6065
+  ]
+ ]
+}

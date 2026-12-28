@@ -1,0 +1,30 @@
+{
+ "file": "0047_chinacatsunflower",
+ "video_id": "oBETyXYXWeQ",
+ "orig_duration": 228.9371,
+ "yt_duration": 221.1468,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.892,
+ "similarity": 0.812,
+ "timing_error_ms": 1.77,
+ "blocks": [
+  {
+   "orig_start": 3.7034,
+   "orig_end": 205.8217,
+   "yt_start": 0.0,
+   "rate": 1.0012953,
+   "similarity": 0.812
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.7034
+  ],
+  [
+   205.8217,
+   228.9371
+  ]
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "file": "0218_policyoftruth",
+ "video_id": "g4xNBrEPlps",
+ "orig_duration": 306.9388,
+ "yt_duration": 295.056,
+ "pitch": -0.174,
+ "grade": "edited",
+ "coverage": 0.9721,
+ "similarity": 0.7311,
+ "timing_error_ms": 1.1,
+ "blocks": [
+  {
+   "orig_start": 3.609,
+   "orig_end": 146.586,
+   "yt_start": 0.0,
+   "rate": 0.9892075,
+   "similarity": 0.7734
+  },
+  {
+   "orig_start": 146.586,
+   "orig_end": 163.6288,
+   "yt_start": 137.2284,
+   "rate": 0.9900084,
+   "similarity": 0.7059
+  },
+  {
+   "orig_start": 163.6288,
+   "orig_end": 287.299,
+   "yt_start": 154.1009,
+   "rate": 0.9892207,
+   "similarity": 0.6959
+  },
+  {
+   "orig_start": 287.299,
+   "orig_end": 295.3578,
+   "yt_start": 259.6286,
+   "rate": 0.9892075,
+   "similarity": 0.4681
+  },
+  {
+   "orig_start": 301.4879,
+   "orig_end": 306.125,
+   "yt_start": 290.4689,
+   "rate": 0.9892075,
+   "similarity": 0.9117
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.609
+  ],
+  [
+   295.3578,
+   301.4879
+  ],
+  [
+   306.125,
+   306.9388
+  ]
+ ]
+}

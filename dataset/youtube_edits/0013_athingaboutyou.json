@@ -1,0 +1,37 @@
+{
+ "file": "0013_athingaboutyou",
+ "video_id": "IdcO-V1Iu1Q",
+ "orig_duration": 300.0424,
+ "yt_duration": 305.3758,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9797,
+ "similarity": 0.8644,
+ "timing_error_ms": 0.18,
+ "blocks": [
+  {
+   "orig_start": 3.853,
+   "orig_end": 234.3226,
+   "yt_start": 2.4176,
+   "rate": 1.0000023,
+   "similarity": 0.8614
+  },
+  {
+   "orig_start": 238.6648,
+   "orig_end": 300.0424,
+   "yt_start": 237.23,
+   "rate": 1.0000023,
+   "similarity": 0.8758
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.853
+  ],
+  [
+   234.3226,
+   238.6648
+  ]
+ ]
+}

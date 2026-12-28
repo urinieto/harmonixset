@@ -1,0 +1,30 @@
+{
+ "file": "0701_gottabeyou",
+ "video_id": "Xzq07ZkSnEU",
+ "orig_duration": 241.8678,
+ "yt_duration": 230.0401,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9725,
+ "similarity": 0.8078,
+ "timing_error_ms": 0.25,
+ "blocks": [
+  {
+   "orig_start": 0.14,
+   "orig_end": 230.1804,
+   "yt_start": 0.0,
+   "rate": 0.9999987,
+   "similarity": 0.8078
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.14
+  ],
+  [
+   230.1804,
+   241.8678
+  ]
+ ]
+}

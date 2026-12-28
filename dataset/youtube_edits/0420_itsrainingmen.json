@@ -1,0 +1,51 @@
+{
+ "file": "0420_itsrainingmen",
+ "video_id": "l5aZJBLAu1E",
+ "orig_duration": 211.409,
+ "yt_duration": 294.1504,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9819,
+ "similarity": 0.8853,
+ "timing_error_ms": 4.18,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 107.0889,
+   "yt_start": 0.5789,
+   "rate": 1.0022405,
+   "similarity": 0.9305
+  },
+  {
+   "orig_start": 107.0889,
+   "orig_end": 142.778,
+   "yt_start": 190.9655,
+   "rate": 1.0054528,
+   "similarity": 0.7775
+  },
+  {
+   "orig_start": 145.7037,
+   "orig_end": 201.6904,
+   "yt_start": 229.7908,
+   "rate": 1.0054528,
+   "similarity": 0.8717
+  },
+  {
+   "orig_start": 201.6904,
+   "orig_end": 209.6689,
+   "yt_start": 286.0829,
+   "rate": 1.0111601,
+   "similarity": 0.8562
+  }
+ ],
+ "missing": [
+  [
+   142.778,
+   145.7037
+  ],
+  [
+   209.6689,
+   211.409
+  ]
+ ]
+}

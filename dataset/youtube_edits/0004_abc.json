@@ -1,0 +1,37 @@
+{
+ "file": "0004_abc",
+ "video_id": "mI8YS7iHktQ",
+ "orig_duration": 180.7935,
+ "yt_duration": 174.9391,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9702,
+ "similarity": 0.8256,
+ "timing_error_ms": 1.65,
+ "blocks": [
+  {
+   "orig_start": 2.1496,
+   "orig_end": 164.1751,
+   "yt_start": 0.0,
+   "rate": 0.9993064,
+   "similarity": 0.8484
+  },
+  {
+   "orig_start": 164.1751,
+   "orig_end": 177.4105,
+   "yt_start": 147.2176,
+   "rate": 0.9993064,
+   "similarity": 0.5472
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.1496
+  ],
+  [
+   177.4105,
+   180.7935
+  ]
+ ]
+}

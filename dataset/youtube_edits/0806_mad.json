@@ -1,0 +1,26 @@
+{
+ "file": "0806_mad",
+ "video_id": "sAYuOc7_TKg",
+ "orig_duration": 251.089,
+ "yt_duration": 279.0806,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9996,
+ "similarity": 0.9647,
+ "timing_error_ms": 0.39,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 250.0434,
+   "yt_start": 29.0358,
+   "rate": 1.0000057,
+   "similarity": 0.9647
+  }
+ ],
+ "missing": [
+  [
+   250.0434,
+   251.089
+  ]
+ ]
+}

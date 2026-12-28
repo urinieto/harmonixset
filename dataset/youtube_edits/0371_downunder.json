@@ -1,0 +1,47 @@
+{
+ "file": "0371_downunder",
+ "video_id": "KaBByo0IjCE",
+ "orig_duration": 218.2269,
+ "yt_duration": 223.8868,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.941,
+ "timing_error_ms": 5.5,
+ "blocks": [
+  {
+   "orig_start": 0.271,
+   "orig_end": 19.6,
+   "yt_start": 0.0,
+   "rate": 0.9973531,
+   "similarity": 0.973
+  },
+  {
+   "orig_start": 19.6,
+   "orig_end": 28.6,
+   "yt_start": 19.2785,
+   "rate": 0.999097,
+   "similarity": 0.9541
+  },
+  {
+   "orig_start": 28.6,
+   "orig_end": 100.6,
+   "yt_start": 28.2704,
+   "rate": 0.9971339,
+   "similarity": 0.9482
+  },
+  {
+   "orig_start": 100.6,
+   "orig_end": 218.2269,
+   "yt_start": 100.064,
+   "rate": 0.9967577,
+   "similarity": 0.9304
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.271
+  ]
+ ]
+}

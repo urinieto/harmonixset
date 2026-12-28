@@ -1,0 +1,41 @@
+{
+ "file": "0321_wonderwall",
+ "video_id": "FVdjZYfDuLE",
+ "orig_duration": 267.8857,
+ "yt_duration": 258.7733,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9807,
+ "similarity": 0.7538,
+ "timing_error_ms": 2.04,
+ "blocks": [
+  {
+   "orig_start": 5.3104,
+   "orig_end": 253.7407,
+   "yt_start": 0.0,
+   "rate": 1.0000277,
+   "similarity": 0.7522
+  },
+  {
+   "orig_start": 256.0975,
+   "orig_end": 262.8499,
+   "yt_start": 250.7941,
+   "rate": 1.0000277,
+   "similarity": 0.815
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.3104
+  ],
+  [
+   253.7407,
+   256.0975
+  ],
+  [
+   262.8499,
+   267.8857
+  ]
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "file": "0776_krazy",
+ "video_id": "INsn93BBhcQ",
+ "orig_duration": 223.3469,
+ "yt_duration": 231.085,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.7979,
+ "similarity": 0.7988,
+ "timing_error_ms": 0.93,
+ "blocks": [
+  {
+   "orig_start": 12.9103,
+   "orig_end": 28.141,
+   "yt_start": 182.2884,
+   "rate": 1.0320983,
+   "similarity": 0.8549
+  },
+  {
+   "orig_start": 28.141,
+   "orig_end": 119.1648,
+   "yt_start": 59.7723,
+   "rate": 1.0320983,
+   "similarity": 0.8283
+  },
+  {
+   "orig_start": 132.3537,
+   "orig_end": 191.7039,
+   "yt_start": 151.9696,
+   "rate": 1.0320983,
+   "similarity": 0.7938
+  },
+  {
+   "orig_start": 208.8867,
+   "orig_end": 221.1585,
+   "yt_start": 215.5904,
+   "rate": 1.0320983,
+   "similarity": 0.5346
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   12.9103
+  ],
+  [
+   119.1648,
+   132.3537
+  ],
+  [
+   191.7039,
+   208.8867
+  ],
+  [
+   221.1585,
+   223.3469
+  ]
+ ]
+}

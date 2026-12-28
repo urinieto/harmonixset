@@ -1,0 +1,37 @@
+{
+ "file": "0050_clubcanthandleme",
+ "video_id": "SgM3r8xKfGE",
+ "orig_duration": 157.5445,
+ "yt_duration": 232.7104,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9994,
+ "similarity": 0.9747,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 1.9156,
+   "orig_end": 98.9155,
+   "yt_start": 8.4052,
+   "rate": 0.9999992,
+   "similarity": 0.9761
+  },
+  {
+   "orig_start": 98.9155,
+   "orig_end": 150.7439,
+   "yt_start": 180.408,
+   "rate": 0.9999992,
+   "similarity": 0.972
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.9156
+  ],
+  [
+   150.7439,
+   157.5445
+  ]
+ ]
+}

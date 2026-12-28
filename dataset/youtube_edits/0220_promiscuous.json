@@ -1,0 +1,40 @@
+{
+ "file": "0220_promiscuous",
+ "video_id": "eBo7BqQCFPI",
+ "orig_duration": 161.7241,
+ "yt_duration": 242.9736,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9929,
+ "similarity": 0.9545,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 6.3143,
+   "yt_start": 2.1322,
+   "rate": 0.9999996,
+   "similarity": 0.549
+  },
+  {
+   "orig_start": 6.3143,
+   "orig_end": 133.1417,
+   "yt_start": 4.258,
+   "rate": 0.9999996,
+   "similarity": 0.9719
+  },
+  {
+   "orig_start": 133.1417,
+   "orig_end": 157.7664,
+   "yt_start": 198.2765,
+   "rate": 0.9999996,
+   "similarity": 0.9686
+  }
+ ],
+ "missing": [
+  [
+   157.7664,
+   161.7241
+  ]
+ ]
+}

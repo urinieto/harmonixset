@@ -1,0 +1,30 @@
+{
+ "file": "0066_decentdaysandnights",
+ "video_id": "BArOiVCwpcI",
+ "orig_duration": 155.0106,
+ "yt_duration": 152.6349,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9969,
+ "similarity": 0.7353,
+ "timing_error_ms": 0.09,
+ "blocks": [
+  {
+   "orig_start": 2.2443,
+   "orig_end": 154.8779,
+   "yt_start": 0.0,
+   "rate": 1.0000086,
+   "similarity": 0.7353
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.2443
+  ],
+  [
+   154.8779,
+   155.0106
+  ]
+ ]
+}

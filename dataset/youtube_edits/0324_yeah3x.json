@@ -1,0 +1,33 @@
+{
+ "file": "0324_yeah3x",
+ "video_id": "3mC2ixOAivA",
+ "orig_duration": 158.8245,
+ "yt_duration": 256.6037,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9786,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 140.4792,
+   "yt_start": 39.3777,
+   "rate": 0.9999999,
+   "similarity": 0.9796
+  },
+  {
+   "orig_start": 140.4792,
+   "orig_end": 158.1491,
+   "yt_start": 238.9338,
+   "rate": 0.9999999,
+   "similarity": 0.9706
+  }
+ ],
+ "missing": [
+  [
+   158.1491,
+   158.8245
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0780_letmebereal",
+ "video_id": "GAxL1lKT7mA",
+ "orig_duration": 182.7788,
+ "yt_duration": 200.1328,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9761,
+ "similarity": 0.8844,
+ "timing_error_ms": 1.7,
+ "blocks": [
+  {
+   "orig_start": 3.6688,
+   "orig_end": 7.3143,
+   "yt_start": 5.6869,
+   "rate": 1.0005794,
+   "similarity": 0.3567
+  },
+  {
+   "orig_start": 8.1154,
+   "orig_end": 10.6,
+   "yt_start": 10.1361,
+   "rate": 1.0005794,
+   "similarity": 0.4232
+  },
+  {
+   "orig_start": 10.6,
+   "orig_end": 182.7788,
+   "yt_start": 12.6222,
+   "rate": 1.0000395,
+   "similarity": 0.9023
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.6688
+  ],
+  [
+   7.3143,
+   8.1154
+  ]
+ ]
+}
