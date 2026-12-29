@@ -6,26 +6,24 @@ Beats, downbeats, and functional structural annotations for 912 Western Pop trac
 
 ## Using YouTube Audio
 
-The annotated recordings were edited for a game: many have cuts, repeats, or a different speed than the released versions. For each track, an _edit map_ describes how to go from a specific YouTube video to the original recording:
+The annotations don't match the songs as released, because the recordings were edited for a game: many have cuts, repeats, or a different speed. The scripts in [src/youtube](src/youtube/README.md) apply the same edits to the audio of a YouTube video of each song, so that it matches the annotations:
 
 ```mermaid
 flowchart LR
-    V[YouTube video] --> M{{Edit map}}
-    M --> A[Annotations moved to<br/>the timeline of the video]
-    M --> R[Audio rebuilt with<br/>the original timeline]
+    V[Audio from YouTube] --> M[Same edits as<br/>in the game]
+    M --> R[Audio that matches<br/>the annotations]
 ```
 
 ```
 pip install -r src/youtube/requirements.txt     # Python 3.11 or newer. ffmpeg is also needed
-python src/youtube/build.py                     # add --render to also rebuild the original timeline
+python src/youtube/build.py
 ```
 
-| You want to use | Annotations | Audio |
-|---|---|---|
-| The videos as they are | `dataset/youtube_annotations` (already included) | `dataset/youtube_audio` |
-| The original timeline (`--render`) | `dataset/beats_and_downbeats` and `dataset/segments` | `dataset/youtube_rendered` |
+The audio is written to `dataset/youtube_rendered`, to be used with the annotations in `dataset/beats_and_downbeats` and `dataset/segments`.
 
-Of the 912 tracks, 531 are the same recording (`exact`), 376 need edits (`edited`), and 5 have parts that are not on YouTube (`partial`, skipped by default). See [src/youtube](src/youtube/README.md) for the format, how to validate your own audio, and how good the matches are.
+Of the 912 tracks, 531 are the same recording (`exact`), 376 need edits (`edited`), and 5 have parts that are not on YouTube (`partial`, skipped by default). See [src/youtube](src/youtube/README.md) for more details, such as how to validate your own audio.
+
+**Music segmentation gives nearly the same results with this audio as with the original recordings:** across 16 algorithms of [MSAF](https://github.com/urinieto/msaf) and the 912 tracks, no average score changes by more than 0.014 ([details](src/youtube/README.md#effect-on-music-segmentation)).
 
 > [!IMPORTANT]
 > Obtaining content from YouTube is intended for research purposes only. This repository doesn't contain any audio, nor gives you any rights over it: you should obtain a license for every song individually, and comply with the terms of YouTube and the laws that apply to you.
@@ -48,9 +46,7 @@ Everything is in the [dataset](dataset) directory. Each track is identified by i
 | [jams](dataset/jams) | Beats, downbeats, segments, and metadata as [JAMS](https://github.com/marl/jams/) files |
 | [metadata.csv](dataset/metadata.csv) | Title, artist, release, duration, BPM, time signature, genre, and [MusicBrainz](https://musicbrainz.org/) and [AcoustID](https://acoustid.org/) identifiers. `Ratio Bars in 4` is the percentage of bars with 4 beats |
 | [youtube_urls.csv](dataset/youtube_urls.csv) | YouTube video of each track |
-| [youtube_edits](dataset/youtube_edits) | Edit maps from YouTube to the original recordings |
-| [youtube_annotations](dataset/youtube_annotations) | Annotations in the timeline of the YouTube videos |
-| [youtube_matches.csv](dataset/youtube_matches.csv) | How well each video matches |
+| [youtube_edits](dataset/youtube_edits), [youtube_matches.csv](dataset/youtube_matches.csv) | The edits of each track, and how well its video matches |
 
 [youtube_alignment_scores.csv](dataset/youtube_alignment_scores.csv) is deprecated, since its scores don't tell similar audio apart from unrelated audio. See the [changelog](CHANGELOG.md) for the changes of each version.
 

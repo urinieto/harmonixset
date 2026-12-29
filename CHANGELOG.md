@@ -11,6 +11,11 @@ Unreleased
 - Added tests of the evaluation, and run all the tests on GitHub.
 - Removed `get_youtube_urls.py` and `download_youtube_mp3s.py`, superseded by the scripts
   in `src/youtube`.
+- `build.py` edits the audio by default, without `--render`. `dataset/youtube_annotations`
+  is not included anymore, as it only had copies of the annotations with their times moved to
+  the videos: `build.py --annotations` creates it.
+- Added a comparison of music segmentation with the original recordings and with the ones
+  rebuilt from YouTube, in `src/youtube/README.md`.
 - Shorter README. The details about YouTube are now in `src/youtube/README.md`.
 
 v1.3
