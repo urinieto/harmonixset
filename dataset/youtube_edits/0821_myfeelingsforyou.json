@@ -1,44 +1,26 @@
 {
  "file": "0821_myfeelingsforyou",
- "video_id": "8xjV_5w5_3M",
+ "video_id": "XqgXEru0Si4",
  "orig_duration": 309.4988,
- "yt_duration": 375.0356,
+ "yt_duration": 309.3928,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9376,
- "similarity": 0.9413,
- "timing_error_ms": 0.07,
+ "grade": "exact",
+ "coverage": 0.9997,
+ "similarity": 0.9797,
+ "timing_error_ms": 0.0,
  "blocks": [
   {
-   "orig_start": 0.0,
-   "orig_end": 255.0464,
-   "yt_start": 59.9237,
-   "rate": 1.0000022,
-   "similarity": 0.9578
-  },
-  {
-   "orig_start": 255.0464,
-   "orig_end": 284.9189,
-   "yt_start": 329.9705,
-   "rate": 1.0000022,
-   "similarity": 0.9054
-  },
-  {
-   "orig_start": 290.9329,
-   "orig_end": 296.008,
-   "yt_start": 365.857,
-   "rate": 1.0000022,
-   "similarity": 0.328
+   "orig_start": 0.0784,
+   "orig_end": 309.4712,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9797
   }
  ],
  "missing": [
   [
-   284.9189,
-   290.9329
-  ],
-  [
-   296.008,
-   309.4988
+   0.0,
+   0.0784
   ]
  ]
 }

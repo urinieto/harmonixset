@@ -1,33 +1,21 @@
 {
  "file": "0797_loveisgone",
- "video_id": "KUiboVNf6N8",
+ "video_id": "EGPItLevAPM",
  "orig_duration": 355.8922,
- "yt_duration": 331.1862,
+ "yt_duration": 499.1463,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9173,
- "similarity": 0.9617,
- "timing_error_ms": 0.2,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9527,
+ "timing_error_ms": 0.03,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 3.435,
-   "yt_start": 0.0987,
-   "rate": 1.0029473,
-   "similarity": 0.7852
-  },
-  {
-   "orig_start": 3.435,
-   "orig_end": 326.4726,
-   "yt_start": 0.2528,
-   "rate": 1.0029473,
-   "similarity": 0.9636
+   "orig_end": 355.8922,
+   "yt_start": 90.4053,
+   "rate": 0.9999709,
+   "similarity": 0.9527
   }
  ],
- "missing": [
-  [
-   326.4726,
-   355.8922
-  ]
- ]
+ "missing": []
 }

@@ -331,15 +331,20 @@ def line_at(knots, t):
 def bend(t, p, knots, tolerance=0.012, min_piece=8.0):
     """Adds knots to a line until it follows the measurements p at times t."""
     line = knots
-    for _ in range(12):
+    for _ in range(24):
         # Isolated errors, usually from loops, are ignored
         res = scipy.ndimage.median_filter(p - np.interp(t, *knots), 5, mode="nearest")
         kt = knots[0]
         for i in np.argsort(-np.abs(res)):
             if abs(res[i]) < tolerance:
                 return knots
-            if np.abs(kt - t[i]).min() >= min_piece:
-                kt = np.sort(np.append(kt, t[i]))
+            k = int(np.clip(np.searchsorted(kt, t[i], "right"), 1, len(kt) - 1))
+            lo, hi = kt[k - 1], kt[k]
+            if hi - lo >= 2 * min_piece:
+                # Away from the other knots: otherwise, if the speed changes all along
+                # the song, they would pile up next to the first one
+                margin = max((hi - lo) / 4, min_piece)
+                kt = np.insert(kt, k, np.clip(t[i], lo + margin, hi - margin))
                 break
         else:
             return knots

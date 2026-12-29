@@ -1,26 +1,21 @@
 {
  "file": "0339_aslongasyouloveme",
- "video_id": "R4em3LKQCAQ",
+ "video_id": "qb6r61XzkPc",
  "orig_duration": 226.7429,
- "yt_duration": 351.7127,
+ "yt_duration": 229.6918,
  "pitch": 0.0,
  "grade": "exact",
- "coverage": 0.9799,
- "similarity": 0.9586,
+ "coverage": 1.0,
+ "similarity": 0.9801,
  "timing_error_ms": 0.0,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 221.9812,
-   "yt_start": 88.4804,
-   "rate": 1.0000001,
-   "similarity": 0.9586
+   "orig_end": 226.7429,
+   "yt_start": 0.0094,
+   "rate": 1.0,
+   "similarity": 0.9801
   }
  ],
- "missing": [
-  [
-   221.9812,
-   226.7429
-  ]
- ]
+ "missing": []
 }

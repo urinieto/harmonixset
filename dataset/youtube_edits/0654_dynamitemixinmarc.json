@@ -1,30 +1,21 @@
 {
  "file": "0654_dynamitemixinmarc",
- "video_id": "Vysgv7qVYTo",
+ "video_id": "2JUNnKmZhqA",
  "orig_duration": 198.1127,
- "yt_duration": 248.1052,
+ "yt_duration": 203.9873,
  "pitch": 0.0,
  "grade": "exact",
- "coverage": 0.955,
- "similarity": 0.9072,
- "timing_error_ms": 0.08,
+ "coverage": 1.0,
+ "similarity": 0.9519,
+ "timing_error_ms": 0.0,
  "blocks": [
   {
-   "orig_start": 7.6161,
-   "orig_end": 196.7195,
-   "yt_start": 47.4414,
-   "rate": 0.9999993,
-   "similarity": 0.9072
+   "orig_start": 0.0,
+   "orig_end": 198.1127,
+   "yt_start": 0.3474,
+   "rate": 1.0,
+   "similarity": 0.9519
   }
  ],
- "missing": [
-  [
-   0.0,
-   7.6161
-  ],
-  [
-   196.7195,
-   198.1127
-  ]
- ]
+ "missing": []
 }

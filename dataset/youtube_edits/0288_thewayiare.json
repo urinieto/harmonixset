@@ -1,57 +1,29 @@
 {
  "file": "0288_thewayiare",
- "video_id": "U5rLz5AZBIA",
+ "video_id": "j6rYPmHsdXw",
  "orig_duration": 140.2253,
- "yt_duration": 211.6963,
+ "yt_duration": 134.8151,
  "pitch": 0.0,
- "grade": "edited",
- "coverage": 0.9749,
- "similarity": 0.9301,
- "timing_error_ms": 0.0,
+ "grade": "exact",
+ "coverage": 0.9878,
+ "similarity": 0.9754,
+ "timing_error_ms": 0.06,
  "blocks": [
   {
-   "orig_start": 1.8748,
-   "orig_end": 14.8592,
+   "orig_start": 0.8149,
+   "orig_end": 128.6059,
    "yt_start": 0.0,
-   "rate": 0.9999918,
-   "similarity": 0.9703
-  },
-  {
-   "orig_start": 14.8592,
-   "orig_end": 68.2419,
-   "yt_start": 21.356,
-   "rate": 0.9999918,
-   "similarity": 0.9461
-  },
-  {
-   "orig_start": 68.2419,
-   "orig_end": 86.0052,
-   "yt_start": 124.9503,
-   "rate": 0.9999918,
-   "similarity": 0.9739
-  },
-  {
-   "orig_start": 86.0052,
-   "orig_end": 119.5696,
-   "yt_start": 92.4983,
-   "rate": 0.9999918,
-   "similarity": 0.9445
-  },
-  {
-   "orig_start": 119.5696,
-   "orig_end": 127.8591,
-   "yt_start": 59.11,
-   "rate": 0.9999918,
-   "similarity": 0.612
+   "rate": 0.9999975,
+   "similarity": 0.9754
   }
  ],
  "missing": [
   [
    0.0,
-   1.8748
+   0.8149
   ],
   [
-   127.8591,
+   128.6059,
    140.2253
   ]
  ]

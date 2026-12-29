@@ -5,21 +5,28 @@
  "yt_duration": 170.3517,
  "pitch": 0.0,
  "grade": "partial",
- "coverage": 0.9088,
- "similarity": 0.9275,
- "timing_error_ms": 0.23,
+ "coverage": 0.9425,
+ "similarity": 0.9183,
+ "timing_error_ms": 0.2,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 142.3035,
-   "yt_start": 2.6073,
-   "rate": 0.9999633,
-   "similarity": 0.9275
+   "orig_end": 139.4939,
+   "yt_start": 2.6072,
+   "rate": 0.9999651,
+   "similarity": 0.9303
+  },
+  {
+   "orig_start": 139.4939,
+   "orig_end": 147.6673,
+   "yt_start": 142.0941,
+   "rate": 1.0160526,
+   "similarity": 0.7133
   }
  ],
  "missing": [
   [
-   142.3035,
+   147.6673,
    156.7608
   ]
  ]

@@ -1,30 +1,21 @@
 {
  "file": "0701_gottabeyou",
- "video_id": "Xzq07ZkSnEU",
+ "video_id": "e84VcTk5D1s",
  "orig_duration": 241.8678,
- "yt_duration": 230.0401,
+ "yt_duration": 246.4102,
  "pitch": 0.0,
  "grade": "exact",
- "coverage": 0.9725,
- "similarity": 0.8078,
- "timing_error_ms": 0.25,
+ "coverage": 1.0,
+ "similarity": 0.8267,
+ "timing_error_ms": 0.2,
  "blocks": [
   {
-   "orig_start": 0.14,
-   "orig_end": 230.1804,
-   "yt_start": 0.0,
-   "rate": 0.9999987,
-   "similarity": 0.8078
+   "orig_start": 0.0,
+   "orig_end": 241.8678,
+   "yt_start": 1.0823,
+   "rate": 0.9999975,
+   "similarity": 0.8267
   }
  ],
- "missing": [
-  [
-   0.0,
-   0.14
-  ],
-  [
-   230.1804,
-   241.8678
-  ]
- ]
+ "missing": []
 }

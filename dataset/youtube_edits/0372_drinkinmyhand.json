@@ -1,26 +1,21 @@
 {
  "file": "0372_drinkinmyhand",
- "video_id": "usGv0gB2zEU",
+ "video_id": "N4IMjz_IlNA",
  "orig_duration": 191.4253,
- "yt_duration": 215.1097,
+ "yt_duration": 191.4021,
  "pitch": 0.0,
- "grade": "edited",
- "coverage": 0.9715,
- "similarity": 0.9112,
- "timing_error_ms": 0.01,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9555,
+ "timing_error_ms": 0.0,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 183.9833,
-   "yt_start": 19.9143,
-   "rate": 0.999003,
-   "similarity": 0.9112
+   "orig_end": 191.3762,
+   "yt_start": 0.0259,
+   "rate": 1.0,
+   "similarity": 0.9555
   }
  ],
- "missing": [
-  [
-   183.9833,
-   191.4253
-  ]
- ]
+ "missing": []
 }

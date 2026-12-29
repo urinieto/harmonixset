@@ -1,65 +1,29 @@
 {
  "file": "0276_texasflood",
- "video_id": "OQuY7dHfWrM",
+ "video_id": "hIM0SpLlBJc",
  "orig_duration": 327.2098,
- "yt_duration": 320.9099,
+ "yt_duration": 345.9077,
  "pitch": 0.0,
- "grade": "edited",
- "coverage": 0.9788,
- "similarity": 0.723,
- "timing_error_ms": 4.45,
+ "grade": "exact",
+ "coverage": 0.9968,
+ "similarity": 0.8892,
+ "timing_error_ms": 0.06,
  "blocks": [
   {
-   "orig_start": 4.4965,
-   "orig_end": 123.7426,
-   "yt_start": 0.0,
-   "rate": 1.0008546,
-   "similarity": 0.7253
-  },
-  {
-   "orig_start": 126.9702,
-   "orig_end": 273.1398,
-   "yt_start": 122.5783,
-   "rate": 1.0008546,
-   "similarity": 0.7231
-  },
-  {
-   "orig_start": 274.1383,
-   "orig_end": 292.0176,
-   "yt_start": 269.8722,
-   "rate": 1.0008546,
-   "similarity": 0.7328
-  },
-  {
-   "orig_start": 291.3791,
-   "orig_end": 317.5938,
-   "yt_start": 287.1277,
-   "rate": 1.0008546,
-   "similarity": 0.7296
-  },
-  {
-   "orig_start": 317.5938,
-   "orig_end": 325.1532,
-   "yt_start": 313.3649,
-   "rate": 0.9981049,
-   "similarity": 0.6413
+   "orig_start": 3.3088,
+   "orig_end": 326.3216,
+   "yt_start": 8.3388,
+   "rate": 0.9999936,
+   "similarity": 0.8892
   }
  ],
  "missing": [
   [
    0.0,
-   4.4965
+   3.3088
   ],
   [
-   123.7426,
-   126.9702
-  ],
-  [
-   273.1398,
-   274.1383
-  ],
-  [
-   325.1532,
+   326.3216,
    327.2098
   ]
  ]
