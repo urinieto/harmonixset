@@ -8,7 +8,8 @@ in dataset/youtube_annotations. With --render, it also writes audio with the tim
 the original recordings, for the annotations as published, in dataset/youtube_rendered.
 All the tracks are validated with the loudness curves of the original recordings.
 
-Make sure that you are allowed to download the videos before using this.
+This is only intended for research purposes. You should obtain a license for every song
+individually, and comply with the terms of YouTube.
 """
 
 import argparse

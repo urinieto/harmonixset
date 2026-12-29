@@ -1,6 +1,18 @@
 Harmonix Set CHANGELOG
 ======================
 
+Unreleased
+==========
+
+- The scripts and the notebook with the analysis work with current versions of Python and
+  of the libraries. The evaluation gives the same scores as published.
+- `estimator_utils.py` ends the last line of its files, which was ignored when evaluating
+  new estimations. The published ones were right.
+- Added tests of the evaluation, and run all the tests on GitHub.
+- Removed `get_youtube_urls.py` and `download_youtube_mp3s.py`, superseded by the scripts
+  in `src/youtube`.
+- Shorter README. The details about YouTube are now in `src/youtube/README.md`.
+
 v1.3
 ====
 

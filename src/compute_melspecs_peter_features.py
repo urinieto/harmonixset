@@ -6,9 +6,10 @@
 @Author  :   Oriol Nieto
 @Contact :   onieto@adobe.com
 @License :   (C)Copyright 2024, Adobe Research
-@Desc    :   <TODO>
+@Desc    :   Log mel-spectrograms at 44.1 kHz, 100 frames per second
 """
 
+import argparse
 import os
 
 import librosa
@@ -18,26 +19,14 @@ import torch
 import torchaudio
 from tqdm import tqdm
 
-# input
-source_mp3_path = "../dataset/audio"
-metadata_file = "../dataset/metadata.csv"
-
-# output
-specs_path = "./out_peter"
-
-# device
-device = "cpu"  # 'cuda' or 'cpu'
-
+DATASET = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dataset")
 SAMPLE_RATE = 44100
-
-# ensure path is present
-os.makedirs(specs_path, exist_ok=True)
 
 
 class LogMelSpectrogram(torch.nn.Module):
     def __init__(
         self,
-        sample_rate=44100,
+        sample_rate=SAMPLE_RATE,
         n_fft=1024,
         hop_length=441,
         f_min=30,
@@ -67,26 +56,33 @@ class LogMelSpectrogram(torch.nn.Module):
         return torch.log1p(self.log_multiplier * self.spect_class(x).T)
 
 
-preprocessor = LogMelSpectrogram().to(device)
-
-
-def generate_spectograms(id, audio_path):
+def generate_spectograms(id, audio_path, specs_path, preprocessor, device):
     spectogram_path_full = f"{specs_path}/{id}_full.npy"
     if os.path.exists(spectogram_path_full):
         return True
 
-    y, sr = librosa.load(audio_path, sr=44100, mono=True)
+    y, sr = librosa.load(audio_path, sr=SAMPLE_RATE, mono=True)
     waveform = torch.FloatTensor(y).to(device)
     spec = preprocessor(waveform)
 
-    np.save(spectogram_path_full, spec)
+    np.save(spectogram_path_full, spec.cpu().numpy())
 
     return True
 
 
-metadata = pd.read_csv(metadata_file)
-total_items = len(metadata)
-for index, row in tqdm(metadata.iterrows(), total=total_items, desc="Processing"):
-    id = row["File"]
-    audio_path = f"{source_mp3_path}/{id}.mp3"
-    generate_spectograms(id, audio_path)
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(
+        description="Computes log mel-spectrograms for the Harmonix set.",
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
+    )
+    parser.add_argument("-i", "--input_dir", default=os.path.join(DATASET, "audio"))
+    parser.add_argument("-o", "--output_dir", default="./out_peter")
+    parser.add_argument("--device", default="cpu", help="cpu or cuda")
+    args = parser.parse_args()
+
+    os.makedirs(args.output_dir, exist_ok=True)
+    preprocessor = LogMelSpectrogram(device=args.device).to(args.device)
+    metadata = pd.read_csv(os.path.join(DATASET, "metadata.csv"))
+    for id in tqdm(metadata["File"], desc="Processing"):
+        audio_path = os.path.join(args.input_dir, f"{id}.mp3")
+        generate_spectograms(id, audio_path, args.output_dir, preprocessor, args.device)

@@ -3,6 +3,11 @@ Created 04-06-19 by Matt C. McCallum
 
 Code for estimating the beat positions from the mp3 audio of the Harmonix dataset 
 using the range of algorithms evaluated in the paper.
+
+The published beats of `ellis` were obtained with the MP3 decoder of macOS (CoreAudio),
+whose audio starts 12 ms earlier than the one from ffmpeg, used here. With ffmpeg, most of
+them are one frame (23 ms) later, and have lower scores. The version of librosa matters
+much less: with CoreAudio, 0.6.3 gives the published beats, and 1.0 98% of them (8 tracks).
 """
 
 
@@ -19,7 +24,6 @@ import madmom
 import argparse
 import os
 import logging
-import tempfile
 
 
 logging.basicConfig(level=logging.INFO)
@@ -119,7 +123,7 @@ def ellis(audio_filename):
         list(float) - The estimates of the beat positions in the audio as a list of positions in seconds.
     """
     signal, _ = librosa.load(audio_filename)
-    _, result = librosa.beat.beat_track(signal, units='time')
+    _, result = librosa.beat.beat_track(y=signal, units='time')
     return result, audio_filename
 
 

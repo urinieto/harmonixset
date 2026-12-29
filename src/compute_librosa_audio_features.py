@@ -9,11 +9,12 @@ import glob
 import json
 import os
 import time
-import numpy as np
-
-from pqdm.processes import pqdm
+from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 
 import librosa
+import numpy as np
+from tqdm import tqdm
 
 
 INPUT_DIR = "mp3s"
@@ -120,21 +121,15 @@ if __name__ == "__main__":
     start_time = time.time()
 
     # Create output dir if doesn't exist
-    if not os.path.exists(args.output_dir):
-        os.makedirs(args.output_dir)
+    os.makedirs(args.output_dir, exist_ok=True)
 
     # Read mp3s
     mp3s = glob.glob(os.path.join(args.input_dir, "*.mp3"))
 
     # Compute features for each mp3 in parallel
-    pqdm_args = [[mp3_file, args.output_dir] for mp3_file in mp3s]
-
-    pqdm(
-        pqdm_args,
-        compute_all_features,
-        n_jobs=args.n_jobs,
-        argument_type="args",
-    )
+    compute = partial(compute_all_features, output_dir=args.output_dir)
+    with ProcessPoolExecutor(args.n_jobs) as ex:
+        list(tqdm(ex.map(compute, mp3s), total=len(mp3s)))
 
     # Save parameters
     save_params(args.output_dir)

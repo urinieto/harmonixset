@@ -4,7 +4,7 @@ Created 09-01-19 by Matt C. McCallum
 
 
 # Local imports
-from harmonix_dataset import HarmonixDataset 
+from harmonix_dataset import HarmonixDataset
 
 # Third party imports
 import mir_eval
@@ -14,8 +14,9 @@ import matplotlib.pyplot as plt
 
 # Python standard library imports
 import argparse
-import os
 import copy
+import glob
+import os
 
 
 ALGORITHM_DIR_MAP = {
@@ -72,11 +73,11 @@ def main(results_dir=None):
     #
     for alg, alg_dir in ALGORITHM_DIR_MAP.items():
         alg_results_dir = os.path.join(results_dir, alg_dir)
-        results_files = [os.path.join(alg_results_dir, x) for x in os.listdir(alg_results_dir)]
+        results_files = sorted(glob.glob(os.path.join(alg_results_dir, '*.txt')))
         for result_file in results_files:
             trk_id = os.path.splitext(os.path.basename(result_file))[0]
             with open(result_file, 'r') as f:
-                estimated_beats = [float(x) for x in f.read().split('\n')[:-1]]
+                estimated_beats = [float(x) for x in f.read().split()]
 
             # Compute all variations on the reference beat to compute 'Max F-Measure'
             # NOTE [matt.c.mccallum 09.02.19]: The results provided by Durand estimated the position of the end of the first
@@ -115,7 +116,7 @@ def main(results_dir=None):
     c1 = 'turquoise'
     for result_type, result_algs in plotting_results.items():
         plt.figure()
-        box2 = plt.boxplot(list(result_algs.values()), labels=list(result_algs.keys()),
+        box2 = plt.boxplot(list(result_algs.values()), tick_labels=list(result_algs.keys()),
             notch=True, patch_artist=True,
             boxprops=dict(facecolor=c1, color="purple"),
             capprops=dict(color=c1),
@@ -132,7 +133,8 @@ def main(results_dir=None):
 
 
 if __name__=='__main__':
+    THIS_PATH = os.path.dirname(os.path.abspath(__file__))
     parser = argparse.ArgumentParser(description='Evaluates the performance of beat tracking algorithms and plots these results.')
-    parser.add_argument('--results-dir', default='../results/downbeats/', type=str)
+    parser.add_argument('--results-dir', default=os.path.join(THIS_PATH, '../results/downbeats'), type=str)
     kwargs = vars(parser.parse_args())
     main(**kwargs)
