@@ -1,48 +1,21 @@
 {
  "file": "0011_areyouexperienced",
- "video_id": "XxHS9lTUN4Y",
+ "video_id": "0y-W3j7vbPY",
  "orig_duration": 257.489,
- "yt_duration": 254.2454,
- "pitch": -0.174,
- "grade": "partial",
- "coverage": 0.9355,
- "similarity": 0.8015,
- "timing_error_ms": 2.92,
+ "yt_duration": 280.4274,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9464,
+ "timing_error_ms": 0.09,
  "blocks": [
   {
-   "orig_start": 1.8248,
-   "orig_end": 168.1125,
-   "yt_start": 1.2805,
-   "rate": 0.9935954,
-   "similarity": 0.8363
-  },
-  {
-   "orig_start": 174.1497,
-   "orig_end": 243.9024,
-   "yt_start": 172.4995,
-   "rate": 0.9935954,
-   "similarity": 0.7313
-  },
-  {
-   "orig_start": 253.3065,
+   "orig_start": 0.0,
    "orig_end": 257.489,
-   "yt_start": 247.9229,
-   "rate": 0.99,
-   "similarity": 0.5881
+   "yt_start": 1.7167,
+   "rate": 0.9999918,
+   "similarity": 0.9464
   }
  ],
- "missing": [
-  [
-   0.0,
-   1.8248
-  ],
-  [
-   168.1125,
-   174.1497
-  ],
-  [
-   243.9024,
-   253.3065
-  ]
- ]
+ "missing": []
 }

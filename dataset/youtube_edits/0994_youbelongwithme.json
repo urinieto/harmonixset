@@ -1,52 +1,21 @@
 {
  "file": "0994_youbelongwithme",
- "video_id": "hZKPZBfU0bA",
+ "video_id": "4UfD7nMu8B4",
  "orig_duration": 227.3437,
- "yt_duration": 231.085,
+ "yt_duration": 227.393,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9272,
- "similarity": 0.6921,
- "timing_error_ms": 0.58,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9822,
+ "timing_error_ms": 0.0,
  "blocks": [
   {
-   "orig_start": 7.3375,
-   "orig_end": 20.48,
-   "yt_start": 7.601,
-   "rate": 0.9999366,
-   "similarity": 0.7859
-  },
-  {
-   "orig_start": 22.2215,
-   "orig_end": 65.6312,
-   "yt_start": 22.4841,
-   "rate": 0.9999366,
-   "similarity": 0.7763
-  },
-  {
-   "orig_start": 68.6614,
-   "orig_end": 222.2846,
-   "yt_start": 68.921,
-   "rate": 0.9999366,
-   "similarity": 0.6603
+   "orig_start": 0.0,
+   "orig_end": 227.3321,
+   "yt_start": 0.0609,
+   "rate": 1.0,
+   "similarity": 0.9822
   }
  ],
- "missing": [
-  [
-   0.0,
-   7.3375
-  ],
-  [
-   20.48,
-   22.2215
-  ],
-  [
-   65.6312,
-   68.6614
-  ],
-  [
-   222.2846,
-   227.3437
-  ]
- ]
+ "missing": []
 }

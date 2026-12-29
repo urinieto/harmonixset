@@ -1,91 +1,37 @@
 {
  "file": "0036_breakingthegirl",
- "video_id": "iyu04pqC8lE",
+ "video_id": "__gSF7AEX60",
  "orig_duration": 300.6433,
- "yt_duration": 276.5032,
+ "yt_duration": 315.1877,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9428,
- "similarity": 0.7079,
- "timing_error_ms": 0.97,
+ "grade": "edited",
+ "coverage": 0.9944,
+ "similarity": 0.8286,
+ "timing_error_ms": 0.09,
  "blocks": [
   {
-   "orig_start": 2.8961,
-   "orig_end": 202.6622,
+   "orig_start": 0.1339,
+   "orig_end": 289.2727,
    "yt_start": 0.0,
-   "rate": 1.0013699,
-   "similarity": 0.7264
+   "rate": 0.999996,
+   "similarity": 0.8419
   },
   {
-   "orig_start": 202.6622,
-   "orig_end": 213.2638,
-   "yt_start": 183.792,
-   "rate": 1.0026302,
-   "similarity": 0.3701
-  },
-  {
-   "orig_start": 213.2638,
-   "orig_end": 215.2491,
-   "yt_start": 194.4214,
-   "rate": 1.0094848,
-   "similarity": 0.3974
-  },
-  {
-   "orig_start": 217.7104,
-   "orig_end": 222.2638,
-   "yt_start": 198.9102,
-   "rate": 1.0094848,
-   "similarity": 0.6135
-  },
-  {
-   "orig_start": 222.2638,
-   "orig_end": 277.8035,
-   "yt_start": 203.5068,
-   "rate": 1.0016032,
-   "similarity": 0.7872
-  },
-  {
-   "orig_start": 283.2834,
-   "orig_end": 287.7765,
-   "yt_start": 232.364,
-   "rate": 1.0013699,
-   "similarity": 0.3626
-  },
-  {
-   "orig_start": 291.2479,
-   "orig_end": 295.5668,
-   "yt_start": 240.3394,
-   "rate": 1.0013699,
-   "similarity": 0.3873
-  },
-  {
-   "orig_start": 298.9917,
+   "orig_start": 290.9909,
    "orig_end": 300.6433,
-   "yt_start": 248.0939,
-   "rate": 1.0013699,
-   "similarity": 0.3878
+   "yt_start": 258.6813,
+   "rate": 0.999996,
+   "similarity": 0.4289
   }
  ],
  "missing": [
   [
    0.0,
-   2.8961
+   0.1339
   ],
   [
-   215.2491,
-   217.7104
-  ],
-  [
-   277.8035,
-   283.2834
-  ],
-  [
-   287.7765,
-   291.2479
-  ],
-  [
-   295.5668,
-   298.9917
+   289.2727,
+   290.9909
   ]
  ]
 }

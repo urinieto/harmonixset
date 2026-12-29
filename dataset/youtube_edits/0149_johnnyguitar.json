@@ -1,29 +1,29 @@
 {
  "file": "0149_johnnyguitar",
- "video_id": "A8fdEmmWm-c",
+ "video_id": "XyMmXY1F8fE",
  "orig_duration": 178.4686,
- "yt_duration": 170.5839,
+ "yt_duration": 190.1714,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.8989,
- "similarity": 0.9218,
- "timing_error_ms": 0.84,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9327,
+ "timing_error_ms": 0.11,
  "blocks": [
   {
-   "orig_start": 3.7571,
-   "orig_end": 159.6008,
-   "yt_start": 0.0,
-   "rate": 0.9997004,
-   "similarity": 0.9218
+   "orig_start": 1.6839,
+   "orig_end": 177.6215,
+   "yt_start": 1.1146,
+   "rate": 0.9999939,
+   "similarity": 0.9327
   }
  ],
  "missing": [
   [
    0.0,
-   3.7571
+   1.6839
   ],
   [
-   159.6008,
+   177.6215,
    178.4686
   ]
  ]

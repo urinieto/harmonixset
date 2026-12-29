@@ -1,128 +1,26 @@
 {
  "file": "0215_pointofknowreturn",
- "video_id": "o-R8gHj_7v8",
+ "video_id": "lCHJ4vXY4tw",
  "orig_duration": 187.742,
- "yt_duration": 191.9594,
- "pitch": 0.2578,
- "grade": "partial",
- "coverage": 0.3698,
- "similarity": 0.4397,
- "timing_error_ms": 18.4,
+ "yt_duration": 199.5059,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9861,
+ "similarity": 0.9156,
+ "timing_error_ms": 0.02,
  "blocks": [
   {
-   "orig_start": 9.5434,
-   "orig_end": 13.6649,
-   "yt_start": 7.0469,
-   "rate": 1.015,
-   "similarity": 0.4209
-  },
-  {
-   "orig_start": 30.0002,
-   "orig_end": 40.6002,
-   "yt_start": 28.1474,
-   "rate": 1.0168419,
-   "similarity": 0.4753
-  },
-  {
-   "orig_start": 40.6002,
-   "orig_end": 49.6002,
-   "yt_start": 38.9259,
-   "rate": 1.0262626,
-   "similarity": 0.5312
-  },
-  {
-   "orig_start": 52.9787,
-   "orig_end": 60.6064,
-   "yt_start": 51.5765,
-   "rate": 1.0105521,
-   "similarity": 0.4244
-  },
-  {
-   "orig_start": 67.3867,
-   "orig_end": 70.6002,
-   "yt_start": 66.1365,
-   "rate": 1.0105521,
-   "similarity": 0.3176
-  },
-  {
-   "orig_start": 84.9617,
-   "orig_end": 86.7961,
-   "yt_start": 84.2297,
-   "rate": 1.0337168,
-   "similarity": 0.3865
-  },
-  {
-   "orig_start": 124.5384,
-   "orig_end": 127.6847,
-   "yt_start": 125.7048,
-   "rate": 1.016296,
-   "similarity": 0.4268
-  },
-  {
-   "orig_start": 132.4912,
-   "orig_end": 136.6002,
-   "yt_start": 133.7873,
-   "rate": 1.016296,
-   "similarity": 0.4535
-  },
-  {
-   "orig_start": 136.6002,
-   "orig_end": 145.6002,
-   "yt_start": 137.9631,
-   "rate": 0.9956571,
-   "similarity": 0.4375
-  },
-  {
-   "orig_start": 145.6002,
-   "orig_end": 154.6002,
-   "yt_start": 146.9241,
-   "rate": 1.0130696,
-   "similarity": 0.4299
-  },
-  {
-   "orig_start": 160.7651,
-   "orig_end": 166.9996,
-   "yt_start": 162.2037,
-   "rate": 0.9995288,
-   "similarity": 0.3719
+   "orig_start": 2.5643,
+   "orig_end": 187.742,
+   "yt_start": 2.5175,
+   "rate": 0.9999959,
+   "similarity": 0.9156
   }
  ],
  "missing": [
   [
    0.0,
-   9.5434
-  ],
-  [
-   13.6649,
-   30.0002
-  ],
-  [
-   49.6002,
-   52.9787
-  ],
-  [
-   60.6064,
-   67.3867
-  ],
-  [
-   70.6002,
-   84.9617
-  ],
-  [
-   86.7961,
-   124.5384
-  ],
-  [
-   127.6847,
-   132.4912
-  ],
-  [
-   154.6002,
-   160.7651
-  ],
-  [
-   166.9996,
-   187.742
+   2.5643
   ]
  ]
 }

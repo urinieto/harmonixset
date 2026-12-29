@@ -1,41 +1,21 @@
 {
  "file": "0015_babygotback",
- "video_id": "0QVI0kUP5uc",
+ "video_id": "A__iJzzBM2w",
  "orig_duration": 148.689,
- "yt_duration": 253.5155,
+ "yt_duration": 175.4268,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.8563,
- "similarity": 0.5227,
- "timing_error_ms": 0.86,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9271,
+ "timing_error_ms": 0.22,
  "blocks": [
   {
-   "orig_start": 9.7059,
-   "orig_end": 71.0415,
-   "yt_start": 25.9812,
-   "rate": 1.0004755,
-   "similarity": 0.5054
-  },
-  {
-   "orig_start": 80.8635,
-   "orig_end": 145.4614,
-   "yt_start": 97.1726,
-   "rate": 1.0004755,
-   "similarity": 0.539
+   "orig_start": 0.0,
+   "orig_end": 148.689,
+   "yt_start": 14.111,
+   "rate": 1.000006,
+   "similarity": 0.9271
   }
  ],
- "missing": [
-  [
-   0.0,
-   9.7059
-  ],
-  [
-   71.0415,
-   80.8635
-  ],
-  [
-   145.4614,
-   148.689
-  ]
- ]
+ "missing": []
 }

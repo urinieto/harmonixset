@@ -1,52 +1,21 @@
 {
  "file": "0145_iwantyouback",
- "video_id": "UvynvnxZJ3Q",
+ "video_id": "mPIJe7xdycY",
  "orig_duration": 204.7739,
- "yt_duration": 176.3425,
+ "yt_duration": 227.5323,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.8671,
- "similarity": 0.8662,
- "timing_error_ms": 0.7,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.944,
+ "timing_error_ms": 0.32,
  "blocks": [
   {
-   "orig_start": 4.3129,
-   "orig_end": 169.7712,
-   "yt_start": 0.0,
-   "rate": 1.0003102,
-   "similarity": 0.8959
-  },
-  {
-   "orig_start": 172.6737,
-   "orig_end": 179.6745,
-   "yt_start": 141.4595,
-   "rate": 1.0003102,
-   "similarity": 0.4025
-  },
-  {
-   "orig_start": 187.4532,
-   "orig_end": 190.82,
-   "yt_start": 142.7559,
-   "rate": 0.9920943,
-   "similarity": 0.3749
+   "orig_start": 0.0,
+   "orig_end": 204.7739,
+   "yt_start": 0.7645,
+   "rate": 0.9999902,
+   "similarity": 0.944
   }
  ],
- "missing": [
-  [
-   0.0,
-   4.3129
-  ],
-  [
-   169.7712,
-   172.6737
-  ],
-  [
-   179.6745,
-   187.4532
-  ],
-  [
-   190.82,
-   204.7739
-  ]
- ]
+ "missing": []
 }

@@ -1,25 +1,29 @@
 {
  "file": "0674_feelsocloseextendedmix",
- "video_id": "Jtbr7SGL5zU",
+ "video_id": "jtlF3YnczXw",
  "orig_duration": 270.1061,
- "yt_duration": 334.1119,
+ "yt_duration": 281.5289,
  "pitch": 0.0,
  "grade": "partial",
- "coverage": 0.8625,
- "similarity": 0.9189,
- "timing_error_ms": 0.09,
+ "coverage": 0.9117,
+ "similarity": 0.9173,
+ "timing_error_ms": 0.23,
  "blocks": [
   {
-   "orig_start": 0.0,
-   "orig_end": 232.8961,
-   "yt_start": 60.2653,
-   "rate": 1.0001512,
-   "similarity": 0.9189
+   "orig_start": 0.1633,
+   "orig_end": 246.4102,
+   "yt_start": 0.0,
+   "rate": 0.9880829,
+   "similarity": 0.9173
   }
  ],
  "missing": [
   [
-   232.8961,
+   0.0,
+   0.1633
+  ],
+  [
+   246.4102,
    270.1061
   ]
  ]

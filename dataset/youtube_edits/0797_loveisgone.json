@@ -1,138 +1,32 @@
 {
  "file": "0797_loveisgone",
- "video_id": "Lefz4yQmwcc",
+ "video_id": "KUiboVNf6N8",
  "orig_duration": 355.8922,
- "yt_duration": 202.0368,
+ "yt_duration": 331.1862,
  "pitch": 0.0,
  "grade": "partial",
- "coverage": 0.8054,
- "similarity": 0.7935,
- "timing_error_ms": 0.01,
+ "coverage": 0.9173,
+ "similarity": 0.9617,
+ "timing_error_ms": 0.2,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 3.5976,
-   "yt_start": 0.0549,
-   "rate": 0.9932375,
-   "similarity": 0.7568
+   "orig_end": 3.435,
+   "yt_start": 0.0987,
+   "rate": 1.0029473,
+   "similarity": 0.7852
   },
   {
-   "orig_start": 3.5976,
-   "orig_end": 47.3091,
-   "yt_start": 100.9372,
-   "rate": 0.9932375,
-   "similarity": 0.9434
-  },
-  {
-   "orig_start": 47.3091,
-   "orig_end": 67.0592,
-   "yt_start": 28.8858,
-   "rate": 0.9932375,
-   "similarity": 0.9083
-  },
-  {
-   "orig_start": 82.1042,
-   "orig_end": 87.6538,
-   "yt_start": 55.9967,
-   "rate": 0.9932375,
-   "similarity": 0.8708
-  },
-  {
-   "orig_start": 87.6538,
-   "orig_end": 99.7166,
-   "yt_start": 50.3345,
-   "rate": 0.9932375,
-   "similarity": 0.8884
-  },
-  {
-   "orig_start": 99.7166,
-   "orig_end": 118.0487,
-   "yt_start": 51.1414,
-   "rate": 0.9932375,
-   "similarity": 0.8426
-  },
-  {
-   "orig_start": 118.0487,
-   "orig_end": 129.8677,
-   "yt_start": 65.6247,
-   "rate": 0.9932375,
-   "similarity": 0.717
-  },
-  {
-   "orig_start": 129.8677,
-   "orig_end": 151.439,
-   "yt_start": 73.6385,
-   "rate": 0.9932375,
-   "similarity": 0.7293
-  },
-  {
-   "orig_start": 151.439,
-   "orig_end": 163.316,
-   "yt_start": 165.8342,
-   "rate": 0.9932375,
-   "similarity": 0.6053
-  },
-  {
-   "orig_start": 163.316,
-   "orig_end": 187.2442,
-   "yt_start": 73.3378,
-   "rate": 0.9932375,
-   "similarity": 0.6888
-  },
-  {
-   "orig_start": 187.2442,
-   "orig_end": 196.358,
-   "yt_start": 89.6547,
-   "rate": 0.9932375,
-   "similarity": 0.6233
-  },
-  {
-   "orig_start": 196.358,
-   "orig_end": 209.4424,
-   "yt_start": 91.2573,
-   "rate": 0.9932375,
-   "similarity": 0.6277
-  },
-  {
-   "orig_start": 209.4825,
-   "orig_end": 239.5355,
-   "yt_start": 0.0,
-   "rate": 0.9932375,
-   "similarity": 0.9633
-  },
-  {
-   "orig_start": 239.5355,
-   "orig_end": 273.3453,
-   "yt_start": 130.4186,
-   "rate": 0.9932375,
-   "similarity": 0.7479
-  },
-  {
-   "orig_start": 288.3671,
-   "orig_end": 310.8208,
-   "yt_start": 164.0203,
-   "rate": 0.9932375,
-   "similarity": 0.6599
-  },
-  {
-   "orig_start": 310.8208,
-   "orig_end": 316.5677,
-   "yt_start": 178.8726,
-   "rate": 0.9932375,
-   "similarity": 0.6247
+   "orig_start": 3.435,
+   "orig_end": 326.4726,
+   "yt_start": 0.2528,
+   "rate": 1.0029473,
+   "similarity": 0.9636
   }
  ],
  "missing": [
   [
-   67.0592,
-   82.1042
-  ],
-  [
-   273.3453,
-   288.3671
-  ],
-  [
-   316.5677,
+   326.4726,
    355.8922
   ]
  ]
