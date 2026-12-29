@@ -62,6 +62,36 @@ Each edit map has a `grade`:
 
 A summary of all the tracks is in [youtube_matches.csv](https://github.com/urinieto/harmonixset/blob/main/dataset/youtube_matches.csv).
 
+### How Good Are the Matches?
+
+We compared the original recordings with the ones on YouTube, for all the 912 tracks (56 hours):
+
+* **The annotations fit.** After rebuilding every track from YouTube, 99.7% of the beats are within 20 ms of the original, and 99.98% within 70 ms (the usual tolerance in beat tracking). This is over the 377,917 beats that could be measured, 99.7% of the total. In 794 tracks, all of them are within 20 ms.
+* **Almost all the music is there.** The edit maps cover 99.6% of the original audio. Only 28 tracks are below 98%, and 5 of them below 95%:
+
+    | Original audio found on YouTube | Tracks |
+    |---|---|
+    | 100% | 582 |
+    | 99% to 100% | 172 |
+    | 98% to 99% | 130 |
+    | 95% to 98% | 23 |
+    | Less than 95% (`partial`) | 5 |
+
+* **Many tracks were edited.** 243 tracks have cuts or repeats with respect to their video, and 105 have a different speed (by more than 0.1%, and up to 7.7%). Using the original annotations directly on audio from YouTube is wrong for these, and also for any video with a different start.
+* **Some of the published data was wrong.** 288 of the 912 YouTube links were replaced, as they were not available or had a worse match. The metadata of 19 tracks belonged to another song, artist, or release (see the [changelog](https://github.com/urinieto/harmonixset/blob/main/CHANGELOG.md)).
+* **The DTW alignment scores should not be used.** Unrelated songs get about the same score as matching ones (a median of 0.95 vs 0.97).
+
+How this was validated:
+
+| Check | Data | Result |
+|---|---|---|
+| Timing of the rebuilt audio at each beat ([check_timing.py](https://github.com/urinieto/harmonixset/blob/main/src/youtube/check_timing.py)) | 912 tracks | 99.7% within 20 ms |
+| Loudness curves, independent of the aligner ([match_dataset.py](https://github.com/urinieto/harmonixset/blob/main/src/youtube/match_dataset.py)) | 912 tracks | All of them pass |
+| Known edits applied to the originals ([benchmark.py](https://github.com/urinieto/harmonixset/blob/main/src/youtube/benchmark.py)) | 70 tracks | 98.6% within 20 ms |
+| Unrelated songs ([benchmark.py](https://github.com/urinieto/harmonixset/blob/main/src/youtube/benchmark.py)) | 10 pairs | All of them rejected |
+
+The timing of each track is in [timing.csv](https://github.com/urinieto/harmonixset/blob/main/results/youtube/timing.csv). It is measured in the same way as in the aligner, on the parts of the track that are on YouTube. A few tracks have short passages that are off by more than 40 ms (141 beats in 40 tracks). Some of these are real, and others are quiet or repetitive sounds that can't be measured well.
+
 ### Validating an Alignment
 
 The [loudness curves](https://github.com/urinieto/harmonixset/releases/download/v1.3/Harmonix_loudness.tgz) contain the RMS level of the original recordings every 20 ms, overall and in four frequency bands, so that anybody can validate their audio. They are downloaded to `dataset/loudness` when needed:
