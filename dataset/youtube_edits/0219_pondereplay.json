@@ -1,50 +1,40 @@
 {
  "file": "0219_pondereplay",
- "video_id": "oEauWw9ZGrA",
+ "video_id": "1MeFAXGFMXM",
  "orig_duration": 143.1249,
- "yt_duration": 217.2459,
+ "yt_duration": 141.4095,
  "pitch": 0.0,
  "grade": "edited",
- "coverage": 0.9754,
- "similarity": 0.9519,
- "timing_error_ms": 0.02,
+ "coverage": 0.9911,
+ "similarity": 0.9505,
+ "timing_error_ms": 0.51,
  "blocks": [
   {
-   "orig_start": 5.805,
-   "orig_end": 11.8639,
-   "yt_start": 203.2006,
-   "rate": 0.9999987,
-   "similarity": 0.5921
+   "orig_start": 2.0434,
+   "orig_end": 88.3635,
+   "yt_start": 0.0009,
+   "rate": 1.0000152,
+   "similarity": 0.9523
   },
   {
-   "orig_start": 11.8639,
-   "orig_end": 21.2563,
-   "yt_start": 10.4782,
-   "rate": 0.9999987,
-   "similarity": 0.9706
-  },
-  {
-   "orig_start": 21.2563,
-   "orig_end": 87.3055,
-   "yt_start": 29.5679,
-   "rate": 0.9999987,
-   "similarity": 0.9691
-  },
-  {
-   "orig_start": 87.3055,
-   "orig_end": 141.0551,
-   "yt_start": 163.4963,
-   "rate": 0.9999987,
-   "similarity": 0.9682
+   "orig_start": 89.7451,
+   "orig_end": 138.2168,
+   "yt_start": 87.704,
+   "rate": 1.0000152,
+   "similarity": 0.9472
   }
  ],
  "missing": [
   [
    0.0,
-   5.805
+   2.0434
   ],
   [
-   141.0551,
+   88.3635,
+   89.7451
+  ],
+  [
+   138.2168,
    143.1249
   ]
  ]

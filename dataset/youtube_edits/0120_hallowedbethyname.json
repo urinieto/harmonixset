@@ -1,29 +1,36 @@
 {
  "file": "0120_hallowedbethyname",
- "video_id": "wWmv1CYzeg8",
+ "video_id": "UAcSlxp6t5Q",
  "orig_duration": 480.6269,
- "yt_duration": 484.4844,
+ "yt_duration": 494.6315,
  "pitch": 0.0,
- "grade": "exact",
- "coverage": 0.9755,
- "similarity": 0.7273,
- "timing_error_ms": 0.01,
+ "grade": "edited",
+ "coverage": 0.9878,
+ "similarity": 0.9289,
+ "timing_error_ms": 0.28,
  "blocks": [
   {
-   "orig_start": 8.2895,
-   "orig_end": 467.4742,
-   "yt_start": 18.3686,
-   "rate": 0.9999998,
-   "similarity": 0.7273
+   "orig_start": 0.0,
+   "orig_end": 457.6305,
+   "yt_start": 0.0978,
+   "rate": 0.9999988,
+   "similarity": 0.9319
+  },
+  {
+   "orig_start": 458.9192,
+   "orig_end": 467.0113,
+   "yt_start": 459.0164,
+   "rate": 0.9999988,
+   "similarity": 0.7639
   }
  ],
  "missing": [
   [
-   0.0,
-   8.2895
+   457.6305,
+   458.9192
   ],
   [
-   467.4742,
+   467.0113,
    480.6269
   ]
  ]

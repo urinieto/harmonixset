@@ -6,29 +6,50 @@
  "pitch": 0.0,
  "grade": "edited",
  "coverage": 0.9978,
- "similarity": 0.9425,
- "timing_error_ms": 0.01,
+ "similarity": 0.9459,
+ "timing_error_ms": 0.44,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 177.1899,
-   "yt_start": 0.3377,
-   "rate": 1.0000215,
-   "similarity": 0.972
+   "orig_end": 166.0517,
+   "yt_start": 0.3381,
+   "rate": 1.000013,
+   "similarity": 0.9745
   },
   {
-   "orig_start": 177.1899,
+   "orig_start": 166.0517,
+   "orig_end": 177.1783,
+   "yt_start": 166.3989,
+   "rate": 1.000224,
+   "similarity": 0.9132
+  },
+  {
+   "orig_start": 177.1783,
+   "orig_end": 185.3076,
+   "yt_start": 160.8104,
+   "rate": 1.0045732,
+   "similarity": 0.871
+  },
+  {
+   "orig_start": 185.3076,
+   "orig_end": 193.9076,
+   "yt_start": 168.9769,
+   "rate": 0.9882992,
+   "similarity": 0.6962
+  },
+  {
+   "orig_start": 193.9076,
    "orig_end": 205.9146,
-   "yt_start": 160.8668,
-   "rate": 0.9945407,
-   "similarity": 0.7585
+   "yt_start": 177.4762,
+   "rate": 1.0006249,
+   "similarity": 0.8053
   },
   {
    "orig_start": 206.4718,
    "orig_end": 210.5992,
    "yt_start": 185.8898,
-   "rate": 1.0000215,
-   "similarity": 0.9566
+   "rate": 1.0000218,
+   "similarity": 0.9565
   }
  ],
  "missing": [

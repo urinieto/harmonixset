@@ -5,57 +5,73 @@
  "yt_duration": 359.8861,
  "pitch": 0.0,
  "grade": "edited",
- "coverage": 0.9936,
- "similarity": 0.9613,
- "timing_error_ms": 1.64,
+ "coverage": 1.0,
+ "similarity": 0.949,
+ "timing_error_ms": 1.44,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 13.6,
-   "yt_start": 0.1425,
-   "rate": 0.9887314,
-   "similarity": 0.8907
+   "orig_end": 12.1125,
+   "yt_start": 0.1443,
+   "rate": 0.9881635,
+   "similarity": 0.8921
   },
   {
-   "orig_start": 13.6,
-   "orig_end": 49.6,
-   "yt_start": 13.5893,
-   "rate": 0.9929361,
-   "similarity": 0.9694
+   "orig_start": 12.1125,
+   "orig_end": 48.45,
+   "yt_start": 12.1134,
+   "rate": 0.9929409,
+   "similarity": 0.967
   },
   {
-   "orig_start": 49.6,
+   "orig_start": 48.45,
    "orig_end": 64.6,
-   "yt_start": 49.335,
-   "rate": 0.9887467,
-   "similarity": 0.8188
+   "yt_start": 48.1944,
+   "rate": 0.9889803,
+   "similarity": 0.849
   },
   {
    "orig_start": 64.6,
-   "orig_end": 155.8044,
-   "yt_start": 64.1662,
-   "rate": 0.9933218,
-   "similarity": 0.9798
+   "orig_end": 155.7927,
+   "yt_start": 64.1664,
+   "rate": 0.9933176,
+   "similarity": 0.9808
   },
   {
-   "orig_start": 155.8044,
-   "orig_end": 228.5757,
-   "yt_start": 198.725,
-   "rate": 0.9933288,
-   "similarity": 0.9735
+   "orig_start": 155.7927,
+   "orig_end": 219.7093,
+   "yt_start": 198.7146,
+   "rate": 0.9932759,
+   "similarity": 0.9762
   },
   {
-   "orig_start": 230.7325,
+   "orig_start": 219.7093,
+   "orig_end": 237.2979,
+   "yt_start": 262.2014,
+   "rate": 0.990205,
+   "similarity": 0.7559
+  },
+  {
+   "orig_start": 237.2979,
+   "orig_end": 290.5846,
+   "yt_start": 279.6177,
+   "rate": 0.9932041,
+   "similarity": 0.96
+  },
+  {
+   "orig_start": 290.5846,
+   "orig_end": 298.3052,
+   "yt_start": 350.8752,
+   "rate": 0.9925854,
+   "similarity": 0.9445
+  },
+  {
+   "orig_start": 298.3052,
    "orig_end": 317.6229,
-   "yt_start": 273.1016,
-   "rate": 0.9930864,
-   "similarity": 0.9639
+   "yt_start": 332.8753,
+   "rate": 0.9925854,
+   "similarity": 0.9416
   }
  ],
- "missing": [
-  [
-   228.5757,
-   230.7325
-  ]
- ]
+ "missing": []
 }

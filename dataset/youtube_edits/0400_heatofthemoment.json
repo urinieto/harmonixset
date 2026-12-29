@@ -1,48 +1,28 @@
 {
  "file": "0400_heatofthemoment",
- "video_id": "xDpPoytXVvo",
+ "video_id": "1I-K6rfUOXY",
  "orig_duration": 229.982,
- "yt_duration": 212.1143,
+ "yt_duration": 235.4039,
  "pitch": 0.0,
  "grade": "edited",
- "coverage": 0.9776,
- "similarity": 0.9216,
- "timing_error_ms": 2.03,
+ "coverage": 1.0,
+ "similarity": 0.9373,
+ "timing_error_ms": 1.57,
  "blocks": [
   {
-   "orig_start": 0.1044,
-   "orig_end": 161.4251,
-   "yt_start": 0.0,
-   "rate": 1.0003559,
-   "similarity": 0.9388
+   "orig_start": 0.0,
+   "orig_end": 57.5158,
+   "yt_start": 0.5818,
+   "rate": 0.9999158,
+   "similarity": 0.9381
   },
   {
-   "orig_start": 163.097,
-   "orig_end": 169.4229,
-   "yt_start": 85.8277,
-   "rate": 1.0003559,
-   "similarity": 0.4082
-  },
-  {
-   "orig_start": 169.4229,
-   "orig_end": 224.3497,
-   "yt_start": 155.9129,
-   "rate": 1.0003559,
-   "similarity": 0.9302
+   "orig_start": 57.5158,
+   "orig_end": 229.982,
+   "yt_start": 58.0927,
+   "rate": 1.0003006,
+   "similarity": 0.937
   }
  ],
- "missing": [
-  [
-   0.0,
-   0.1044
-  ],
-  [
-   161.4251,
-   163.097
-  ],
-  [
-   224.3497,
-   229.982
-  ]
- ]
+ "missing": []
 }

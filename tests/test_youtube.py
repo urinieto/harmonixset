@@ -63,6 +63,18 @@ def test_align_varispeed(rate):
     assert m.to_yt(30) == pytest.approx(4 + 30 * rate, abs=0.003)
 
 
+def test_align_changing_speed():
+    """The speed drifts along the whole song, as in a DJ mix."""
+    y = song(150)
+    t = np.arange(int(140 * al.SR)) / al.SR
+    pos = 3 + 1.004 * t + 0.008 * t ** 2 / (2 * 140)  # From +0.4% to +1.2%
+    x = np.interp(pos, np.arange(len(y)) / al.SR, y).astype(np.float32)
+    m = al.align(x, y)
+    assert m.grade == "edited"
+    for i in range(5, 140, 15):
+        assert m.to_yt(i) == pytest.approx(3 + 1.004 * i + 0.008 * i ** 2 / 280, abs=0.02)
+
+
 def test_align_unrelated():
     assert al.align(song(40, seed=1), song(50, seed=2)).grade == "none"
 

@@ -4,29 +4,50 @@
  "orig_duration": 414.8767,
  "yt_duration": 511.8476,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9445,
- "similarity": 0.9307,
- "timing_error_ms": 0.87,
+ "grade": "edited",
+ "coverage": 0.9727,
+ "similarity": 0.9257,
+ "timing_error_ms": 0.08,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 19.6,
-   "yt_start": 59.1805,
-   "rate": 0.9883301,
-   "similarity": 0.9382
+   "orig_end": 8.0,
+   "yt_start": 59.1925,
+   "rate": 0.984842,
+   "similarity": 0.9362
   },
   {
-   "orig_start": 19.6,
-   "orig_end": 391.6766,
-   "yt_start": 78.5549,
-   "rate": 1.0000294,
-   "similarity": 0.9304
+   "orig_start": 8.0,
+   "orig_end": 25.0427,
+   "yt_start": 67.0713,
+   "rate": 0.9930792,
+   "similarity": 0.9249
+  },
+  {
+   "orig_start": 25.0427,
+   "orig_end": 381.9015,
+   "yt_start": 83.9961,
+   "rate": 1.0000359,
+   "similarity": 0.9329
+  },
+  {
+   "orig_start": 381.9015,
+   "orig_end": 392.6835,
+   "yt_start": 440.8656,
+   "rate": 1.0024068,
+   "similarity": 0.8858
+  },
+  {
+   "orig_start": 392.6835,
+   "orig_end": 403.4112,
+   "yt_start": 451.6736,
+   "rate": 1.0251887,
+   "similarity": 0.7194
   }
  ],
  "missing": [
   [
-   391.6766,
+   403.4112,
    414.8767
   ]
  ]

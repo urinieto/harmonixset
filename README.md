@@ -56,9 +56,9 @@ This downloads the audio, validates it, and writes to `dataset/youtube_annotatio
 
 Each edit map has a `grade`:
 
-* `exact` (502 tracks): the same recording, at most with a different start or end.
-* `edited` (397 tracks): at least 95% of the original is there, after cuts or changes of speed.
-* `partial` (13 tracks): some parts are not on YouTube, and are listed in `missing`. Not used by `build.py` by default.
+* `exact` (531 tracks): the same recording, at most with a different start or end.
+* `edited` (376 tracks): at least 95% of the original is there, after cuts or changes of speed.
+* `partial` (5 tracks): some parts are not on YouTube, and are listed in `missing`. Not used by `build.py` by default.
 
 A summary of all the tracks is in [youtube_matches.csv](https://github.com/urinieto/harmonixset/blob/main/dataset/youtube_matches.csv).
 

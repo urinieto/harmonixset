@@ -6,29 +6,36 @@
  "pitch": 0.0,
  "grade": "edited",
  "coverage": 1.0,
- "similarity": 0.901,
- "timing_error_ms": 4.4,
+ "similarity": 0.9205,
+ "timing_error_ms": 3.82,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 37.6,
-   "yt_start": 58.5731,
-   "rate": 0.9998234,
-   "similarity": 0.8689
+   "orig_end": 25.6,
+   "yt_start": 58.5852,
+   "rate": 0.9985955,
+   "similarity": 0.9153
   },
   {
-   "orig_start": 37.6,
-   "orig_end": 70.6,
-   "yt_start": 96.1665,
-   "rate": 0.9976956,
-   "similarity": 0.8393
+   "orig_start": 25.6,
+   "orig_end": 34.6,
+   "yt_start": 84.1492,
+   "rate": 1.0049648,
+   "similarity": 0.9161
   },
   {
-   "orig_start": 70.6,
+   "orig_start": 34.6,
+   "orig_end": 53.0576,
+   "yt_start": 93.1939,
+   "rate": 0.9957174,
+   "similarity": 0.9234
+  },
+  {
+   "orig_start": 53.0576,
    "orig_end": 237.9755,
-   "yt_start": 129.0977,
-   "rate": 0.9992403,
-   "similarity": 0.9203
+   "yt_start": 111.5725,
+   "rate": 0.999206,
+   "similarity": 0.9211
   }
  ],
  "missing": []

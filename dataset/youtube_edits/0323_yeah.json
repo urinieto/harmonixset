@@ -1,47 +1,77 @@
 {
  "file": "0323_yeah",
- "video_id": "GxBSyx85Kp8",
+ "video_id": "eGGsKx9TISg",
  "orig_duration": 134.9224,
- "yt_duration": 252.9814,
+ "yt_duration": 274.9243,
  "pitch": 0.0,
  "grade": "edited",
- "coverage": 0.9787,
- "similarity": 0.969,
- "timing_error_ms": 0.02,
+ "coverage": 1.0,
+ "similarity": 0.9458,
+ "timing_error_ms": 0.14,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 6.8716,
-   "yt_start": 0.7164,
-   "rate": 0.9999984,
-   "similarity": 0.9738
+   "orig_end": 6.9064,
+   "yt_start": 17.3686,
+   "rate": 1.000076,
+   "similarity": 0.9677
   },
   {
-   "orig_start": 6.8716,
-   "orig_end": 74.8596,
-   "yt_start": 16.7297,
-   "rate": 0.9999984,
-   "similarity": 0.9696
+   "orig_start": 6.9064,
+   "orig_end": 50.7689,
+   "yt_start": 33.4179,
+   "rate": 1.000076,
+   "similarity": 0.9618
   },
   {
-   "orig_start": 74.8596,
+   "orig_start": 50.7689,
+   "orig_end": 65.3278,
+   "yt_start": 205.215,
+   "rate": 1.000076,
+   "similarity": 0.8984
+  },
+  {
+   "orig_start": 65.3278,
+   "orig_end": 74.8828,
+   "yt_start": 91.7733,
+   "rate": 1.000076,
+   "similarity": 0.9576
+  },
+  {
+   "orig_start": 74.8828,
    "orig_end": 93.7142,
-   "yt_start": 212.7099,
-   "rate": 0.9999984,
-   "similarity": 0.977
+   "yt_start": 229.3304,
+   "rate": 1.000076,
+   "similarity": 0.9641
   },
   {
    "orig_start": 93.7142,
-   "orig_end": 128.7647,
-   "yt_start": 185.8426,
-   "rate": 0.9999984,
-   "similarity": 0.9628
+   "orig_end": 113.5092,
+   "yt_start": 202.4381,
+   "rate": 1.000076,
+   "similarity": 0.9571
+  },
+  {
+   "orig_start": 113.5092,
+   "orig_end": 116.5394,
+   "yt_start": 226.8063,
+   "rate": 1.000076,
+   "similarity": 0.8504
+  },
+  {
+   "orig_start": 116.5394,
+   "orig_end": 121.5665,
+   "yt_start": 225.2653,
+   "rate": 1.000076,
+   "similarity": 0.9591
+  },
+  {
+   "orig_start": 121.5665,
+   "orig_end": 134.9224,
+   "yt_start": 257.7207,
+   "rate": 1.000076,
+   "similarity": 0.8988
   }
  ],
- "missing": [
-  [
-   128.7647,
-   134.9224
-  ]
- ]
+ "missing": []
 }

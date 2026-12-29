@@ -1,40 +1,29 @@
 {
  "file": "0174_maythisbelove",
- "video_id": "MDrNunM8UHM",
+ "video_id": "Nfvc6KnxTFQ",
  "orig_duration": 200.3853,
- "yt_duration": 190.4036,
- "pitch": -0.174,
- "grade": "edited",
- "coverage": 0.951,
- "similarity": 0.7166,
- "timing_error_ms": 2.14,
+ "yt_duration": 215.6205,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9807,
+ "similarity": 0.9345,
+ "timing_error_ms": 0.35,
  "blocks": [
   {
-   "orig_start": 5.2093,
-   "orig_end": 31.4247,
-   "yt_start": 0.0,
-   "rate": 0.9926245,
-   "similarity": 0.6497
-  },
-  {
-   "orig_start": 33.0849,
-   "orig_end": 194.243,
-   "yt_start": 27.67,
-   "rate": 0.9926245,
-   "similarity": 0.7275
+   "orig_start": 3.493,
+   "orig_end": 197.4841,
+   "yt_start": 2.9489,
+   "rate": 0.9999845,
+   "similarity": 0.9345
   }
  ],
  "missing": [
   [
    0.0,
-   5.2093
+   3.493
   ],
   [
-   31.4247,
-   33.0849
-  ],
-  [
-   194.243,
+   197.4841,
    200.3853
   ]
  ]

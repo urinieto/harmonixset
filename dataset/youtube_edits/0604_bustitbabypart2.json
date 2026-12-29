@@ -1,37 +1,26 @@
 {
  "file": "0604_bustitbabypart2",
- "video_id": "4mqhJaDkQPo",
+ "video_id": "S5c5JpV1ErI",
  "orig_duration": 230.9224,
- "yt_duration": 240.7779,
+ "yt_duration": 230.8165,
  "pitch": 0.0,
- "grade": "edited",
- "coverage": 0.9534,
- "similarity": 0.8903,
- "timing_error_ms": 0.12,
+ "grade": "exact",
+ "coverage": 0.9996,
+ "similarity": 0.9804,
+ "timing_error_ms": 0.0,
  "blocks": [
   {
-   "orig_start": 0.0,
-   "orig_end": 19.4119,
-   "yt_start": 218.9175,
-   "rate": 1.0000703,
-   "similarity": 0.4486
-  },
-  {
-   "orig_start": 23.8701,
-   "orig_end": 224.4905,
-   "yt_start": 24.0995,
-   "rate": 1.0000703,
-   "similarity": 0.933
+   "orig_start": 0.0794,
+   "orig_end": 230.8959,
+   "yt_start": 0.0,
+   "rate": 1.0,
+   "similarity": 0.9804
   }
  ],
  "missing": [
   [
-   19.4119,
-   23.8701
-  ],
-  [
-   224.4905,
-   230.9224
+   0.0,
+   0.0794
   ]
  ]
 }
