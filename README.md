@@ -58,7 +58,7 @@ Everything is in the [dataset](dataset) directory. Each track is identified by i
 
 The [results](results) of the paper [1] include beat and downbeat tracking, and segmentation using three types of beats: [annotated](results/segmentation/annot_beats.csv), [Korzeniowski](results/segmentation/korz_beats.csv) (madmom), and [librosa](results/segmentation/librosa_beats.csv). They were computed with librosa 0.6.3 (on macOS 10.13.6, with its CoreAudio MP3 decoder), madmom 0.16.1, mir\_eval 0.5, and msaf 0.1.8-dev, using their default parameters.
 
-The scripts in [src](src) work with current versions (`pip install -r requirements.txt`). The evaluation gives the same scores as published, but estimating the beats again may give slightly different ones, especially with librosa.
+The scripts in [src](src) work with current versions (`pip install -r requirements.txt`). The evaluation gives the same scores as published, but estimating the beats again may give slightly different ones. For librosa, this depends on the MP3 decoder: see [estimate_beats.py](src/estimate_beats.py).
 
 The [notebooks](notebooks) contain the [plots of the paper](notebooks/Dataset%20Analysis.ipynb), and the [creation of the JAMS files](notebooks/JAMS%20Creation.ipynb). The [DTW alignment](notebooks/Audio%20Alignment.ipynb) is superseded by [src/youtube](src/youtube/README.md).
 

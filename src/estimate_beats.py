@@ -4,8 +4,10 @@ Created 04-06-19 by Matt C. McCallum
 Code for estimating the beat positions from the mp3 audio of the Harmonix dataset 
 using the range of algorithms evaluated in the paper.
 
-The published results were obtained with the versions in the README. Librosa 1.0 gives
-most of the beats one frame (23 ms) later, and hence lower scores.
+The published beats of `ellis` were obtained with the MP3 decoder of macOS (CoreAudio),
+whose audio starts 12 ms earlier than the one from ffmpeg, used here. With ffmpeg, most of
+them are one frame (23 ms) later, and have lower scores. The version of librosa matters
+much less: with CoreAudio, 0.6.3 gives the published beats, and 1.0 98% of them (8 tracks).
 """
 
 
