@@ -12,6 +12,8 @@ v1.3
   having the audio, as a separate download in the release.
 - Added `src/youtube`, with scripts to align, to move the annotations to the timeline of
   YouTube, to rebuild audio with the original timeline, and to validate the result.
+- Added the timing of all the tracks rebuilt from YouTube (`results/youtube/timing.csv`):
+  99.7% of the beats are within 20 ms of the original recordings.
 - `youtube_urls.csv`: comments about the speed are now in new columns (`speed_pct` and
   `notes`), so that URLs are always valid (see #3). Links that
   were not available, or had a worse match, were replaced.
