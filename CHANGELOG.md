@@ -1,8 +1,8 @@
 Harmonix Set CHANGELOG
 ======================
 
-Unreleased
-==========
+v1.4
+====
 
 - The scripts and the notebook with the analysis work with current versions of Python and
   of the libraries. The evaluation gives the same scores as published.

@@ -2,7 +2,7 @@
 
 Beats, downbeats, and functional structural annotations for 912 Western Pop tracks, gathered by [Harmonix](https://www.harmonixmusic.com/games).
 
-**New in v1.3:** all the tracks are now [matched to YouTube videos](#using-youtube-audio), with 99.7% of the beats within 20 ms of the original recordings.
+**New:** all the tracks are now [matched to YouTube videos](#using-youtube-audio), with 99.7% of the beats within 20 ms of the original recordings.
 
 ## Using YouTube Audio
 
