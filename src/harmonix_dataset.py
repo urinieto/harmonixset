@@ -11,13 +11,14 @@ import pandas as pd
 import numpy as np
 
 # Python standard library imports
+import glob
 import os
 
 
 DEFAULT_DATASET_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../dataset')
 
 
-class HarmonixDataset(object):
+class HarmonixDataset:
     """
     An object for interfacing with the Harmonix dataset data.
     """
@@ -44,8 +45,8 @@ class HarmonixDataset(object):
         self._SEGMENTS_COLUMNS = [self._SEG_BOUNDARY_COLUMN, self._SEG_LABEL_COLUMN]
 
         # Load entire dataset into memory
-        self._beat_files = [os.path.join(self._BEAT_DIR, fname) for fname in os.listdir(self._BEAT_DIR)]
-        self._seg_files = [os.path.join(self._SEGMENT_DIR, fname) for fname in os.listdir(self._SEGMENT_DIR)]
+        self._beat_files = sorted(glob.glob(os.path.join(self._BEAT_DIR, '*.txt')))
+        self._seg_files = sorted(glob.glob(os.path.join(self._SEGMENT_DIR, '*.txt')))
         self._beat_data = {os.path.splitext(os.path.basename(fname))[0]:pd.read_csv(fname, names=self._BEATS_COLUMNS, delimiter='\t') for fname in self._beat_files}
         self._seg_data = {os.path.splitext(os.path.basename(fname))[0]:pd.read_csv(fname, names=self._SEGMENTS_COLUMNS, delimiter=' ') for fname in self._seg_files}
 

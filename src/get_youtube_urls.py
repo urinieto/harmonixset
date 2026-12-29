@@ -1,5 +1,8 @@
 """Script to get the set of YouTube URLs
 for the Harmonix dataset.
+
+The pages of YouTube have changed, and this finds nothing now. It is here to document
+the first version of the URLs: see src/youtube/find_candidates.py.
 """
 
 import pandas as pd

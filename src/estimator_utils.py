@@ -13,7 +13,6 @@ from audio_utils import mp3_to_wav
 from multiprocessing import Pool
 import os
 import tempfile
-import traceback
 from functools import wraps
 import logging
 
@@ -38,6 +37,7 @@ def estimator(func):
             with tempfile.NamedTemporaryFile(mode='wb', suffix='.wav', prefix='tmp') as temp_audio_file:
                 with open(fname, 'rb') as mp3_file:
                     temp_audio_file.write(mp3_to_wav(mp3_file).read())
+                temp_audio_file.flush()
                 result = func(temp_audio_file.name, *args, **kwargs)
             return result[0], fname
         except Exception:
@@ -66,6 +66,8 @@ def process_estimator(args, estimator, output_dir, num_threads):
         each file for analysis is assigned to a single one of these threads, while the
         files themselves are split between threads.
     """
+    os.makedirs(output_dir, exist_ok=True)
+
     # Analyze beats
     if num_threads > 1:
         the_pool = Pool(num_threads, maxtasksperchild=1)
@@ -81,4 +83,4 @@ def process_estimator(args, estimator, output_dir, num_threads):
     for est in estimates:
         output_fname = os.path.join(output_dir,  os.path.splitext(os.path.basename(est[1]))[0] + '.txt')
         with open(output_fname, 'w') as f:
-            f.write('\n'.join([str(time_marker) for time_marker in est[0]]))
+            f.writelines('{}\n'.format(time_marker) for time_marker in est[0])

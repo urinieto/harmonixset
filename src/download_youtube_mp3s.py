@@ -1,6 +1,7 @@
 """Script to download YouTube videos as mp3s.
 
-You should never use this.
+You should never use this. It is only intended for research purposes, and you should
+obtain a license for every song individually.
 
 But if you do, you need the `yt-dlp` package,
 which can be obtained by:
@@ -16,7 +17,8 @@ import subprocess
 import pandas as pd
 from tqdm import tqdm
 
-YOUTUBE_URLS_CSV = "../dataset/youtube_urls.csv"
+YOUTUBE_URLS_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                "../dataset/youtube_urls.csv")
 AUDIO_FORMAT = "mp3"
 AUDIO_QUALITY = "128K"
 OUTPUT_DIR = "mp3s"
@@ -30,8 +32,7 @@ def get_dl_cmd(url, file_id):
 
 if __name__ == "__main__":
     # Create output dir if doesn't exist
-    if not os.path.exists(OUTPUT_DIR):
-        os.makedirs(OUTPUT_DIR)
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     # Read URLs
     df = pd.read_csv(YOUTUBE_URLS_CSV, sep=",")

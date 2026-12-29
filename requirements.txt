@@ -1,10 +1,15 @@
-numpy==1.17.2
-madmom==0.16.1
-librosa==0.7.0
-mutagen==1.42.0
-pandas==0.24.2
-numba==0.48
-Cython==0.29.21
-argparse~=1.4.0
-tqdm~=4.51.0
-joblib~=0.14.1
+# For the scripts in src and the notebooks. src/youtube has its own requirements.
+# The versions used in the paper are in the requirements.txt of the v1.3 release.
+numpy>=2.0
+pandas>=2.2
+librosa>=0.11
+matplotlib>=3.9
+mir_eval>=0.8
+mutagen>=1.47
+numba>=0.61  # Needed by librosa. Older ones don't work with this numpy
+seaborn>=0.13  # Only for the notebooks
+torch>=2.6  # Only for compute_melspecs_peter_features.py, as torchaudio
+torchaudio>=2.6
+tqdm>=4.66.3
+# The last release of madmom (0.16.1) doesn't work with Python 3.10 or newer
+madmom @ git+https://github.com/CPJKU/madmom@27f032e8947204902c675e5e341a3faf5dc86dae
