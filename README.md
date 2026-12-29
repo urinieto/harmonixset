@@ -23,6 +23,8 @@ The audio is written to `dataset/youtube_rendered`, to be used with the annotati
 
 Of the 912 tracks, 531 are the same recording (`exact`), 376 need edits (`edited`), and 5 have parts that are not on YouTube (`partial`, skipped by default). See [src/youtube](src/youtube/README.md) for more details, such as how to validate your own audio.
 
+**Music segmentation gives nearly the same results with this audio as with the original recordings:** across 16 algorithms of [MSAF](https://github.com/urinieto/msaf) and the 912 tracks, no average score changes by more than 0.014 ([details](src/youtube/README.md#effect-on-music-segmentation)).
+
 > [!IMPORTANT]
 > Obtaining content from YouTube is intended for research purposes only. This repository doesn't contain any audio, nor gives you any rights over it: you should obtain a license for every song individually, and comply with the terms of YouTube and the laws that apply to you.
 
