@@ -1,0 +1,40 @@
+{
+ "file": "0649_down",
+ "video_id": "oUbpGmR1-QM",
+ "orig_duration": 212.0882,
+ "yt_duration": 221.8434,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.9237,
+ "similarity": 0.9294,
+ "timing_error_ms": 0.38,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 36.7282,
+   "yt_start": 11.1298,
+   "rate": 1.0000429,
+   "similarity": 0.9439
+  },
+  {
+   "orig_start": 36.7282,
+   "orig_end": 183.6408,
+   "yt_start": 47.8595,
+   "rate": 0.9998918,
+   "similarity": 0.9577
+  },
+  {
+   "orig_start": 183.6408,
+   "orig_end": 195.8835,
+   "yt_start": 194.7613,
+   "rate": 0.9868326,
+   "similarity": 0.5464
+  }
+ ],
+ "missing": [
+  [
+   195.8835,
+   212.0882
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "file": "0391_givemeallyourluvin",
+ "video_id": "cItHOl5LRWg",
+ "orig_duration": 201.1951,
+ "yt_duration": 224.9549,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9889,
+ "similarity": 0.8815,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 1.7067,
+   "orig_end": 200.2953,
+   "yt_start": 13.961,
+   "rate": 1.0010015,
+   "similarity": 0.8815
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.7067
+  ],
+  [
+   200.2953,
+   201.1951
+  ]
+ ]
+}

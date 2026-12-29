@@ -1,0 +1,40 @@
+{
+ "file": "0298_turnmeon",
+ "video_id": "GP3Exc5tCtc",
+ "orig_duration": 148.062,
+ "yt_duration": 195.5817,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9924,
+ "similarity": 0.9558,
+ "timing_error_ms": 0.18,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 9.3793,
+   "yt_start": 1.6449,
+   "rate": 1.0023709,
+   "similarity": 0.9057
+  },
+  {
+   "orig_start": 9.3793,
+   "orig_end": 45.1845,
+   "yt_start": 15.5724,
+   "rate": 1.0023709,
+   "similarity": 0.9559
+  },
+  {
+   "orig_start": 45.1845,
+   "orig_end": 144.8445,
+   "yt_start": 60.5217,
+   "rate": 1.0023709,
+   "similarity": 0.9606
+  }
+ ],
+ "missing": [
+  [
+   144.8445,
+   148.062
+  ]
+ ]
+}

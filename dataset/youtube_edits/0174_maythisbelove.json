@@ -1,0 +1,30 @@
+{
+ "file": "0174_maythisbelove",
+ "video_id": "Nfvc6KnxTFQ",
+ "orig_duration": 200.3853,
+ "yt_duration": 215.6205,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9807,
+ "similarity": 0.9345,
+ "timing_error_ms": 0.35,
+ "blocks": [
+  {
+   "orig_start": 3.493,
+   "orig_end": 197.4841,
+   "yt_start": 2.9489,
+   "rate": 0.9999845,
+   "similarity": 0.9345
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.493
+  ],
+  [
+   197.4841,
+   200.3853
+  ]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "file": "0868_puton",
+ "video_id": "Z6mjjIJmg78",
+ "orig_duration": 257.8024,
+ "yt_duration": 297.0761,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9873,
+ "similarity": 0.8174,
+ "timing_error_ms": 2.08,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 170.9902,
+   "yt_start": 0.1687,
+   "rate": 1.0001368,
+   "similarity": 0.8198
+  },
+  {
+   "orig_start": 170.9902,
+   "orig_end": 253.3398,
+   "yt_start": 199.0815,
+   "rate": 1.0001368,
+   "similarity": 0.8122
+  }
+ ],
+ "missing": [
+  [
+   253.3398,
+   257.8024
+  ]
+ ]
+}

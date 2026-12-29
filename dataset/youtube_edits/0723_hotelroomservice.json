@@ -1,0 +1,47 @@
+{
+ "file": "0723_hotelroomservice",
+ "video_id": "2up_Eq6r6Ko",
+ "orig_duration": 237.1918,
+ "yt_duration": 268.4691,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9961,
+ "similarity": 0.9648,
+ "timing_error_ms": 0.25,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 77.2164,
+   "yt_start": 8.1654,
+   "rate": 1.0000131,
+   "similarity": 0.9662
+  },
+  {
+   "orig_start": 77.2164,
+   "orig_end": 120.7887,
+   "yt_start": 168.5234,
+   "rate": 1.0000131,
+   "similarity": 0.9583
+  },
+  {
+   "orig_start": 120.7887,
+   "orig_end": 129.9389,
+   "yt_start": 128.9548,
+   "rate": 1.0000131,
+   "similarity": 0.9785
+  },
+  {
+   "orig_start": 130.9605,
+   "orig_end": 237.1918,
+   "yt_start": 161.315,
+   "rate": 1.0000131,
+   "similarity": 0.9653
+  }
+ ],
+ "missing": [
+  [
+   129.9389,
+   130.9605
+  ]
+ ]
+}

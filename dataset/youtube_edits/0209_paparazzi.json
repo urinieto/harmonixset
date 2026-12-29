@@ -1,0 +1,30 @@
+{
+ "file": "0209_paparazzi",
+ "video_id": "d2smz_1L2_0",
+ "orig_duration": 213.4465,
+ "yt_duration": 431.5429,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.981,
+ "similarity": 0.7846,
+ "timing_error_ms": 0.23,
+ "blocks": [
+  {
+   "orig_start": 4.2129,
+   "orig_end": 210.7079,
+   "yt_start": 151.4819,
+   "rate": 0.9999976,
+   "similarity": 0.7846
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.2129
+  ],
+  [
+   210.7079,
+   213.4465
+  ]
+ ]
+}

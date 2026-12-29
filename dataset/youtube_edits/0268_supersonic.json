@@ -1,0 +1,51 @@
+{
+ "file": "0268_supersonic",
+ "video_id": "lpd24ECLDfc",
+ "orig_duration": 161.7763,
+ "yt_duration": 245.0866,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9866,
+ "similarity": 0.9267,
+ "timing_error_ms": 0.37,
+ "blocks": [
+  {
+   "orig_start": 1.219,
+   "orig_end": 51.9647,
+   "yt_start": 32.0509,
+   "rate": 1.000013,
+   "similarity": 0.9299
+  },
+  {
+   "orig_start": 51.9647,
+   "orig_end": 92.2281,
+   "yt_start": 104.599,
+   "rate": 1.000013,
+   "similarity": 0.9343
+  },
+  {
+   "orig_start": 92.2281,
+   "orig_end": 114.7979,
+   "yt_start": 148.4973,
+   "rate": 1.000013,
+   "similarity": 0.9342
+  },
+  {
+   "orig_start": 114.7979,
+   "orig_end": 158.8113,
+   "yt_start": 192.8766,
+   "rate": 1.000013,
+   "similarity": 0.9122
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.219
+  ],
+  [
+   158.8113,
+   161.7763
+  ]
+ ]
+}

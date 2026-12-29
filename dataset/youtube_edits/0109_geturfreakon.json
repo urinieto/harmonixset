@@ -1,0 +1,69 @@
+{
+ "file": "0109_geturfreakon",
+ "video_id": "FPoKiGQzbSQ",
+ "orig_duration": 167.9151,
+ "yt_duration": 244.599,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9837,
+ "similarity": 0.8982,
+ "timing_error_ms": 0.05,
+ "blocks": [
+  {
+   "orig_start": 1.7415,
+   "orig_end": 13.6518,
+   "yt_start": 12.064,
+   "rate": 1.0000839,
+   "similarity": 0.8692
+  },
+  {
+   "orig_start": 13.6518,
+   "orig_end": 99.9371,
+   "yt_start": 34.7676,
+   "rate": 1.0000839,
+   "similarity": 0.9672
+  },
+  {
+   "orig_start": 99.9371,
+   "orig_end": 110.9666,
+   "yt_start": 185.821,
+   "rate": 1.0000839,
+   "similarity": 0.8543
+  },
+  {
+   "orig_start": 110.9666,
+   "orig_end": 120.2794,
+   "yt_start": 186.0429,
+   "rate": 1.0000839,
+   "similarity": 0.5157
+  },
+  {
+   "orig_start": 121.2082,
+   "orig_end": 143.1263,
+   "yt_start": 153.1068,
+   "rate": 1.0000839,
+   "similarity": 0.8447
+  },
+  {
+   "orig_start": 143.1263,
+   "orig_end": 154.0164,
+   "yt_start": 13.0637,
+   "rate": 1.0000839,
+   "similarity": 0.8622
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.7415
+  ],
+  [
+   120.2794,
+   121.2082
+  ],
+  [
+   154.0164,
+   167.9151
+  ]
+ ]
+}

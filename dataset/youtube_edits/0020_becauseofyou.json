@@ -1,0 +1,37 @@
+{
+ "file": "0020_becauseofyou",
+ "video_id": "nZSeA1-eZM8",
+ "orig_duration": 203.4939,
+ "yt_duration": 266.1239,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9811,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 1.7876,
+   "orig_end": 65.0608,
+   "yt_start": 0.0,
+   "rate": 1.0000015,
+   "similarity": 0.9826
+  },
+  {
+   "orig_start": 65.0608,
+   "orig_end": 192.7256,
+   "yt_start": 137.4562,
+   "rate": 1.0000015,
+   "similarity": 0.9804
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.7876
+  ],
+  [
+   192.7256,
+   203.4939
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "0167_makesomenoise",
+ "video_id": "WdgLMslbDuY",
+ "orig_duration": 214.4131,
+ "yt_duration": 320.5515,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9817,
+ "similarity": 0.8761,
+ "timing_error_ms": 0.22,
+ "blocks": [
+  {
+   "orig_start": 4.9807,
+   "orig_end": 16.1843,
+   "yt_start": 75.3425,
+   "rate": 1.0001327,
+   "similarity": 0.6794
+  },
+  {
+   "orig_start": 16.939,
+   "orig_end": 54.0429,
+   "yt_start": 87.3024,
+   "rate": 1.0001327,
+   "similarity": 0.9358
+  },
+  {
+   "orig_start": 54.0429,
+   "orig_end": 214.4131,
+   "yt_start": 126.8634,
+   "rate": 1.0001327,
+   "similarity": 0.8761
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.9807
+  ],
+  [
+   16.1843,
+   16.939
+  ]
+ ]
+}

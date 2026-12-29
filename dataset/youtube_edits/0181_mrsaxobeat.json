@@ -1,0 +1,47 @@
+{
+ "file": "0181_mrsaxobeat",
+ "video_id": "otE904f2rzo",
+ "orig_duration": 173.9233,
+ "yt_duration": 193.5848,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9797,
+ "similarity": 0.9654,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 9.4722,
+   "yt_start": 0.1842,
+   "rate": 0.9999994,
+   "similarity": 0.9803
+  },
+  {
+   "orig_start": 9.4722,
+   "orig_end": 60.5329,
+   "yt_start": 22.8848,
+   "rate": 0.9999994,
+   "similarity": 0.9655
+  },
+  {
+   "orig_start": 60.5329,
+   "orig_end": 162.5381,
+   "yt_start": 89.0635,
+   "rate": 0.9999994,
+   "similarity": 0.9663
+  },
+  {
+   "orig_start": 162.5381,
+   "orig_end": 170.3052,
+   "yt_start": 136.2657,
+   "rate": 0.9999994,
+   "similarity": 0.9342
+  }
+ ],
+ "missing": [
+  [
+   170.3052,
+   173.9233
+  ]
+ ]
+}

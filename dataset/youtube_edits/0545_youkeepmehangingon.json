@@ -1,0 +1,37 @@
+{
+ "file": "0545_youkeepmehangingon",
+ "video_id": "I_3gLp6k7ZE",
+ "orig_duration": 255.1118,
+ "yt_duration": 245.342,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9982,
+ "similarity": 0.9139,
+ "timing_error_ms": 1.72,
+ "blocks": [
+  {
+   "orig_start": 0.2506,
+   "orig_end": 244.5742,
+   "yt_start": 0.0,
+   "rate": 0.9999724,
+   "similarity": 0.9294
+  },
+  {
+   "orig_start": 244.5742,
+   "orig_end": 251.4358,
+   "yt_start": 238.4807,
+   "rate": 0.9999724,
+   "similarity": 0.3618
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.2506
+  ],
+  [
+   251.4358,
+   255.1118
+  ]
+ ]
+}

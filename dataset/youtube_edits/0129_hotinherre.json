@@ -1,0 +1,40 @@
+{
+ "file": "0129_hotinherre",
+ "video_id": "GeZZr_p6vB8",
+ "orig_duration": 150.9094,
+ "yt_duration": 245.017,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9844,
+ "timing_error_ms": 0.21,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 16.5891,
+   "yt_start": 3.0538,
+   "rate": 1.0045786,
+   "similarity": 0.9833
+  },
+  {
+   "orig_start": 16.5891,
+   "orig_end": 128.579,
+   "yt_start": 28.7249,
+   "rate": 1.0045786,
+   "similarity": 0.984
+  },
+  {
+   "orig_start": 128.579,
+   "orig_end": 146.9359,
+   "yt_start": 224.4679,
+   "rate": 1.0045786,
+   "similarity": 0.9878
+  }
+ ],
+ "missing": [
+  [
+   146.9359,
+   150.9094
+  ]
+ ]
+}

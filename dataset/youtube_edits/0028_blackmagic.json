@@ -1,0 +1,48 @@
+{
+ "file": "0028_blackmagic",
+ "video_id": "LgNKR97W-Y4",
+ "orig_duration": 244.7673,
+ "yt_duration": 279.1735,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.959,
+ "similarity": 0.8655,
+ "timing_error_ms": 0.12,
+ "blocks": [
+  {
+   "orig_start": 2.3526,
+   "orig_end": 21.0837,
+   "yt_start": 2.1711,
+   "rate": 0.9999959,
+   "similarity": 0.8923
+  },
+  {
+   "orig_start": 25.0776,
+   "orig_end": 233.3954,
+   "yt_start": 24.8966,
+   "rate": 0.9999959,
+   "similarity": 0.8668
+  },
+  {
+   "orig_start": 239.003,
+   "orig_end": 244.7673,
+   "yt_start": 238.8211,
+   "rate": 0.9999959,
+   "similarity": 0.7308
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.3526
+  ],
+  [
+   21.0837,
+   25.0776
+  ],
+  [
+   233.3954,
+   239.003
+  ]
+ ]
+}

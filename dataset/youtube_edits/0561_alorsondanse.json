@@ -1,0 +1,82 @@
+{
+ "file": "0561_alorsondanse",
+ "video_id": "Mb8ex8jssJE",
+ "orig_duration": 226.4294,
+ "yt_duration": 224.4542,
+ "pitch": 0.0,
+ "grade": "partial",
+ "coverage": 0.9352,
+ "similarity": 0.8647,
+ "timing_error_ms": 3.23,
+ "blocks": [
+  {
+   "orig_start": 0.0401,
+   "orig_end": 10.6,
+   "yt_start": 0.0,
+   "rate": 1.0217629,
+   "similarity": 0.9193
+  },
+  {
+   "orig_start": 10.6,
+   "orig_end": 19.6,
+   "yt_start": 10.7897,
+   "rate": 1.0235662,
+   "similarity": 0.8933
+  },
+  {
+   "orig_start": 19.6,
+   "orig_end": 28.6,
+   "yt_start": 20.0018,
+   "rate": 1.0216641,
+   "similarity": 0.9231
+  },
+  {
+   "orig_start": 28.6,
+   "orig_end": 76.6,
+   "yt_start": 29.1968,
+   "rate": 1.023517,
+   "similarity": 0.8621
+  },
+  {
+   "orig_start": 76.6,
+   "orig_end": 124.6,
+   "yt_start": 78.3256,
+   "rate": 1.0247465,
+   "similarity": 0.8657
+  },
+  {
+   "orig_start": 124.6,
+   "orig_end": 181.6,
+   "yt_start": 127.5134,
+   "rate": 1.0259951,
+   "similarity": 0.8651
+  },
+  {
+   "orig_start": 181.6,
+   "orig_end": 193.6,
+   "yt_start": 186.0,
+   "rate": 1.026515,
+   "similarity": 0.8664
+  },
+  {
+   "orig_start": 193.6,
+   "orig_end": 202.6,
+   "yt_start": 198.3181,
+   "rate": 1.0275775,
+   "similarity": 0.861
+  },
+  {
+   "orig_start": 202.6,
+   "orig_end": 211.6731,
+   "yt_start": 207.5663,
+   "rate": 1.0289649,
+   "similarity": 0.7235
+  }
+ ],
+ "missing": [
+  [
+   211.6731,
+   226.4294
+  ]
+ ]
+}

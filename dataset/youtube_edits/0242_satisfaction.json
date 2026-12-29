@@ -1,0 +1,37 @@
+{
+ "file": "0242_satisfaction",
+ "video_id": "Dh8c8pIihIw",
+ "orig_duration": 142.7069,
+ "yt_duration": 126.9899,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.983,
+ "timing_error_ms": 0.04,
+ "blocks": [
+  {
+   "orig_start": 3.1579,
+   "orig_end": 102.7003,
+   "yt_start": 0.0014,
+   "rate": 0.9999991,
+   "similarity": 0.9832
+  },
+  {
+   "orig_start": 102.7003,
+   "orig_end": 136.7191,
+   "yt_start": 92.1592,
+   "rate": 0.9999991,
+   "similarity": 0.9823
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.1579
+  ],
+  [
+   136.7191,
+   142.7069
+  ]
+ ]
+}

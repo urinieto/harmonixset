@@ -1,0 +1,33 @@
+{
+ "file": "0454_myohmy",
+ "video_id": "3b6sYhdqKqA",
+ "orig_duration": 217.4171,
+ "yt_duration": 216.6422,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9966,
+ "similarity": 0.9819,
+ "timing_error_ms": 0.04,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 196.9733,
+   "yt_start": 0.8291,
+   "rate": 0.9999994,
+   "similarity": 0.9877
+  },
+  {
+   "orig_start": 197.8325,
+   "orig_end": 217.4171,
+   "yt_start": 188.6555,
+   "rate": 0.9999994,
+   "similarity": 0.9228
+  }
+ ],
+ "missing": [
+  [
+   196.9733,
+   197.8325
+  ]
+ ]
+}

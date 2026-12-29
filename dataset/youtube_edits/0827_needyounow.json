@@ -1,0 +1,33 @@
+{
+ "file": "0827_needyounow",
+ "video_id": "eM213aMKTHg",
+ "orig_duration": 232.2024,
+ "yt_duration": 271.1626,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9984,
+ "similarity": 0.8545,
+ "timing_error_ms": 0.12,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 8.5666,
+   "yt_start": 2.4899,
+   "rate": 1.0000017,
+   "similarity": 0.7023
+  },
+  {
+   "orig_start": 8.5666,
+   "orig_end": 231.1415,
+   "yt_start": 28.8312,
+   "rate": 1.0000017,
+   "similarity": 0.8603
+  }
+ ],
+ "missing": [
+  [
+   231.1415,
+   232.2024
+  ]
+ ]
+}

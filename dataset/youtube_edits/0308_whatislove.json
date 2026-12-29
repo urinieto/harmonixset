@@ -1,0 +1,47 @@
+{
+ "file": "0308_whatislove",
+ "video_id": "HEXWRTEbj1I",
+ "orig_duration": 153.0514,
+ "yt_duration": 240.698,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9517,
+ "timing_error_ms": 0.06,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 9.658,
+   "yt_start": 2.8252,
+   "rate": 0.9999733,
+   "similarity": 0.9766
+  },
+  {
+   "orig_start": 9.658,
+   "orig_end": 25.9003,
+   "yt_start": 20.2355,
+   "rate": 0.9999733,
+   "similarity": 0.9565
+  },
+  {
+   "orig_start": 25.9003,
+   "orig_end": 142.1046,
+   "yt_start": 44.2293,
+   "rate": 0.9999733,
+   "similarity": 0.9493
+  },
+  {
+   "orig_start": 142.1046,
+   "orig_end": 152.626,
+   "yt_start": 230.1769,
+   "rate": 0.9999733,
+   "similarity": 0.949
+  }
+ ],
+ "missing": [
+  [
+   152.626,
+   153.0514
+  ]
+ ]
+}

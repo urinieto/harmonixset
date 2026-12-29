@@ -1,0 +1,30 @@
+{
+ "file": "0663_explosions",
+ "video_id": "miOEmyjpLkU",
+ "orig_duration": 244.0098,
+ "yt_duration": 240.4891,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9957,
+ "similarity": 0.9738,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.8041,
+   "orig_end": 239.7606,
+   "yt_start": 0.0,
+   "rate": 1.001,
+   "similarity": 0.9738
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.8041
+  ],
+  [
+   239.7606,
+   244.0098
+  ]
+ ]
+}

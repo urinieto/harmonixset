@@ -1,0 +1,47 @@
+{
+ "file": "0217_pokerface",
+ "video_id": "bESGLojNYSo",
+ "orig_duration": 143.3078,
+ "yt_duration": 213.67,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.966,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 80.2582,
+   "yt_start": 0.3355,
+   "rate": 0.9999996,
+   "similarity": 0.9783
+  },
+  {
+   "orig_start": 80.2582,
+   "orig_end": 105.6609,
+   "yt_start": 137.0643,
+   "rate": 0.9999996,
+   "similarity": 0.9824
+  },
+  {
+   "orig_start": 105.6609,
+   "orig_end": 121.0557,
+   "yt_start": 170.5333,
+   "rate": 0.9999996,
+   "similarity": 0.971
+  },
+  {
+   "orig_start": 121.0557,
+   "orig_end": 138.8553,
+   "yt_start": 194.0041,
+   "rate": 0.9999996,
+   "similarity": 0.8833
+  }
+ ],
+ "missing": [
+  [
+   138.8553,
+   143.3078
+  ]
+ ]
+}

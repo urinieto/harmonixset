@@ -1,0 +1,37 @@
+{
+ "file": "0175_meddle",
+ "video_id": "YsyxQD_IoyM",
+ "orig_duration": 150.9355,
+ "yt_duration": 195.9634,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9828,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.9052,
+   "orig_end": 71.0515,
+   "yt_start": 0.0,
+   "rate": 1.0000004,
+   "similarity": 0.9847
+  },
+  {
+   "orig_start": 71.0515,
+   "orig_end": 138.7624,
+   "yt_start": 126.9581,
+   "rate": 1.0000004,
+   "similarity": 0.9809
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.9052
+  ],
+  [
+   138.7624,
+   150.9355
+  ]
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "file": "0079_dontyouwantme",
+ "video_id": "uPudE8nDog0",
+ "orig_duration": 223.0596,
+ "yt_duration": 206.2164,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9839,
+ "similarity": 0.8853,
+ "timing_error_ms": 0.72,
+ "blocks": [
+  {
+   "orig_start": 3.9903,
+   "orig_end": 163.4669,
+   "yt_start": 0.0,
+   "rate": 0.997644,
+   "similarity": 0.9132
+  },
+  {
+   "orig_start": 163.4669,
+   "orig_end": 179.8138,
+   "yt_start": 175.396,
+   "rate": 0.997644,
+   "similarity": 0.6939
+  },
+  {
+   "orig_start": 179.8138,
+   "orig_end": 204.2876,
+   "yt_start": 159.1131,
+   "rate": 0.997644,
+   "similarity": 0.9022
+  },
+  {
+   "orig_start": 204.2876,
+   "orig_end": 212.461,
+   "yt_start": 191.6889,
+   "rate": 0.997644,
+   "similarity": 0.898
+  },
+  {
+   "orig_start": 212.461,
+   "orig_end": 220.218,
+   "yt_start": 167.2411,
+   "rate": 0.997644,
+   "similarity": 0.6481
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.9903
+  ],
+  [
+   220.218,
+   223.0596
+  ]
+ ]
+}

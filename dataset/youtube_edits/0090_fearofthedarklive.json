@@ -1,0 +1,30 @@
+{
+ "file": "0090_fearofthedarklive",
+ "video_id": "y5ytVB1r_bM",
+ "orig_duration": 448.8359,
+ "yt_duration": 455.9238,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9828,
+ "similarity": 0.7062,
+ "timing_error_ms": 0.04,
+ "blocks": [
+  {
+   "orig_start": 3.8081,
+   "orig_end": 443.6405,
+   "yt_start": 11.5796,
+   "rate": 0.9999996,
+   "similarity": 0.7062
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.8081
+  ],
+  [
+   443.6405,
+   448.8359
+  ]
+ ]
+}

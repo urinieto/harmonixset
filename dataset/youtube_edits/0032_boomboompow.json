@@ -1,0 +1,40 @@
+{
+ "file": "0032_boomboompow",
+ "video_id": "dKiad-CC44o",
+ "orig_duration": 154.671,
+ "yt_duration": 251.4358,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9835,
+ "similarity": 0.9593,
+ "timing_error_ms": 0.41,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 86.3767,
+   "yt_start": 5.865,
+   "rate": 0.9999794,
+   "similarity": 0.9671
+  },
+  {
+   "orig_start": 86.3767,
+   "orig_end": 112.6268,
+   "yt_start": 121.7801,
+   "rate": 0.9999794,
+   "similarity": 0.9424
+  },
+  {
+   "orig_start": 112.6268,
+   "orig_end": 149.8136,
+   "yt_start": 162.7986,
+   "rate": 0.9999794,
+   "similarity": 0.9531
+  }
+ ],
+ "missing": [
+  [
+   149.8136,
+   154.671
+  ]
+ ]
+}

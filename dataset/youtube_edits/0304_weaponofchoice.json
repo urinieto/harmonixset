@@ -1,0 +1,30 @@
+{
+ "file": "0304_weaponofchoice",
+ "video_id": "aAofmPlkcWA",
+ "orig_duration": 172.6955,
+ "yt_duration": 160.4499,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9355,
+ "timing_error_ms": 0.47,
+ "blocks": [
+  {
+   "orig_start": 2.178,
+   "orig_end": 159.8462,
+   "yt_start": 0.0,
+   "rate": 0.9999461,
+   "similarity": 0.9355
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.178
+  ],
+  [
+   159.8462,
+   172.6955
+  ]
+ ]
+}

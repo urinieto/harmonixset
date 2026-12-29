@@ -1,0 +1,26 @@
+{
+ "file": "0814_mistake",
+ "video_id": "IDCGxS0Yvgs",
+ "orig_duration": 213.4988,
+ "yt_duration": 213.3217,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.959,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 213.1946,
+   "yt_start": 0.1271,
+   "rate": 1.0,
+   "similarity": 0.959
+  }
+ ],
+ "missing": [
+  [
+   213.1946,
+   213.4988
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "file": "0276_texasflood",
+ "video_id": "hIM0SpLlBJc",
+ "orig_duration": 327.2098,
+ "yt_duration": 345.9077,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9968,
+ "similarity": 0.8892,
+ "timing_error_ms": 0.06,
+ "blocks": [
+  {
+   "orig_start": 3.3088,
+   "orig_end": 326.3216,
+   "yt_start": 8.3388,
+   "rate": 0.9999936,
+   "similarity": 0.8892
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.3088
+  ],
+  [
+   326.3216,
+   327.2098
+  ]
+ ]
+}

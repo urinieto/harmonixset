@@ -1,0 +1,30 @@
+{
+ "file": "0241_satellite",
+ "video_id": "Bf7WGM_wriY",
+ "orig_duration": 164.258,
+ "yt_duration": 189.7535,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9843,
+ "similarity": 0.9236,
+ "timing_error_ms": 0.29,
+ "blocks": [
+  {
+   "orig_start": 2.2523,
+   "orig_end": 160.0319,
+   "yt_start": 15.1713,
+   "rate": 0.9999912,
+   "similarity": 0.9236
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.2523
+  ],
+  [
+   160.0319,
+   164.258
+  ]
+ ]
+}

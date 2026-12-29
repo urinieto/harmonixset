@@ -1,0 +1,47 @@
+{
+ "file": "0316_wildones",
+ "video_id": "bpOR_HuHRNs",
+ "orig_duration": 173.8971,
+ "yt_duration": 234.8931,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9936,
+ "similarity": 0.9684,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 60.5213,
+   "yt_start": 1.0933,
+   "rate": 1.0,
+   "similarity": 0.9803
+  },
+  {
+   "orig_start": 60.5213,
+   "orig_end": 123.0642,
+   "yt_start": 91.85,
+   "rate": 1.0,
+   "similarity": 0.9765
+  },
+  {
+   "orig_start": 123.0642,
+   "orig_end": 169.1326,
+   "yt_start": 169.5125,
+   "rate": 1.0,
+   "similarity": 0.9741
+  },
+  {
+   "orig_start": 170.3052,
+   "orig_end": 173.8971,
+   "yt_start": 229.5625,
+   "rate": 1.0,
+   "similarity": 0.5553
+  }
+ ],
+ "missing": [
+  [
+   169.1326,
+   170.3052
+  ]
+ ]
+}

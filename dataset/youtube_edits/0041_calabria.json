@@ -1,0 +1,47 @@
+{
+ "file": "0041_calabria",
+ "video_id": "WL1hlzLsUaU",
+ "orig_duration": 155.4024,
+ "yt_duration": 243.4844,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9785,
+ "similarity": 0.9053,
+ "timing_error_ms": 0.16,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 34.6426,
+   "yt_start": 148.5448,
+   "rate": 1.0051838,
+   "similarity": 0.7725
+  },
+  {
+   "orig_start": 34.6426,
+   "orig_end": 45.8463,
+   "yt_start": 46.2233,
+   "rate": 1.0051838,
+   "similarity": 0.9516
+  },
+  {
+   "orig_start": 45.8463,
+   "orig_end": 75.8464,
+   "yt_start": 87.9608,
+   "rate": 1.0051838,
+   "similarity": 0.9417
+  },
+  {
+   "orig_start": 75.8464,
+   "orig_end": 151.9382,
+   "yt_start": 148.6165,
+   "rate": 1.0051838,
+   "similarity": 0.9445
+  }
+ ],
+ "missing": [
+  [
+   151.9382,
+   155.4024
+  ]
+ ]
+}

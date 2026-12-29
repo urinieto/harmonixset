@@ -1,0 +1,30 @@
+{
+ "file": "0288_thewayiare",
+ "video_id": "j6rYPmHsdXw",
+ "orig_duration": 140.2253,
+ "yt_duration": 134.8151,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9878,
+ "similarity": 0.9754,
+ "timing_error_ms": 0.06,
+ "blocks": [
+  {
+   "orig_start": 0.8149,
+   "orig_end": 128.6059,
+   "yt_start": 0.0,
+   "rate": 0.9999975,
+   "similarity": 0.9754
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.8149
+  ],
+  [
+   128.6059,
+   140.2253
+  ]
+ ]
+}

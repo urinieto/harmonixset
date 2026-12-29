@@ -1,0 +1,26 @@
+{
+ "file": "0801_lovesong",
+ "video_id": "qi7Yh16dA0w",
+ "orig_duration": 257.0449,
+ "yt_duration": 264.7307,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9585,
+ "timing_error_ms": 0.03,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 256.2636,
+   "yt_start": 8.4679,
+   "rate": 0.9999967,
+   "similarity": 0.9585
+  }
+ ],
+ "missing": [
+  [
+   256.2636,
+   257.0449
+  ]
+ ]
+}

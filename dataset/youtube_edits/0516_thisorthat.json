@@ -1,0 +1,47 @@
+{
+ "file": "0516_thisorthat",
+ "video_id": "LTTHnoHt3YQ",
+ "orig_duration": 198.0865,
+ "yt_duration": 184.5754,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9962,
+ "similarity": 0.9215,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 183.9005,
+   "yt_start": 0.0521,
+   "rate": 1.0000066,
+   "similarity": 0.9338
+  },
+  {
+   "orig_start": 183.9005,
+   "orig_end": 188.4052,
+   "yt_start": 179.2571,
+   "rate": 1.0000066,
+   "similarity": 0.8649
+  },
+  {
+   "orig_start": 188.4052,
+   "orig_end": 193.618,
+   "yt_start": 179.0652,
+   "rate": 1.0000066,
+   "similarity": 0.7219
+  },
+  {
+   "orig_start": 193.618,
+   "orig_end": 195.3131,
+   "yt_start": 1.1077,
+   "rate": 1.0000066,
+   "similarity": 0.3532
+  }
+ ],
+ "missing": [
+  [
+   195.3131,
+   198.0865
+  ]
+ ]
+}

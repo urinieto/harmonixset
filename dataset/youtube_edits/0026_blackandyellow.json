@@ -1,0 +1,37 @@
+{
+ "file": "0026_blackandyellow",
+ "video_id": "UePtoxDhJSw",
+ "orig_duration": 170.9976,
+ "yt_duration": 231.1314,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9932,
+ "similarity": 0.9718,
+ "timing_error_ms": 0.04,
+ "blocks": [
+  {
+   "orig_start": 2.9489,
+   "orig_end": 136.3476,
+   "yt_start": 6.413,
+   "rate": 1.0000039,
+   "similarity": 0.9736
+  },
+  {
+   "orig_start": 137.4621,
+   "orig_end": 170.9976,
+   "yt_start": 187.7554,
+   "rate": 1.0000039,
+   "similarity": 0.9647
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.9489
+  ],
+  [
+   136.3476,
+   137.4621
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "file": "0315_whygo",
+ "video_id": "5QtvpucmEWA",
+ "orig_duration": 205.7143,
+ "yt_duration": 201.526,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9828,
+ "similarity": 0.6745,
+ "timing_error_ms": 1.9,
+ "blocks": [
+  {
+   "orig_start": 3.5561,
+   "orig_end": 205.3192,
+   "yt_start": 0.0,
+   "rate": 0.998825,
+   "similarity": 0.6745
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   3.5561
+  ],
+  [
+   205.3192,
+   205.7143
+  ]
+ ]
+}

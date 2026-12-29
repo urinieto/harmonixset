@@ -1,0 +1,26 @@
+{
+ "file": "0004_abc",
+ "video_id": "44yw9PyynIw",
+ "orig_duration": 180.7935,
+ "yt_duration": 253.26,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9964,
+ "similarity": 0.8787,
+ "timing_error_ms": 0.15,
+ "blocks": [
+  {
+   "orig_start": 0.6734,
+   "orig_end": 180.7935,
+   "yt_start": 3.6427,
+   "rate": 0.9999993,
+   "similarity": 0.8787
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.6734
+  ]
+ ]
+}

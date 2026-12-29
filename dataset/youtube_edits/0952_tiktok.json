@@ -1,0 +1,33 @@
+{
+ "file": "0952_tiktok",
+ "video_id": "iP6XpLQM2Cs",
+ "orig_duration": 198.5567,
+ "yt_duration": 215.8991,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9897,
+ "similarity": 0.9513,
+ "timing_error_ms": 2.28,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 29.5853,
+   "yt_start": 9.7381,
+   "rate": 0.9993249,
+   "similarity": 0.9607
+  },
+  {
+   "orig_start": 31.7332,
+   "orig_end": 198.5567,
+   "yt_start": 41.8066,
+   "rate": 0.9999701,
+   "similarity": 0.9497
+  }
+ ],
+ "missing": [
+  [
+   29.5853,
+   31.7332
+  ]
+ ]
+}

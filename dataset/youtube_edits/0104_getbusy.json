@@ -1,0 +1,30 @@
+{
+ "file": "0104_getbusy",
+ "video_id": "mVv1fE5zWbM",
+ "orig_duration": 172.8522,
+ "yt_duration": 181.046,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9084,
+ "timing_error_ms": 0.68,
+ "blocks": [
+  {
+   "orig_start": 0.6734,
+   "orig_end": 161.9592,
+   "yt_start": 2.6367,
+   "rate": 1.0000183,
+   "similarity": 0.9084
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.6734
+  ],
+  [
+   161.9592,
+   172.8522
+  ]
+ ]
+}

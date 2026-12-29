@@ -1,0 +1,58 @@
+{
+ "file": "0126_heymami",
+ "video_id": "Qomr2VeUE90",
+ "orig_duration": 116.0359,
+ "yt_duration": 203.639,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9554,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 1.6096,
+   "orig_end": 52.3362,
+   "yt_start": 0.0,
+   "rate": 1.0000002,
+   "similarity": 0.9761
+  },
+  {
+   "orig_start": 52.3362,
+   "orig_end": 66.779,
+   "yt_start": 21.8531,
+   "rate": 1.0000002,
+   "similarity": 0.9754
+  },
+  {
+   "orig_start": 66.779,
+   "orig_end": 81.2799,
+   "yt_start": 137.3515,
+   "rate": 1.0000002,
+   "similarity": 0.8138
+  },
+  {
+   "orig_start": 81.2799,
+   "orig_end": 103.0022,
+   "yt_start": 86.8878,
+   "rate": 1.0000002,
+   "similarity": 0.9784
+  },
+  {
+   "orig_start": 103.0022,
+   "orig_end": 111.0843,
+   "yt_start": 195.2297,
+   "rate": 1.0000002,
+   "similarity": 0.9819
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.6096
+  ],
+  [
+   111.0843,
+   116.0359
+  ]
+ ]
+}

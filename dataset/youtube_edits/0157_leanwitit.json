@@ -1,0 +1,33 @@
+{
+ "file": "0157_leanwitit",
+ "video_id": "Mfn5y9tCa2g",
+ "orig_duration": 151.6408,
+ "yt_duration": 228.2855,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9863,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 88.42,
+   "yt_start": 0.0848,
+   "rate": 0.9999995,
+   "similarity": 0.9875
+  },
+  {
+   "orig_start": 88.42,
+   "orig_end": 139.0411,
+   "yt_start": 176.9255,
+   "rate": 0.9999995,
+   "similarity": 0.9843
+  }
+ ],
+ "missing": [
+  [
+   139.0411,
+   151.6408
+  ]
+ ]
+}

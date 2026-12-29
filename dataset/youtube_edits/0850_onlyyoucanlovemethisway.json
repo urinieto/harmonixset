@@ -1,0 +1,37 @@
+{
+ "file": "0850_onlyyoucanlovemethisway",
+ "video_id": "-YxBy3-HdhM",
+ "orig_duration": 246.5959,
+ "yt_duration": 245.1331,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9608,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 239.9186,
+   "yt_start": 0.2155,
+   "rate": 1.0,
+   "similarity": 0.9709
+  },
+  {
+   "orig_start": 240.0928,
+   "orig_end": 245.236,
+   "yt_start": 236.8293,
+   "rate": 1.0,
+   "similarity": 0.4905
+  }
+ ],
+ "missing": [
+  [
+   239.9186,
+   240.0928
+  ],
+  [
+   245.236,
+   246.5959
+  ]
+ ]
+}

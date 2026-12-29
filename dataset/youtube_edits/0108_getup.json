@@ -1,0 +1,65 @@
+{
+ "file": "0108_getup",
+ "video_id": "ow4ecyCQeRM",
+ "orig_duration": 162.7951,
+ "yt_duration": 316.3124,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.8778,
+ "timing_error_ms": 2.11,
+ "blocks": [
+  {
+   "orig_start": 5.6424,
+   "orig_end": 83.7761,
+   "yt_start": 11.282,
+   "rate": 1.000429,
+   "similarity": 0.8927
+  },
+  {
+   "orig_start": 83.7761,
+   "orig_end": 101.4232,
+   "yt_start": 131.6,
+   "rate": 1.000429,
+   "similarity": 0.8531
+  },
+  {
+   "orig_start": 101.4232,
+   "orig_end": 117.4914,
+   "yt_start": 166.8515,
+   "rate": 1.000429,
+   "similarity": 0.8766
+  },
+  {
+   "orig_start": 117.4914,
+   "orig_end": 134.7206,
+   "yt_start": 229.7286,
+   "rate": 1.000429,
+   "similarity": 0.8717
+  },
+  {
+   "orig_start": 134.7206,
+   "orig_end": 148.8848,
+   "yt_start": 253.6604,
+   "rate": 1.000429,
+   "similarity": 0.8761
+  },
+  {
+   "orig_start": 148.8848,
+   "orig_end": 152.1371,
+   "yt_start": 312.6353,
+   "rate": 1.000429,
+   "similarity": 0.6995
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.6424
+  ],
+  [
+   152.1371,
+   162.7951
+  ]
+ ]
+}

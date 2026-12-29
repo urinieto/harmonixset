@@ -1,0 +1,62 @@
+{
+ "file": "0106_getitshawty",
+ "video_id": "FADxR_aFPa4",
+ "orig_duration": 146.3118,
+ "yt_duration": 211.9982,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9857,
+ "similarity": 0.872,
+ "timing_error_ms": 1.78,
+ "blocks": [
+  {
+   "orig_start": 2.3452,
+   "orig_end": 69.3797,
+   "yt_start": 8.6117,
+   "rate": 1.0009371,
+   "similarity": 0.887
+  },
+  {
+   "orig_start": 69.3797,
+   "orig_end": 100.3087,
+   "yt_start": 135.7198,
+   "rate": 1.0009371,
+   "similarity": 0.8958
+  },
+  {
+   "orig_start": 100.3087,
+   "orig_end": 119.3374,
+   "yt_start": 106.6135,
+   "rate": 1.0009371,
+   "similarity": 0.897
+  },
+  {
+   "orig_start": 119.3374,
+   "orig_end": 136.8801,
+   "yt_start": 185.729,
+   "rate": 1.0009371,
+   "similarity": 0.8767
+  },
+  {
+   "orig_start": 141.1177,
+   "orig_end": 145.5821,
+   "yt_start": 207.5297,
+   "rate": 1.0009371,
+   "similarity": 0.3563
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.3452
+  ],
+  [
+   136.8801,
+   141.1177
+  ],
+  [
+   145.5821,
+   146.3118
+  ]
+ ]
+}

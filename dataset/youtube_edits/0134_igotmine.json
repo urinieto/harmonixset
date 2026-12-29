@@ -1,0 +1,30 @@
+{
+ "file": "0134_igotmine",
+ "video_id": "0eKk5FgG-8I",
+ "orig_duration": 234.7363,
+ "yt_duration": 240.2104,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9844,
+ "similarity": 0.8355,
+ "timing_error_ms": 0.07,
+ "blocks": [
+  {
+   "orig_start": 2.8286,
+   "orig_end": 231.6148,
+   "yt_start": 0.0,
+   "rate": 0.9999989,
+   "similarity": 0.8355
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.8286
+  ],
+  [
+   231.6148,
+   234.7363
+  ]
+ ]
+}

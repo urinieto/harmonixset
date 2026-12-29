@@ -1,0 +1,51 @@
+{
+ "file": "0156_lastnight",
+ "video_id": "CamBNJNXX_M",
+ "orig_duration": 147.3306,
+ "yt_duration": 386.3336,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9732,
+ "similarity": 0.9728,
+ "timing_error_ms": 0.15,
+ "blocks": [
+  {
+   "orig_start": 5.9675,
+   "orig_end": 41.6434,
+   "yt_start": 4.0672,
+   "rate": 0.9999799,
+   "similarity": 0.9753
+  },
+  {
+   "orig_start": 41.6434,
+   "orig_end": 72.4447,
+   "yt_start": 71.4801,
+   "rate": 0.9999799,
+   "similarity": 0.9749
+  },
+  {
+   "orig_start": 72.4447,
+   "orig_end": 121.0209,
+   "yt_start": 197.4928,
+   "rate": 0.9999799,
+   "similarity": 0.9695
+  },
+  {
+   "orig_start": 121.0209,
+   "orig_end": 137.1239,
+   "yt_start": 309.5284,
+   "rate": 0.9999799,
+   "similarity": 0.9731
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.9675
+  ],
+  [
+   137.1239,
+   147.3306
+  ]
+ ]
+}

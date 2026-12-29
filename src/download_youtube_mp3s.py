@@ -2,12 +2,14 @@
 
 You should never use this.
 
-But if you do, you need the `youtube-dl` package,
+But if you do, you need the `yt-dlp` package,
 which can be obtained by:
 
-    pip install youtube-dl
+    pip install yt-dlp
 
-But really, you should never use any of this."""
+But really, you should never use any of this.
+
+These videos don't necessarily match the annotations: see src/youtube/build.py."""
 
 import os
 import subprocess
@@ -21,9 +23,9 @@ OUTPUT_DIR = "mp3s"
 
 
 def get_dl_cmd(url, file_id):
-    return "youtube-dl {} -x --audio-format {} --audio-quality {} " \
-        "-o {}".format(url, AUDIO_FORMAT, AUDIO_QUALITY,
-                       os.path.join(OUTPUT_DIR, file_id + ".%(ext)s"))
+    return ["yt-dlp", url, "-x", "--audio-format", AUDIO_FORMAT,
+            "--audio-quality", AUDIO_QUALITY,
+            "-o", os.path.join(OUTPUT_DIR, file_id + ".%(ext)s")]
 
 
 if __name__ == "__main__":
@@ -37,4 +39,4 @@ if __name__ == "__main__":
     # Download MP3s
     for i, row in tqdm(df.iterrows(), total=len(df)):
         cmd = get_dl_cmd(row["URL"], row["File"])
-        subprocess.call(cmd.split(" "))
+        subprocess.call(cmd)

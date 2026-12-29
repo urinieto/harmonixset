@@ -1,0 +1,37 @@
+{
+ "file": "0053_commander",
+ "video_id": "dwfKZ-1jyiw",
+ "orig_duration": 138.7624,
+ "yt_duration": 221.379,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9926,
+ "similarity": 0.9583,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 2.0434,
+   "orig_end": 78.7605,
+   "yt_start": 0.6711,
+   "rate": 0.9990009,
+   "similarity": 0.9636
+  },
+  {
+   "orig_start": 78.7605,
+   "orig_end": 126.0596,
+   "yt_start": 154.0347,
+   "rate": 0.9990009,
+   "similarity": 0.9498
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.0434
+  ],
+  [
+   126.0596,
+   138.7624
+  ]
+ ]
+}

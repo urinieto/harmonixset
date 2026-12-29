@@ -1,0 +1,33 @@
+{
+ "file": "0306_werunthis",
+ "video_id": "T_ueRdtStb0",
+ "orig_duration": 127.2686,
+ "yt_duration": 204.6244,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9851,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 67.9865,
+   "yt_start": 9.1259,
+   "rate": 1.0,
+   "similarity": 0.9854
+  },
+  {
+   "orig_start": 67.9865,
+   "orig_end": 120.9295,
+   "yt_start": 151.6421,
+   "rate": 1.0,
+   "similarity": 0.9847
+  }
+ ],
+ "missing": [
+  [
+   120.9295,
+   127.2686
+  ]
+ ]
+}

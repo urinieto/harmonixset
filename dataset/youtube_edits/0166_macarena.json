@@ -1,0 +1,54 @@
+{
+ "file": "0166_macarena",
+ "video_id": "cGAm0WCeTQ0",
+ "orig_duration": 153.5739,
+ "yt_duration": 487.3172,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.978,
+ "similarity": 0.9505,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 8.497,
+   "yt_start": 9.3574,
+   "rate": 0.9999995,
+   "similarity": 0.8649
+  },
+  {
+   "orig_start": 8.497,
+   "orig_end": 17.8198,
+   "yt_start": 322.8011,
+   "rate": 0.9999995,
+   "similarity": 0.8599
+  },
+  {
+   "orig_start": 17.8198,
+   "orig_end": 96.5238,
+   "yt_start": 52.1753,
+   "rate": 0.9999995,
+   "similarity": 0.9641
+  },
+  {
+   "orig_start": 96.5238,
+   "orig_end": 102.1663,
+   "yt_start": 308.4581,
+   "rate": 0.9999995,
+   "similarity": 0.9643
+  },
+  {
+   "orig_start": 102.1663,
+   "orig_end": 148.8732,
+   "yt_start": 332.7065,
+   "rate": 0.9999995,
+   "similarity": 0.9595
+  }
+ ],
+ "missing": [
+  [
+   148.8732,
+   153.5739
+  ]
+ ]
+}

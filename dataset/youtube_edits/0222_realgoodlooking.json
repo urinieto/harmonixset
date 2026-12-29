@@ -1,0 +1,30 @@
+{
+ "file": "0222_realgoodlooking",
+ "video_id": "SnVYF6eH3CY",
+ "orig_duration": 348.2384,
+ "yt_duration": 341.8674,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 1.0,
+ "similarity": 0.9167,
+ "timing_error_ms": 0.8,
+ "blocks": [
+  {
+   "orig_start": 2.1022,
+   "orig_end": 341.7977,
+   "yt_start": 0.0,
+   "rate": 1.0005856,
+   "similarity": 0.9167
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.1022
+  ],
+  [
+   341.7977,
+   348.2384
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "file": "0023_bewareoftheboys",
+ "video_id": "w8twVlOI20g",
+ "orig_duration": 151.7714,
+ "yt_duration": 238.3296,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9846,
+ "similarity": 0.9756,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 1.6138,
+   "yt_start": 205.7451,
+   "rate": 1.0,
+   "similarity": 0.9506
+  },
+  {
+   "orig_start": 1.6138,
+   "orig_end": 139.5039,
+   "yt_start": 31.162,
+   "rate": 1.0,
+   "similarity": 0.9804
+  },
+  {
+   "orig_start": 139.5039,
+   "orig_end": 144.3337,
+   "yt_start": 34.4566,
+   "rate": 1.0,
+   "similarity": 0.8793
+  },
+  {
+   "orig_start": 144.3337,
+   "orig_end": 148.1433,
+   "yt_start": 111.4652,
+   "rate": 1.0,
+   "similarity": 0.9369
+  }
+ ],
+ "missing": [
+  [
+   148.1433,
+   151.7714
+  ]
+ ]
+}

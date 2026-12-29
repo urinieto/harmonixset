@@ -1,0 +1,40 @@
+{
+ "file": "0132_iceicebaby",
+ "video_id": "rog8ou-ZepE",
+ "orig_duration": 153.5478,
+ "yt_duration": 237.0757,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9877,
+ "similarity": 0.9608,
+ "timing_error_ms": 4.17,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 25.9483,
+   "yt_start": 8.3952,
+   "rate": 0.9948871,
+   "similarity": 0.9685
+  },
+  {
+   "orig_start": 25.9483,
+   "orig_end": 103.7932,
+   "yt_start": 34.2108,
+   "rate": 0.9961707,
+   "similarity": 0.9571
+  },
+  {
+   "orig_start": 103.7932,
+   "orig_end": 149.6278,
+   "yt_start": 111.7577,
+   "rate": 0.9975883,
+   "similarity": 0.9627
+  }
+ ],
+ "missing": [
+  [
+   149.6278,
+   153.5478
+  ]
+ ]
+}

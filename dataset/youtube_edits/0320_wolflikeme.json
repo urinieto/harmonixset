@@ -1,0 +1,30 @@
+{
+ "file": "0320_wolflikeme",
+ "video_id": "y_SXA6Frjow",
+ "orig_duration": 291.0824,
+ "yt_duration": 284.1658,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9894,
+ "similarity": 0.6624,
+ "timing_error_ms": 0.25,
+ "blocks": [
+  {
+   "orig_start": 5.4784,
+   "orig_end": 283.3763,
+   "yt_start": 2.0288,
+   "rate": 1.0000429,
+   "similarity": 0.6624
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   5.4784
+  ],
+  [
+   283.3763,
+   291.0824
+  ]
+ ]
+}

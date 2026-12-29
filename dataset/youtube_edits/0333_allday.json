@@ -1,0 +1,26 @@
+{
+ "file": "0333_allday",
+ "video_id": "MYRNGeIJMiQ",
+ "orig_duration": 186.9845,
+ "yt_duration": 236.0541,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.991,
+ "similarity": 0.9751,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 184.2968,
+   "yt_start": 35.439,
+   "rate": 0.9999996,
+   "similarity": 0.9751
+  }
+ ],
+ "missing": [
+  [
+   184.2968,
+   186.9845
+  ]
+ ]
+}

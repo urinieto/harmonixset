@@ -1,0 +1,33 @@
+{
+ "file": "0294_tonighttonight",
+ "video_id": "QzlNFcT2aOE",
+ "orig_duration": 205.8449,
+ "yt_duration": 203.43,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9855,
+ "similarity": 0.8569,
+ "timing_error_ms": 0.11,
+ "blocks": [
+  {
+   "orig_start": 4.2841,
+   "orig_end": 196.2535,
+   "yt_start": 7.174,
+   "rate": 1.0000006,
+   "similarity": 0.8599
+  },
+  {
+   "orig_start": 196.2535,
+   "orig_end": 205.8449,
+   "yt_start": 189.5445,
+   "rate": 1.0000006,
+   "similarity": 0.796
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   4.2841
+  ]
+ ]
+}

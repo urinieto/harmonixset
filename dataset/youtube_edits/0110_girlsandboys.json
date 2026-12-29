@@ -1,0 +1,40 @@
+{
+ "file": "0110_girlsandboys",
+ "video_id": "WDswiT87oo8",
+ "orig_duration": 150.5437,
+ "yt_duration": 253.1672,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9854,
+ "similarity": 0.869,
+ "timing_error_ms": 0.86,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 79.5036,
+   "yt_start": 0.3751,
+   "rate": 0.9998811,
+   "similarity": 0.9572
+  },
+  {
+   "orig_start": 79.5036,
+   "orig_end": 127.894,
+   "yt_start": 127.8396,
+   "rate": 0.9998811,
+   "similarity": 0.697
+  },
+  {
+   "orig_start": 127.894,
+   "orig_end": 144.1944,
+   "yt_start": 224.206,
+   "rate": 0.9998811,
+   "similarity": 0.9492
+  }
+ ],
+ "missing": [
+  [
+   144.1944,
+   150.5437
+  ]
+ ]
+}

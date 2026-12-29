@@ -1,0 +1,47 @@
+{
+ "file": "0061_dabutt",
+ "video_id": "5nX3Pw21sds",
+ "orig_duration": 170.449,
+ "yt_duration": 381.5967,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9944,
+ "similarity": 0.8507,
+ "timing_error_ms": 1.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 2.8793,
+   "yt_start": 19.2091,
+   "rate": 0.999754,
+   "similarity": 0.4147
+  },
+  {
+   "orig_start": 2.1711,
+   "orig_end": 43.1876,
+   "yt_start": 21.3796,
+   "rate": 0.999754,
+   "similarity": 0.7946
+  },
+  {
+   "orig_start": 43.1876,
+   "orig_end": 101.876,
+   "yt_start": 106.9159,
+   "rate": 1.0001403,
+   "similarity": 0.8894
+  },
+  {
+   "orig_start": 101.876,
+   "orig_end": 166.1837,
+   "yt_start": 210.1059,
+   "rate": 1.0001403,
+   "similarity": 0.8706
+  }
+ ],
+ "missing": [
+  [
+   166.1837,
+   170.449
+  ]
+ ]
+}

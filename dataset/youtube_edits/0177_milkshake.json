@@ -1,0 +1,30 @@
+{
+ "file": "0177_milkshake",
+ "video_id": "pGL2rytTraA",
+ "orig_duration": 163.631,
+ "yt_duration": 193.2829,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9601,
+ "similarity": 0.9711,
+ "timing_error_ms": 0.21,
+ "blocks": [
+  {
+   "orig_start": 2.6703,
+   "orig_end": 158.9174,
+   "yt_start": 5.8906,
+   "rate": 1.0010014,
+   "similarity": 0.9711
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.6703
+  ],
+  [
+   158.9174,
+   163.631
+  ]
+ ]
+}

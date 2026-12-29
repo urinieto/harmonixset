@@ -1,0 +1,54 @@
+{
+ "file": "0576_barbrastreisand",
+ "video_id": "WK4HHaNhcgU",
+ "orig_duration": 231.5233,
+ "yt_duration": 298.9654,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9603,
+ "similarity": 0.9388,
+ "timing_error_ms": 2.27,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 31.7285,
+   "yt_start": 45.408,
+   "rate": 0.9967449,
+   "similarity": 0.9264
+  },
+  {
+   "orig_start": 31.7285,
+   "orig_end": 44.1048,
+   "yt_start": 62.0156,
+   "rate": 0.9967449,
+   "similarity": 0.9097
+  },
+  {
+   "orig_start": 44.1048,
+   "orig_end": 142.569,
+   "yt_start": 89.3438,
+   "rate": 0.9967449,
+   "similarity": 0.9527
+  },
+  {
+   "orig_start": 142.569,
+   "orig_end": 150.6727,
+   "yt_start": 74.9923,
+   "rate": 0.9967449,
+   "similarity": 0.9433
+  },
+  {
+   "orig_start": 150.6727,
+   "orig_end": 222.2614,
+   "yt_start": 195.5682,
+   "rate": 0.9972264,
+   "similarity": 0.9297
+  }
+ ],
+ "missing": [
+  [
+   222.2614,
+   231.5233
+  ]
+ ]
+}

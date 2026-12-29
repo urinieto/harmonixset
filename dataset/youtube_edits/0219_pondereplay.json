@@ -1,0 +1,41 @@
+{
+ "file": "0219_pondereplay",
+ "video_id": "1MeFAXGFMXM",
+ "orig_duration": 143.1249,
+ "yt_duration": 141.4095,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9911,
+ "similarity": 0.9505,
+ "timing_error_ms": 0.51,
+ "blocks": [
+  {
+   "orig_start": 2.0434,
+   "orig_end": 88.3635,
+   "yt_start": 0.0009,
+   "rate": 1.0000152,
+   "similarity": 0.9523
+  },
+  {
+   "orig_start": 89.7451,
+   "orig_end": 138.2168,
+   "yt_start": 87.704,
+   "rate": 1.0000152,
+   "similarity": 0.9472
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.0434
+  ],
+  [
+   88.3635,
+   89.7451
+  ],
+  [
+   138.2168,
+   143.1249
+  ]
+ ]
+}

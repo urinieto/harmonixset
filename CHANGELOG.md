@@ -1,6 +1,50 @@
 Harmonix Set CHANGELOG
 ======================
 
+v1.3
+====
+
+- Added edit maps (`dataset/youtube_edits`): how to obtain each original recording from a
+  YouTube one, with its cuts and changes of speed. Available for all the tracks.
+- Added the annotations of these tracks in the timeline of YouTube
+  (`dataset/youtube_annotations`).
+- Added loudness curves of the original recordings to validate alignments without
+  having the audio, as a separate download in the release.
+- Added `src/youtube`, with scripts to align, to move the annotations to the timeline of
+  YouTube, to rebuild audio with the original timeline, and to validate the result.
+- Added the timing of all the tracks rebuilt from YouTube (`results/youtube/timing.csv`):
+  99.7% of the beats are within 20 ms of the original recordings.
+- `youtube_urls.csv`: comments about the speed are now in new columns (`speed_pct` and
+  `notes`), so that URLs are always valid (see #3). Links that
+  were not available, or had a worse match, were replaced.
+- Fixed the metadata (and YouTube URL) of these files, which belonged to another song,
+  artist, or release. All of them were confirmed by aligning the original audio with the
+  right song. Their AcoustID was removed, since it was either missing or wrong:
+    - `0028_blackmagic`
+    - `0032_boomboompow`
+    - `0042_callme`
+    - `0078_donttouchme`
+    - `0090_fearofthedarklive`
+    - `0120_hallowedbethyname`
+    - `0195_nookie`
+    - `0204_onlyamemory`
+    - `0269_sweettalk`
+    - `0277_thashiznit`
+    - `0281_theedgeofglory`
+    - `0315_whygo`
+    - `0318_windup`
+    - `0323_yeah`
+    - `0504_suspiciousminds`
+    - `0755_intothenight`
+    - `0858_peoplearepeople`
+    - `0877_releasemenow`
+    - `0930_takeyourtime`
+- Fixed the title of `0919_stereolove`, which is the Molella remix.
+- Deprecated `youtube_alignment_scores.csv`: unrelated songs get similar scores.
+- Added `src/validate_dataset.py` and tests.
+- `download_youtube_mp3s.py` now uses `yt-dlp`.
+
+
 v1.2
 ====
 

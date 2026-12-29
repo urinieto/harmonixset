@@ -1,0 +1,44 @@
+{
+ "file": "0462_oldalabama",
+ "video_id": "ZDRfrVMrV6Q",
+ "orig_duration": 252.7347,
+ "yt_duration": 324.3828,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9881,
+ "similarity": 0.9558,
+ "timing_error_ms": 0.09,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 4.8646,
+   "yt_start": 0.0045,
+   "rate": 1.0000012,
+   "similarity": 0.4801
+  },
+  {
+   "orig_start": 7.9745,
+   "orig_end": 202.7783,
+   "yt_start": 37.1265,
+   "rate": 1.0000012,
+   "similarity": 0.9665
+  },
+  {
+   "orig_start": 202.7783,
+   "orig_end": 250.6114,
+   "yt_start": 245.2814,
+   "rate": 1.0000012,
+   "similarity": 0.9604
+  }
+ ],
+ "missing": [
+  [
+   4.8646,
+   7.9745
+  ],
+  [
+   250.6114,
+   252.7347
+  ]
+ ]
+}

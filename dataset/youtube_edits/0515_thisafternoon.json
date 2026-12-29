@@ -1,0 +1,44 @@
+{
+ "file": "0515_thisafternoon",
+ "video_id": "pflARrGZqOw",
+ "orig_duration": 252.7608,
+ "yt_duration": 311.4028,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9801,
+ "similarity": 0.9297,
+ "timing_error_ms": 0.01,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 241.9519,
+   "yt_start": 43.7237,
+   "rate": 1.0000001,
+   "similarity": 0.9413
+  },
+  {
+   "orig_start": 244.6454,
+   "orig_end": 246.979,
+   "yt_start": 300.3689,
+   "rate": 1.0000001,
+   "similarity": 0.4072
+  },
+  {
+   "orig_start": 249.6029,
+   "orig_end": 252.7608,
+   "yt_start": 305.3263,
+   "rate": 1.0000001,
+   "similarity": 0.4237
+  }
+ ],
+ "missing": [
+  [
+   241.9519,
+   244.6454
+  ],
+  [
+   246.979,
+   249.6029
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "file": "0251_sexychick",
+ "video_id": "N9hazmsUxrM",
+ "orig_duration": 160.8882,
+ "yt_duration": 211.139,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.997,
+ "similarity": 0.9782,
+ "timing_error_ms": 0.0,
+ "blocks": [
+  {
+   "orig_start": 2.2872,
+   "orig_end": 81.7327,
+   "yt_start": 18.714,
+   "rate": 1.0,
+   "similarity": 0.9788
+  },
+  {
+   "orig_start": 81.7327,
+   "orig_end": 149.6046,
+   "yt_start": 112.9288,
+   "rate": 1.0,
+   "similarity": 0.9781
+  },
+  {
+   "orig_start": 149.6046,
+   "orig_end": 160.8882,
+   "yt_start": 195.5699,
+   "rate": 1.0,
+   "similarity": 0.9748
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   2.2872
+  ]
+ ]
+}

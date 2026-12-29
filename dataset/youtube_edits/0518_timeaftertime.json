@@ -1,0 +1,40 @@
+{
+ "file": "0518_timeaftertime",
+ "video_id": "VdQY7BusJNU",
+ "orig_duration": 239.9086,
+ "yt_duration": 297.0297,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9984,
+ "similarity": 0.9359,
+ "timing_error_ms": 1.39,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 159.1132,
+   "yt_start": 42.6456,
+   "rate": 1.0015212,
+   "similarity": 0.949
+  },
+  {
+   "orig_start": 159.1132,
+   "orig_end": 235.1702,
+   "yt_start": 209.3647,
+   "rate": 1.0015212,
+   "similarity": 0.939
+  },
+  {
+   "orig_start": 235.681,
+   "orig_end": 239.9086,
+   "yt_start": 286.049,
+   "rate": 1.0015212,
+   "similarity": 0.3877
+  }
+ ],
+ "missing": [
+  [
+   235.1702,
+   235.681
+  ]
+ ]
+}

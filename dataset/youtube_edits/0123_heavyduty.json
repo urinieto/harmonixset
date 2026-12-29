@@ -1,0 +1,26 @@
+{
+ "file": "0123_heavyduty",
+ "video_id": "6172IY-glMA",
+ "orig_duration": 299.2065,
+ "yt_duration": 321.4803,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9981,
+ "similarity": 0.9111,
+ "timing_error_ms": 0.2,
+ "blocks": [
+  {
+   "orig_start": 1.6951,
+   "orig_end": 299.2065,
+   "yt_start": 2.4957,
+   "rate": 0.9999904,
+   "similarity": 0.9111
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   1.6951
+  ]
+ ]
+}

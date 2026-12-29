@@ -1,0 +1,47 @@
+{
+ "file": "0862_pleasedontleaveme",
+ "video_id": "Yw1hnMINAmw",
+ "orig_duration": 362.2139,
+ "yt_duration": 393.333,
+ "pitch": 0.0,
+ "grade": "edited",
+ "coverage": 0.9954,
+ "similarity": 0.9228,
+ "timing_error_ms": 0.19,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 8.0,
+   "yt_start": 15.0994,
+   "rate": 0.9839535,
+   "similarity": 0.8626
+  },
+  {
+   "orig_start": 8.0,
+   "orig_end": 22.6395,
+   "yt_start": 22.971,
+   "rate": 0.9983798,
+   "similarity": 0.8936
+  },
+  {
+   "orig_start": 22.6395,
+   "orig_end": 345.2517,
+   "yt_start": 37.5868,
+   "rate": 1.0000232,
+   "similarity": 0.9321
+  },
+  {
+   "orig_start": 345.2517,
+   "orig_end": 360.4027,
+   "yt_start": 360.2041,
+   "rate": 0.9980914,
+   "similarity": 0.7857
+  }
+ ],
+ "missing": [
+  [
+   360.4027,
+   362.2139
+  ]
+ ]
+}

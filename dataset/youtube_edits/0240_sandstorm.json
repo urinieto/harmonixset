@@ -1,0 +1,26 @@
+{
+ "file": "0240_sandstorm",
+ "video_id": "DeFvc4zfgn4",
+ "orig_duration": 138.031,
+ "yt_duration": 153.7858,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9915,
+ "similarity": 0.8494,
+ "timing_error_ms": 0.22,
+ "blocks": [
+  {
+   "orig_start": 0.0,
+   "orig_end": 131.1231,
+   "yt_start": 4.9837,
+   "rate": 0.9999948,
+   "similarity": 0.8494
+  }
+ ],
+ "missing": [
+  [
+   131.1231,
+   138.031
+  ]
+ ]
+}
