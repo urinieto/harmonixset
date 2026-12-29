@@ -16,7 +16,7 @@ flowchart LR
 
 ```
 pip install -r src/youtube/requirements.txt     # Python 3.11 or newer. ffmpeg is also needed
-python src/youtube/build.py --render
+python src/youtube/build.py
 ```
 
 The audio is written to `dataset/youtube_rendered`, to be used with the annotations in `dataset/beats_and_downbeats` and `dataset/segments`.
@@ -45,7 +45,6 @@ Everything is in the [dataset](dataset) directory. Each track is identified by i
 | [metadata.csv](dataset/metadata.csv) | Title, artist, release, duration, BPM, time signature, genre, and [MusicBrainz](https://musicbrainz.org/) and [AcoustID](https://acoustid.org/) identifiers. `Ratio Bars in 4` is the percentage of bars with 4 beats |
 | [youtube_urls.csv](dataset/youtube_urls.csv) | YouTube video of each track |
 | [youtube_edits](dataset/youtube_edits), [youtube_matches.csv](dataset/youtube_matches.csv) | The edits of each track, and how well its video matches |
-| [youtube_annotations](dataset/youtube_annotations) | Not needed in most cases: a copy of the annotations for [unedited videos](src/youtube/README.md#using-the-videos-without-editing-them) |
 
 [youtube_alignment_scores.csv](dataset/youtube_alignment_scores.csv) is deprecated, since its scores don't tell similar audio apart from unrelated audio. See the [changelog](CHANGELOG.md) for the changes of each version.
 

@@ -109,6 +109,8 @@ venv.bak/
 # YouTube audio, only for local use
 /dataset/youtube_audio
 /dataset/youtube_rendered
+# Created by src/youtube/build.py --annotations
+/dataset/youtube_annotations
 
 # Distributed with the releases, see src/youtube/loudness.py
 /dataset/loudness

@@ -7,14 +7,20 @@
 
 ```
 pip install -r requirements.txt     # ffmpeg is also needed
-python build.py --render            # all the tracks, or only the given ones: build.py --render 0001_12step
+python build.py                     # all the tracks, or only the given ones: build.py 0001_12step
 ```
 
 [build.py](build.py) downloads the audio to `dataset/youtube_audio`, validates it, and edits it as the original recordings. The result, in `dataset/youtube_rendered`, matches the annotations in `dataset/beats_and_downbeats` and `dataset/segments`.
 
 ### Using the Videos Without Editing Them
 
-If you prefer audio without any edits, `dataset/youtube_annotations` has the same annotations, with their times moved to match each video. This is not another version of the dataset: these files are generated from the annotations and the edit maps.
+If you prefer audio without any edits, the annotations can be moved to match each video instead:
+
+```
+python build.py --annotations
+```
+
+This writes them to `dataset/youtube_annotations`, for the audio in `dataset/youtube_audio`.
 
 Parts of a video that were not in the original are labeled as `unannotated`. Please, ignore them when training or evaluating: `regions` has the start and end of the annotated ones.
 

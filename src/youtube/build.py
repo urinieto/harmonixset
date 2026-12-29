@@ -1,11 +1,12 @@
 """Gets the dataset ready to be used with YouTube audio.
 
-    python build.py [FILE_ID ...] [--grades exact edited] [--render]
+    python build.py [FILE_ID ...] [--grades exact edited] [--annotations]
 
-Downloads the videos in dataset/youtube_edits to dataset/youtube_audio, checks that
-they are still the ones that were aligned, and moves the annotations to their timeline,
-in dataset/youtube_annotations. With --render, it also writes audio with the timeline of
-the original recordings, for the annotations as published, in dataset/youtube_rendered.
+Downloads the videos in dataset/youtube_edits to dataset/youtube_audio, checks that they
+are still the ones that were aligned, and edits their audio as the original recordings, in
+dataset/youtube_rendered. This is the audio to use with the annotations of the dataset.
+With --annotations, the audio is not edited: the annotations are moved to the timeline of
+the videos instead, in dataset/youtube_annotations.
 All the tracks are validated with the loudness curves of the original recordings.
 
 This is only intended for research purposes. You should obtain a license for every song
@@ -33,7 +34,7 @@ def duration(path):
     return float(out.stdout)
 
 
-def build(file_id, m, with_audio):
+def build(file_id, m, move_annotations=False):
     """Returns None if everything went well, or what went wrong."""
     path = download(m.video_id)
     if path is None:
@@ -45,8 +46,9 @@ def build(file_id, m, with_audio):
         if not good:
             return "not aligned (only {:.0%} of the windows are, median lag {:+.0f} ms)".format(
                 windows, lag)
-    warp_track(file_id, m, os.path.join(DATASET, "youtube_annotations"))
-    if with_audio:
+    if move_annotations:
+        warp_track(file_id, m, os.path.join(DATASET, "youtube_annotations"))
+    else:
         out_dir = os.path.join(DATASET, "youtube_rendered")
         os.makedirs(out_dir, exist_ok=True)
         y = render(load_stereo(path), m)
@@ -60,7 +62,8 @@ if __name__ == "__main__":
     parser.add_argument("files", nargs="*", help="Ids of the tracks (default: all)")
     parser.add_argument("--grades", nargs="+", default=["exact", "edited"],
                         choices=["exact", "edited", "partial"])
-    parser.add_argument("--render", action="store_true")
+    parser.add_argument("--annotations", action="store_true",
+                        help="Move the annotations to the videos, instead of editing the audio")
     parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
     maps = {f: EditMap.load(os.path.join(DATASET, "youtube_edits", f + ".json"))
@@ -71,7 +74,7 @@ if __name__ == "__main__":
         print("WARNING: tracks won't be validated, no loudness curves: {}".format(e))
     failed, done = [], 0
     with ProcessPoolExecutor(args.workers) as ex:
-        jobs = {ex.submit(build, f, m, args.render): f
+        jobs = {ex.submit(build, f, m, args.annotations): f
                 for f, m in maps.items() if m.grade in args.grades}
         for job in as_completed(jobs):
             try:
