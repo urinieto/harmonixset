@@ -44,7 +44,7 @@ The annotations can be found in the [dataset directory](https://github.com/urini
 
 ## Using YouTube Audio
 
-The annotated recordings were edited for a game: many have cuts, repeats, or a different speed than the released versions, so the annotations don't match the audio that you may find. For each track, an _edit map_ in `dataset/youtube_edits` describes these edits with respect to a specific YouTube video. 906 of the 912 tracks have one, and all of them were validated with the loudness curves described below.
+The annotated recordings were edited for a game: many have cuts, repeats, or a different speed than the released versions, so the annotations don't match the audio that you may find. For each track, an _edit map_ in `dataset/youtube_edits` describes these edits with respect to a specific YouTube video. All the 912 tracks have one, validated with the loudness curves described below.
 
 ```
 pip install -r src/youtube/requirements.txt     # ffmpeg is also needed
@@ -56,11 +56,11 @@ This downloads the audio, validates it, and writes to `dataset/youtube_annotatio
 
 Each edit map has a `grade`:
 
-* `exact` (475 tracks): the same recording, at most with a different start or end.
-* `edited` (390 tracks): at least 95% of the original is there, after cuts or changes of speed.
-* `partial` (41 tracks): some parts are not on YouTube, and are listed in `missing`. Not used by `build.py` by default.
+* `exact` (502 tracks): the same recording, at most with a different start or end.
+* `edited` (397 tracks): at least 95% of the original is there, after cuts or changes of speed.
+* `partial` (13 tracks): some parts are not on YouTube, and are listed in `missing`. Not used by `build.py` by default.
 
-The six tracks without a map are `0044_cameraeye`, `0123_heavyduty`, `0277_thashiznit`, `0858_peoplearepeople`, `0919_stereolove`, and `0930_takeyourtime`. A summary of all the tracks is in [youtube_matches.csv](https://github.com/urinieto/harmonixset/blob/main/dataset/youtube_matches.csv).
+A summary of all the tracks is in [youtube_matches.csv](https://github.com/urinieto/harmonixset/blob/main/dataset/youtube_matches.csv).
 
 ### Validating an Alignment
 

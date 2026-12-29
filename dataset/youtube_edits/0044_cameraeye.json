@@ -1,0 +1,30 @@
+{
+ "file": "0044_cameraeye",
+ "video_id": "JjoXOvO2Iqc",
+ "orig_duration": 646.9747,
+ "yt_duration": 670.9638,
+ "pitch": 0.0,
+ "grade": "exact",
+ "coverage": 0.9862,
+ "similarity": 0.9431,
+ "timing_error_ms": 0.14,
+ "blocks": [
+  {
+   "orig_start": 0.1159,
+   "orig_end": 637.9448,
+   "yt_start": 0.0,
+   "rate": 1.0000007,
+   "similarity": 0.9431
+  }
+ ],
+ "missing": [
+  [
+   0.0,
+   0.1159
+  ],
+  [
+   637.9448,
+   646.9747
+  ]
+ ]
+}

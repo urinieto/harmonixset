@@ -5,7 +5,7 @@ v1.3
 ====
 
 - Added edit maps (`dataset/youtube_edits`): how to obtain each original recording from a
-  YouTube one, with its cuts and changes of speed. Available for 906 tracks.
+  YouTube one, with its cuts and changes of speed. Available for all the tracks.
 - Added the annotations of these tracks in the timeline of YouTube
   (`dataset/youtube_annotations`).
 - Added loudness curves of the original recordings to validate alignments without
@@ -27,13 +27,17 @@ v1.3
     - `0195_nookie`
     - `0204_onlyamemory`
     - `0269_sweettalk`
+    - `0277_thashiznit`
     - `0281_theedgeofglory`
     - `0315_whygo`
     - `0318_windup`
     - `0323_yeah`
     - `0504_suspiciousminds`
     - `0755_intothenight`
+    - `0858_peoplearepeople`
     - `0877_releasemenow`
+    - `0930_takeyourtime`
+- Fixed the title of `0919_stereolove`, which is the Molella remix.
 - Deprecated `youtube_alignment_scores.csv`: unrelated songs get similar scores.
 - Added `src/validate_dataset.py` and tests.
 - `download_youtube_mp3s.py` now uses `yt-dlp`.

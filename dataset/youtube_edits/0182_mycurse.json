@@ -1,37 +1,21 @@
 {
  "file": "0182_mycurse",
- "video_id": "ctfSqX7eBqM",
+ "video_id": "BKIIRCURKT8",
  "orig_duration": 252.7086,
- "yt_duration": 250.0557,
+ "yt_duration": 296.217,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9374,
- "similarity": 0.7686,
- "timing_error_ms": 0.01,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9096,
+ "timing_error_ms": 0.09,
  "blocks": [
   {
-   "orig_start": 3.5913,
-   "orig_end": 237.1222,
-   "yt_start": 0.0,
-   "rate": 0.9999998,
-   "similarity": 0.7719
-  },
-  {
-   "orig_start": 251.0541,
+   "orig_start": 0.0,
    "orig_end": 252.7086,
-   "yt_start": 242.6021,
-   "rate": 1.0,
-   "similarity": 0.3113
+   "yt_start": 6.739,
+   "rate": 0.9999924,
+   "similarity": 0.9096
   }
  ],
- "missing": [
-  [
-   0.0,
-   3.5913
-  ],
-  [
-   237.1222,
-   251.0541
-  ]
- ]
+ "missing": []
 }

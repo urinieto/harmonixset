@@ -1,168 +1,21 @@
 {
  "file": "0278_thatsthahomie",
- "video_id": "k5xaFOxidyc",
+ "video_id": "qjN75M7nCrQ",
  "orig_duration": 348.0294,
- "yt_duration": 373.4233,
+ "yt_duration": 352.4789,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.8094,
- "similarity": 0.7356,
- "timing_error_ms": 0.0,
+ "grade": "exact",
+ "coverage": 1.0,
+ "similarity": 0.9077,
+ "timing_error_ms": 0.18,
  "blocks": [
   {
    "orig_start": 0.0,
-   "orig_end": 43.015,
-   "yt_start": 14.0733,
-   "rate": 0.9999998,
-   "similarity": 0.9172
-  },
-  {
-   "orig_start": 45.9407,
-   "orig_end": 51.3045,
-   "yt_start": 60.014,
-   "rate": 0.9999998,
-   "similarity": 0.3848
-  },
-  {
-   "orig_start": 67.0244,
-   "orig_end": 70.5887,
-   "yt_start": 81.0977,
-   "rate": 0.9999998,
-   "similarity": 0.3777
-  },
-  {
-   "orig_start": 79.2381,
-   "orig_end": 81.0725,
-   "yt_start": 93.3114,
-   "rate": 0.9999998,
-   "similarity": 0.3748
-  },
-  {
-   "orig_start": 84.6367,
-   "orig_end": 122.4504,
-   "yt_start": 98.71,
-   "rate": 0.9999998,
-   "similarity": 0.9043
-  },
-  {
-   "orig_start": 124.5634,
-   "orig_end": 128.4412,
-   "yt_start": 138.6367,
-   "rate": 0.9999998,
-   "similarity": 0.3637
-  },
-  {
-   "orig_start": 142.5589,
-   "orig_end": 162.3539,
-   "yt_start": 156.6322,
-   "rate": 0.9999998,
-   "similarity": 0.4077
-  },
-  {
-   "orig_start": 165.268,
-   "orig_end": 175.6574,
-   "yt_start": 179.3413,
-   "rate": 0.9999998,
-   "similarity": 0.3451
-  },
-  {
-   "orig_start": 175.6574,
-   "orig_end": 201.9076,
-   "yt_start": 269.1795,
-   "rate": 0.9999998,
-   "similarity": 0.8866
-  },
-  {
-   "orig_start": 201.9076,
-   "orig_end": 206.7954,
-   "yt_start": 215.9814,
-   "rate": 0.9999998,
-   "similarity": 0.3642
-  },
-  {
-   "orig_start": 212.5771,
-   "orig_end": 219.6824,
-   "yt_start": 226.6509,
-   "rate": 0.9999998,
-   "similarity": 0.3533
-  },
-  {
-   "orig_start": 223.5254,
-   "orig_end": 228.4248,
-   "yt_start": 237.5991,
-   "rate": 0.9999998,
-   "similarity": 0.359
-  },
-  {
-   "orig_start": 231.5711,
-   "orig_end": 239.849,
-   "yt_start": 245.6449,
-   "rate": 0.9999998,
-   "similarity": 0.3624
-  },
-  {
-   "orig_start": 241.8691,
-   "orig_end": 252.3181,
-   "yt_start": 255.9429,
-   "rate": 0.9999998,
-   "similarity": 0.3922
-  },
-  {
-   "orig_start": 254.5356,
    "orig_end": 348.0294,
-   "yt_start": 268.6094,
-   "rate": 0.9999998,
-   "similarity": 0.85
+   "yt_start": 0.042,
+   "rate": 0.9999949,
+   "similarity": 0.9077
   }
  ],
- "missing": [
-  [
-   43.015,
-   45.9407
-  ],
-  [
-   51.3045,
-   67.0244
-  ],
-  [
-   70.5887,
-   79.2381
-  ],
-  [
-   81.0725,
-   84.6367
-  ],
-  [
-   122.4504,
-   124.5634
-  ],
-  [
-   128.4412,
-   142.5589
-  ],
-  [
-   162.3539,
-   165.268
-  ],
-  [
-   206.7954,
-   212.5771
-  ],
-  [
-   219.6824,
-   223.5254
-  ],
-  [
-   228.4248,
-   231.5711
-  ],
-  [
-   239.849,
-   241.8691
-  ],
-  [
-   252.3181,
-   254.5356
-  ]
- ]
+ "missing": []
 }

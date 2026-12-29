@@ -1,64 +1,53 @@
 {
  "file": "0166_macarena",
- "video_id": "2zvd1JQ0EKY",
+ "video_id": "cGAm0WCeTQ0",
  "orig_duration": 153.5739,
- "yt_duration": 222.9348,
+ "yt_duration": 487.3172,
  "pitch": 0.0,
- "grade": "partial",
- "coverage": 0.9481,
- "similarity": 0.9301,
- "timing_error_ms": 0.03,
+ "grade": "edited",
+ "coverage": 0.978,
+ "similarity": 0.9505,
+ "timing_error_ms": 0.01,
  "blocks": [
   {
-   "orig_start": 0.0088,
-   "orig_end": 18.6673,
-   "yt_start": 0.0,
-   "rate": 1.0001024,
-   "similarity": 0.9394
+   "orig_start": 0.0,
+   "orig_end": 8.497,
+   "yt_start": 9.3574,
+   "rate": 0.9999995,
+   "similarity": 0.8649
   },
   {
-   "orig_start": 18.6673,
-   "orig_end": 32.6457,
-   "yt_start": 27.9675,
-   "rate": 1.0001024,
-   "similarity": 0.9148
+   "orig_start": 8.497,
+   "orig_end": 17.8198,
+   "yt_start": 322.8011,
+   "rate": 0.9999995,
+   "similarity": 0.8599
   },
   {
-   "orig_start": 32.6457,
-   "orig_end": 102.4565,
-   "yt_start": 37.2963,
-   "rate": 1.0001024,
-   "similarity": 0.9518
+   "orig_start": 17.8198,
+   "orig_end": 96.5238,
+   "yt_start": 52.1753,
+   "rate": 0.9999995,
+   "similarity": 0.9641
   },
   {
-   "orig_start": 102.4565,
-   "orig_end": 139.771,
-   "yt_start": 125.6447,
-   "rate": 1.0001024,
-   "similarity": 0.9507
+   "orig_start": 96.5238,
+   "orig_end": 102.1663,
+   "yt_start": 308.4581,
+   "rate": 0.9999995,
+   "similarity": 0.9643
   },
   {
-   "orig_start": 139.771,
-   "orig_end": 142.1046,
-   "yt_start": 97.8863,
-   "rate": 1.0001024,
-   "similarity": 0.4691
-  },
-  {
-   "orig_start": 144.682,
-   "orig_end": 146.795,
-   "yt_start": 102.7978,
-   "rate": 1.0001024,
-   "similarity": 0.3746
+   "orig_start": 102.1663,
+   "orig_end": 148.8732,
+   "yt_start": 332.7065,
+   "rate": 0.9999995,
+   "similarity": 0.9595
   }
  ],
  "missing": [
   [
-   142.1046,
-   144.682
-  ],
-  [
-   146.795,
+   148.8732,
    153.5739
   ]
  ]
